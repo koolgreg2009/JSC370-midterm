@@ -1,0 +1,333 @@
+---
+title: "JSC370 Midterm Project"
+format:
+  html:
+    toc: true
+    code-fold: false
+    embed-resources: true
+execute:
+  warning: false
+  message: false
+jupyter: python3
+---
+
+## TMDB Data Collection
+
+```{python}
+import os
+import time
+import requests
+import numpy as np
+import pandas as pd
+import seaborn as sns
+import matplotlib.pyplot as plt
+from dotenv import load_dotenv
+import seaborn as sns 
+```
+
+```{python}
+load_dotenv("/Users/kevinhu/projects/uoft/jsc370/JSC370/HW/midterm/.env")
+
+```
+```{python}
+TMDB_API_KEY = os.getenv("TMDB_API_KEY")
+
+if not TMDB_API_KEY:
+    raise ValueError("Set TMDB_API_KEY in your environment before rendering this document.")
+
+BASE_URL = "https://api.themoviedb.org/3"
+HEADERS = {"accept": "application/json"}
+```
+
+```{python}
+def tmdb_get(endpoint, params=None):
+    """Send a GET request to the TMDB API and return parsed JSON."""
+    params = params or {}
+    params["api_key"] = TMDB_API_KEY
+
+    response = requests.get(
+        f"{BASE_URL}{endpoint}",
+        headers=HEADERS,
+        params=params,
+        timeout=30,
+    )
+    response.raise_for_status()
+    return response.json()
+```
+
+```{python}
+def discover_movie_ids(
+    start_date,
+    end_date,
+    pages=10,
+    min_votes=100,
+    sort_by="popularity.desc",
+):
+    """Collect movie IDs from the discover endpoint."""
+    movie_ids = []
+
+    for page in range(1, pages + 1):
+        payload = tmdb_get(
+            "/discover/movie",
+            params={
+                "language": "en-US",
+                "include_adult": "false",
+                "include_video": "false",
+                "primary_release_date.gte": start_date,
+                "primary_release_date.lte": end_date,
+                "sort_by": sort_by,
+                "vote_count.gte": min_votes,
+                "page": page,
+            },
+        )
+
+        page_ids = [movie["id"] for movie in payload.get("results", [])]
+        movie_ids.extend(page_ids)
+        time.sleep(0.2)
+
+    return sorted(set(movie_ids))
+```
+
+```{python}
+def get_movie_details(movie_id):
+    """Retrieve movie-level details used in the revenue analysis."""
+    payload = tmdb_get(f"/movie/{movie_id}", params={"language": "en-US"})
+
+    return {
+        "id": payload.get("id"),
+        "title": payload.get("title"),
+        "release_date": payload.get("release_date"),
+        "release_year": int(payload["release_date"][:4]) if payload.get("release_date") else np.nan,
+        "budget": payload.get("budget"),
+        "revenue": payload.get("revenue"),
+        "runtime": payload.get("runtime"),
+        "popularity": payload.get("popularity"),
+        "vote_average": payload.get("vote_average"),
+        "vote_count": payload.get("vote_count"),
+        "original_language": payload.get("original_language"),
+        "genres": ", ".join(genre["name"] for genre in payload.get("genres", [])),
+        "genre_count": len(payload.get("genres", [])),
+        "in_collection": payload.get("belongs_to_collection") is not None,
+        "adult": payload.get("adult"),
+        "status": payload.get("status"),
+    }
+```
+
+```{python}
+movie_ids = discover_movie_ids(
+    start_date="2010-01-01",
+    end_date="2024-12-31",
+    pages=100,
+    min_votes=200,
+)
+
+len(movie_ids)
+```
+
+```{python}
+movie_rows = []
+
+for i, movie_id in enumerate(movie_ids, start=1):
+    try:
+        movie_rows.append(get_movie_details(movie_id))
+    except requests.HTTPError as err:
+        print(f"Skipping {movie_id}: {err}")
+    time.sleep(0.2)
+
+movies_raw = pd.DataFrame(movie_rows)
+movies_raw.head()
+```
+
+```{python}
+movies = (
+    movies_raw
+    .assign(
+        release_date=lambda df: pd.to_datetime(df["release_date"], errors="coerce"),
+        budget=lambda df: pd.to_numeric(df["budget"], errors="coerce"),
+        revenue=lambda df: pd.to_numeric(df["revenue"], errors="coerce"),
+        runtime=lambda df: pd.to_numeric(df["runtime"], errors="coerce"),
+        popularity=lambda df: pd.to_numeric(df["popularity"], errors="coerce"),
+        vote_average=lambda df: pd.to_numeric(df["vote_average"], errors="coerce"),
+        vote_count=lambda df: pd.to_numeric(df["vote_count"], errors="coerce"),
+    )
+    .query("status == 'Released'")
+    .query("adult == False")
+    .dropna(subset=["release_date", "budget", "revenue"])
+    .query("budget > 0 and revenue > 0")
+    .reset_index(drop=True)
+)
+
+movies.head()
+```
+
+```{python}
+movies[[
+    "title",
+    "release_year",
+    "budget",
+    "revenue",
+    "runtime",
+    "genres",
+    "vote_average",
+    "vote_count",
+    "in_collection",
+]].head(10)
+```
+
+```{python}
+movies.to_csv("tmdb_movies_revenue_sample.csv", index=False)
+```
+
+## Exploratory Data Analysis
+
+```{python}
+sns.set_theme(style="whitegrid", context="talk")
+pd.options.display.float_format = "{:,.2f}".format
+```
+
+```{python}
+movies = movies.assign(
+    primary_genre=movies["genres"].str.split(", ").str[0],
+    log_budget=np.log10(movies["budget"]),
+    log_revenue=np.log10(movies["revenue"]),
+)
+
+movies["primary_genre"].value_counts().head(10)
+```
+
+```{python}
+summary_table = (
+    movies[[
+        "budget",
+        "revenue",
+        "runtime",
+        "popularity",
+        "vote_average",
+        "vote_count",
+    ]]
+    .agg(["count", "mean", "median", "min", "max"])
+    .T
+    .reset_index()
+    .rename(columns={"index": "variable"})
+)
+
+summary_table
+```
+
+```{python}
+top_genres = movies["primary_genre"].value_counts().head(8).index.tolist()
+
+genre_summary = (
+    movies.loc[movies["primary_genre"].isin(top_genres)]
+    .groupby("primary_genre", as_index=False)
+    .agg(
+        n_movies=("id", "count"),
+        median_budget=("budget", "median"),
+        median_revenue=("revenue", "median"),
+        median_runtime=("runtime", "median"),
+        mean_vote_average=("vote_average", "mean"),
+    )
+    .sort_values("median_revenue", ascending=False)
+)
+
+genre_summary
+```
+
+```{python}
+plt.figure(figsize=(10, 6))
+sns.histplot(movies["log_revenue"], bins=25, color="#1f6f8b")
+plt.title("Distribution of Log10 Box Office Revenue")
+plt.xlabel("log10(revenue in USD)")
+plt.ylabel("Number of movies")
+plt.show()
+```
+
+```{python}
+plt.figure(figsize=(10, 7))
+sns.scatterplot(
+    data=movies,
+    x="log_budget",
+    y="log_revenue",
+    hue="primary_genre",
+    size="vote_count",
+    sizes=(20, 250),
+    alpha=0.7,
+)
+plt.title("Budget and Revenue Relationship by Genre")
+plt.xlabel("log10(budget in USD)")
+plt.ylabel("log10(revenue in USD)")
+plt.legend(bbox_to_anchor=(1.02, 1), loc="upper left")
+plt.tight_layout()
+plt.show()
+```
+
+```{python}
+plot_data = movies.loc[movies["primary_genre"].isin(top_genres)].copy()
+
+plt.figure(figsize=(11, 7))
+sns.boxplot(
+    data=plot_data,
+    x="primary_genre",
+    y="log_revenue",
+    order=genre_summary["primary_genre"],
+    palette="Blues",
+)
+plt.title("Revenue Distribution Across Major Genres")
+plt.xlabel("Primary genre")
+plt.ylabel("log10(revenue in USD)")
+plt.xticks(rotation=30, ha="right")
+plt.tight_layout()
+plt.show()
+```
+
+```{python}
+yearly_trends = (
+    movies.groupby("release_year", as_index=False)
+    .agg(
+        median_budget=("budget", "median"),
+        median_revenue=("revenue", "median"),
+        n_movies=("id", "count"),
+    )
+    .assign(
+        log_median_budget=lambda df: np.log10(df["median_budget"]),
+        log_median_revenue=lambda df: np.log10(df["median_revenue"]),
+    )
+)
+
+fig, ax = plt.subplots(figsize=(11, 6))
+sns.lineplot(data=yearly_trends, x="release_year", y="log_median_budget", label="Median budget", ax=ax)
+sns.lineplot(data=yearly_trends, x="release_year", y="log_median_revenue", label="Median revenue", ax=ax)
+ax.set_title("Median Budget and Revenue Over Time")
+ax.set_xlabel("Release year")
+ax.set_ylabel("log10(USD)")
+plt.tight_layout()
+plt.show()
+```
+
+```{python}
+correlation_table = (
+    movies[[
+        "budget",
+        "revenue",
+        "runtime",
+        "popularity",
+        "vote_average",
+        "vote_count",
+    ]]
+    .corr(numeric_only=True)
+)
+
+plt.figure(figsize=(8, 6))
+sns.heatmap(correlation_table, annot=True, cmap="Blues", fmt=".2f")
+plt.title("Correlation Matrix for Numeric Movie Features")
+plt.tight_layout()
+plt.show()
+```
+
+## Notes
+
+- `discover/movie` is used to build a reproducible set of movie IDs in a defined date range.
+- `/movie/{movie_id}` is used to retrieve `budget`, `revenue`, `runtime`, `genres`, and `belongs_to_collection`.
+- The cleaned `movies` table is the one used for EDA and regression.
+- `budget` and `revenue` are heavily right-skewed, so the visualizations use log-transformed values where appropriate.
+- `budget` and `revenue` are heavily right-skewed, so the visualizations use log scales for clearer comparisons.

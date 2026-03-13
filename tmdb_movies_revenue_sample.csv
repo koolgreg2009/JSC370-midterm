@@ -1,0 +1,1358 @@
+id,title,release_date,release_year,budget,revenue,runtime,popularity,vote_average,vote_count,original_language,genres,genre_count,in_collection,adult,status
+189,Sin City: A Dame to Kill For,2014-08-20,2014,65000000,39407616,102,6.2182,6.4,4098,en,"Action, Crime, Thriller",3,True,False,Released
+1771,Captain America: The First Avenger,2011-07-22,2011,140000000,370569774,124,7.9186,7.005,22520,en,"Action, Adventure, Science Fiction",3,True,False,Released
+1865,Pirates of the Caribbean: On Stranger Tides,2011-05-15,2011,379000000,1046721266,136,14.1558,6.565,14803,en,"Adventure, Action, Fantasy",3,True,False,Released
+1930,The Amazing Spider-Man,2012-06-23,2012,215000000,758725893,136,13.0134,6.7,18301,en,"Action, Adventure, Science Fiction",3,True,False,Released
+4258,Scary Movie 5,2013-04-11,2013,20000000,78613981,88,18.3629,4.793,2978,en,Comedy,1,True,False,Released
+7978,The Wolfman,2010-02-10,2010,150000000,140700000,103,5.145,5.9,2149,en,Horror,1,False,False,Released
+9364,Wuthering Heights,2011-09-09,2011,5692172,1742215,124,5.0923,5.8,272,en,"Drama, Romance",2,False,False,Released
+9543,Prince of Persia: The Sands of Time,2010-05-19,2010,200000000,336365676,116,7.0147,6.294,7081,en,"Adventure, Fantasy, Action",3,False,False,Released
+10138,Iron Man 2,2010-04-28,2010,200000000,623933331,124,18.758,6.85,22144,en,"Adventure, Action, Science Fiction",3,True,False,Released
+10140,The Chronicles of Narnia: The Voyage of the Dawn Treader,2010-12-02,2010,155000000,415686217,113,6.1879,6.441,5839,en,"Adventure, Family, Fantasy",3,True,False,Released
+10191,How to Train Your Dragon,2010-03-18,2010,165000000,495141736,98,12.8851,7.855,14168,en,"Fantasy, Adventure, Animation, Family",4,True,False,Released
+10192,Shrek Forever After,2010-05-20,2010,165000000,752600867,93,14.4095,6.394,7850,en,"Comedy, Adventure, Fantasy, Animation, Family",5,True,False,Released
+10193,Toy Story 3,2010-06-16,2010,200000000,1067316101,102,12.2742,7.8,15535,en,"Animation, Family, Comedy",3,True,False,Released
+10195,Thor,2011-04-21,2011,150000000,449326618,115,11.0158,6.768,22135,en,"Adventure, Fantasy, Action",3,True,False,Released
+10317,Our Brand Is Crisis,2015-09-11,2015,28000000,7002261,107,17.3143,5.852,522,en,"Comedy, Drama",2,False,False,Released
+11324,Shutter Island,2010-02-14,2010,80000000,294804195,138,13.9813,8.199,25524,en,"Drama, Thriller, Mystery",3,False,False,Released
+12155,Alice in Wonderland,2010-03-03,2010,200000000,1025467110,108,11.1851,6.638,14666,en,"Family, Fantasy, Adventure",3,True,False,Released
+12444,Harry Potter and the Deathly Hallows: Part 1,2010-11-17,2010,250000000,954305868,146,14.1646,7.7,20168,en,"Adventure, Fantasy",2,True,False,Released
+12445,Harry Potter and the Deathly Hallows: Part 2,2011-07-12,2011,125000000,1341511219,130,14.5124,8.081,21757,en,"Adventure, Fantasy",2,True,False,Released
+17578,The Adventures of Tintin,2011-10-24,2011,130000000,373993951,107,5.7337,6.918,5731,en,"Adventure, Animation, Mystery",3,False,False,Released
+18823,Clash of the Titans,2010-03-26,2010,125000000,493214993,106,7.6477,5.9,6604,en,"Adventure, Fantasy, Action",3,True,False,Released
+20352,Despicable Me,2010-07-08,2010,69000000,543284256,95,13.9685,7.256,15892,en,"Family, Comedy, Animation, Science Fiction, Action",5,True,False,Released
+20504,The Book of Eli,2010-01-14,2010,80000000,157107755,118,7.3172,6.79,6571,en,"Action, Thriller, Science Fiction",3,False,False,Released
+20526,TRON: Legacy,2010-12-14,2010,170000000,409912892,126,8.8091,6.5,7803,en,"Adventure, Action, Science Fiction",3,True,False,Released
+20533,Jonah Hex,2010-06-18,2010,47000000,10539000,81,7.2679,5.0,1525,en,"Western, Fantasy, Thriller",3,False,False,Released
+20662,Robin Hood,2010-05-12,2010,200000000,321669741,140,5.8203,6.395,4947,en,"Action, Adventure, History",3,False,False,Released
+22538,Scott Pilgrim vs. the World,2010-08-12,2010,73000000,51825248,113,7.7087,7.5,8442,en,"Action, Comedy, Romance",3,False,False,Released
+22894,Legion,2010-01-21,2010,26000000,67918658,100,8.7568,5.895,2820,en,"Action, Fantasy, Horror",3,False,False,Released
+22970,The Cabin in the Woods,2012-04-12,2012,30000000,71038838,95,8.184,6.645,8415,en,"Horror, Mystery, Comedy",3,False,False,Released
+22971,Dear John,2010-02-04,2010,25000000,114977104,108,7.6728,6.8,4255,en,"Drama, Romance, War",3,False,False,Released
+23047,Season of the Witch,2011-01-07,2011,40000000,91627228,95,5.0455,5.521,2611,en,"Adventure, Fantasy, Action",3,False,False,Released
+23168,The Town,2010-09-15,2010,37000000,154026136,125,5.577,7.215,5527,en,"Crime, Drama, Thriller",3,False,False,Released
+23483,Kick-Ass,2010-03-26,2010,28000000,96188903,118,7.5644,7.123,12250,en,"Action, Crime",2,True,False,Released
+23629,Sucker Punch,2011-03-24,2011,82000000,89792502,110,8.1197,6.2,4992,en,"Action, Fantasy, Thriller",3,False,False,Released
+23830,Last Night,2010-11-05,2010,7000000,7644937,93,5.9751,6.148,805,en,"Drama, Romance",2,False,False,Released
+24021,The Twilight Saga: Eclipse,2010-06-23,2010,68000000,698491347,124,7.2718,6.194,9173,en,"Adventure, Fantasy, Drama, Romance",4,True,False,Released
+24428,The Avengers,2012-04-25,2012,220000000,1518815515,143,48.0504,7.964,36409,en,"Science Fiction, Action, Adventure",3,True,False,Released
+26389,From Paris with Love,2010-02-04,2010,52000000,52800000,92,6.8951,6.358,2252,en,"Action, Crime, Thriller",3,False,False,Released
+27004,Ca$h,2010-03-01,2010,7000000,46488,108,6.3702,5.853,251,en,"Crime, Thriller, Comedy, Mystery",4,False,False,Released
+27022,The Sorcerer's Apprentice,2010-07-13,2010,150000000,215300000,109,4.956,6.134,5207,en,"Fantasy, Adventure, Action",3,False,False,Released
+27205,Inception,2010-07-15,2010,160000000,839030630,148,32.3638,8.37,38832,en,"Action, Science Fiction, Adventure",3,False,False,Released
+27576,Salt,2010-07-21,2010,110000000,293329073,100,6.6292,6.414,5839,en,"Action, Mystery, Thriller",3,False,False,Released
+27578,The Expendables,2010-08-07,2010,80000000,274470394,103,11.038,6.2,8178,en,"Thriller, Adventure, Action",3,True,False,Released
+27579,The American,2010-08-31,2010,20000000,67900000,104,6.3247,5.971,1480,en,"Crime, Drama, Thriller",3,False,False,Released
+27582,The Mechanic,2011-01-13,2011,40000000,51070807,93,6.7731,6.527,3523,en,"Action, Thriller, Crime",3,True,False,Released
+29426,Survival of the Dead,2010-05-06,2010,4000000,386078,90,17.6224,4.873,502,en,"Horror, Comedy, Drama, Thriller",4,True,False,Released
+32657,Percy Jackson & the Olympians: The Lightning Thief,2010-02-01,2010,95000000,226497209,118,9.4067,6.211,7755,en,"Adventure, Fantasy, Family",3,True,False,Released
+33217,Diary of a Wimpy Kid,2010-03-19,2010,15000000,76196538,92,6.5987,6.261,1733,en,"Comedy, Family",2,True,False,Released
+33909,Wall Street: Money Never Sleeps,2010-09-20,2010,70000000,134748021,133,10.7628,6.1,1653,en,"Drama, Crime",2,True,False,Released
+34544,The A-Team,2010-06-09,2010,110000000,177238796,117,7.7968,6.411,4932,en,"Action, Comedy, Crime",3,False,False,Released
+34813,The Losers,2010-04-23,2010,25000000,23580000,97,5.4617,6.25,1934,en,"Action, Adventure, Crime, Mystery, Thriller",5,False,False,Released
+34851,Predators,2010-07-07,2010,40000000,127233108,107,7.9671,6.293,4533,en,"Science Fiction, Action, Thriller",3,True,False,Released
+35019,Nanny McPhee and the Big Bang,2010-03-26,2010,35000000,93251121,109,5.5157,6.311,1926,en,"Comedy, Fantasy, Family",3,True,False,Released
+35552,The Extraordinary Adventures of Adèle Blanc-Sec,2010-04-09,2010,25000000,34604339,107,5.0891,6.249,1466,fr,"Fantasy, Adventure, Action, Mystery",4,False,False,Released
+37034,True Legend,2010-02-09,2010,20000000,6820000,115,8.2982,6.56,241,zh,"Action, Fantasy",2,False,False,Released
+37430,Conan the Barbarian,2011-08-17,2011,90000000,63523283,113,5.68,5.306,1981,en,"Adventure, Fantasy, Action",3,False,False,Released
+37724,Skyfall,2012-10-24,2012,200000000,1108594176,143,8.9578,7.3,15963,en,"Action, Adventure, Thriller",3,True,False,Released
+37735,Easy A,2010-09-16,2010,8000000,75026327,93,6.4918,6.809,7283,en,Comedy,1,False,False,Released
+37799,The Social Network,2010-10-01,2010,40000000,224920315,121,9.6172,7.4,12979,en,Drama,1,True,False,Released
+37834,Knight and Day,2010-06-15,2010,117000000,261989769,109,4.9463,6.2,4827,en,"Action, Comedy",2,False,False,Released
+37950,Charlie St. Cloud,2010-07-30,2010,44000000,48200000,99,6.4008,6.967,2222,en,"Drama, Romance",2,False,False,Released
+37958,Immortals,2011-11-10,2011,75000000,226904017,110,6.2384,6.04,2771,en,"Fantasy, Action, Drama",3,False,False,Released
+38031,You Will Meet a Tall Dark Stranger,2010-09-22,2010,22000000,36015260,98,5.8884,5.919,893,en,"Comedy, Drama, Romance",3,False,False,Released
+38050,The Adjustment Bureau,2011-03-03,2011,50200000,127900000,106,6.616,6.776,4828,en,"Science Fiction, Thriller, Romance",3,False,False,Released
+38055,Megamind,2010-10-28,2010,130000000,321885765,96,8.8764,7.0,7363,en,"Animation, Action, Comedy, Family, Science Fiction",5,True,False,Released
+38234,Undisputed III: Redemption,2010-04-17,2010,3000000,76500000,96,5.7418,7.55,993,en,"Action, Thriller, Crime, Drama",4,True,False,Released
+38303,You Again,2010-09-23,2010,20000000,32054369,105,5.3113,6.277,1282,en,"Comedy, Romance",2,False,False,Released
+38321,Priest,2011-05-05,2011,60000000,84154026,87,7.773,5.854,2476,en,"Action, Fantasy, Horror",3,False,False,Released
+38363,Fair Game,2010-05-20,2010,22000000,25806953,108,6.8228,6.452,844,en,"Drama, Thriller",2,False,False,Released
+38365,Grown Ups,2010-06-24,2010,80000000,271457606,102,12.4518,6.395,6569,en,Comedy,1,True,False,Released
+38575,The Karate Kid,2010-06-10,2010,40000000,359126022,140,7.8074,6.6,6469,en,"Action, Adventure, Drama, Family",4,True,False,Released
+38684,Jane Eyre,2011-03-11,2011,13000000,34710627,120,5.9618,7.2,1544,en,"Drama, Romance",2,False,False,Released
+38700,Bad Boys for Life,2020-01-15,2020,90000000,426505244,124,8.3226,7.119,8652,en,"Thriller, Action, Crime",3,True,False,Released
+38757,Tangled,2010-11-24,2010,260000000,592461732,100,17.3128,7.6,12234,en,"Animation, Family, Adventure",3,True,False,Released
+39254,Real Steel,2011-09-28,2011,110000000,299300000,127,9.4132,7.067,8957,en,"Action, Science Fiction, Drama",3,False,False,Released
+39513,Paul,2011-02-14,2011,40000000,98000000,104,10.4166,6.732,6167,en,"Adventure, Comedy, Science Fiction",3,False,False,Released
+39514,RED,2010-10-13,2010,58000000,199006387,111,8.4168,6.706,7069,en,"Action, Adventure, Comedy, Crime, Thriller",5,True,False,Released
+39538,Contagion,2011-09-08,2011,60000000,137551594,106,6.7929,6.643,6445,en,"Drama, Thriller, Science Fiction",3,False,False,Released
+39781,The Kids Are All Right,2010-07-09,2010,3500000,34705850,106,5.5316,6.605,1569,en,"Comedy, Drama",2,False,False,Released
+40805,The Green Hornet,2011-01-12,2011,120000000,227817248,119,5.0401,5.593,3434,en,"Action, Crime, Comedy",3,False,False,Released
+41154,Men in Black 3,2012-05-23,2012,225000000,654213485,106,7.9901,6.539,10860,en,"Action, Comedy, Science Fiction",3,True,False,Released
+41210,The Switch,2010-05-11,2010,19000000,49830607,101,5.957,6.2,2013,en,"Comedy, Romance, Drama",3,False,False,Released
+41233,Step Up 3D,2010-08-04,2010,30000000,159291809,107,20.0491,6.8,1972,en,"Drama, Romance",2,True,False,Released
+41446,Scream 4,2011-04-13,2011,40000000,97231420,111,10.295,6.476,4089,en,"Horror, Mystery",2,True,False,Released
+41513,The Smurfs,2011-07-29,2011,110000000,563749323,103,5.4974,5.757,3964,en,"Animation, Family, Adventure, Comedy, Fantasy",5,True,False,Released
+41630,No Strings Attached,2011-01-21,2011,25000000,149200000,107,5.691,6.296,4935,en,"Comedy, Romance",2,False,False,Released
+41733,Due Date,2010-11-03,2010,65000000,211800000,95,7.6003,6.387,5728,en,"Comedy, Drama",2,False,False,Released
+42297,Burlesque,2010-11-23,2010,55000000,89500000,119,5.5178,7.2,2354,en,"Drama, Romance",2,False,False,Released
+42684,Skyline,2010-11-11,2010,10500000,66984887,93,5.2076,5.006,1729,en,"Science Fiction, Action, Thriller",3,True,False,Released
+43074,Ghostbusters,2016-07-14,2016,144000000,229147509,117,7.1369,5.3,6723,en,"Action, Fantasy, Comedy",3,False,False,Released
+43347,Love & Other Drugs,2010-11-22,2010,30000000,102800000,112,5.2117,7.0,5513,en,"Drama, Comedy, Romance",3,False,False,Released
+43593,Piranha 3D,2010-08-20,2010,24000000,83188165,88,5.3666,5.416,2358,en,"Comedy, Horror",2,True,False,Released
+43930,"Tomorrow, When the War Began",2010-08-08,2010,27000000,16533595,103,5.0657,6.096,542,en,"Action, Adventure, Drama",3,False,False,Released
+43947,I Spit on Your Grave,2010-06-17,2010,2000000,572809,108,6.2293,6.5,2507,en,"Thriller, Crime, Horror",3,True,False,Released
+43949,Flipped,2010-08-06,2010,14000000,4324817,89,6.4533,8.0,3270,en,"Romance, Drama",2,False,False,Released
+44040,Devil,2010-09-16,2010,10000000,33583175,80,5.6114,6.1,3060,en,"Horror, Mystery, Thriller",3,False,False,Released
+44048,Unstoppable,2010-11-04,2010,100000000,167805466,98,6.4172,6.606,3821,en,"Action, Thriller",2,False,False,Released
+44115,127 Hours,2010-11-12,2010,18000000,35700000,94,7.8144,7.087,7983,en,"Adventure, Drama, Thriller",3,False,False,Released
+44214,Black Swan,2010-12-03,2010,13000000,329398046,108,8.2273,7.686,15381,en,"Drama, Thriller, Horror",3,False,False,Released
+44264,True Grit,2010-12-22,2010,38000000,252300000,110,7.6048,7.304,5663,en,"Drama, Adventure, Western",3,False,False,Released
+44564,The Dilemma,2011-01-13,2011,70000000,67112664,111,5.8203,5.3,905,en,"Comedy, Drama",2,False,False,Released
+44826,Hugo,2011-11-22,2011,170000000,185770160,126,6.5869,7.175,7581,en,"Adventure, Drama, Family",3,False,False,Released
+44833,Battleship,2012-04-11,2012,209000000,303025485,131,10.1931,5.88,5853,en,"Thriller, Action, Adventure, Science Fiction",4,False,False,Released
+44896,Rango,2011-03-02,2011,135000000,245700000,112,10.0931,6.89,6985,en,"Animation, Comedy, Family, Western, Adventure",5,False,False,Released
+44912,Green Lantern,2011-06-14,2011,200000000,219851172,114,8.6485,5.177,7574,en,"Adventure, Action, Thriller, Science Fiction",4,False,False,Released
+44943,Battle: Los Angeles,2011-03-08,2011,70000000,211800000,116,5.7989,5.812,3664,en,"Science Fiction, Action",2,False,False,Released
+44977,Dhoom 3,2013-12-19,2013,19500000,91000000,171,6.2716,6.03,304,hi,"Action, Crime",2,True,False,Released
+45094,Conviction,2010-10-15,2010,12500000,11826980,107,6.736,7.068,644,en,Drama,1,False,False,Released
+45243,The Hangover Part II,2011-05-25,2011,80000000,586764305,102,6.7286,6.5,11136,en,Comedy,1,True,False,Released
+45269,The King's Speech,2010-11-26,2010,15000000,414211549,118,6.4431,7.733,9199,en,"Drama, History",2,False,False,Released
+45272,Country Strong,2010-12-22,2010,15000000,20601987,117,5.786,6.1,263,en,"Drama, Romance, Music",3,False,False,Released
+45612,Source Code,2011-03-30,2011,32000000,147332697,93,11.8541,7.308,8966,en,"Thriller, Science Fiction, Mystery",3,False,False,Released
+45658,Everything Must Go,2011-05-13,2011,5000000,2614773,97,9.4626,6.162,656,en,"Comedy, Drama, Romance",3,False,False,Released
+46195,Rio,2011-04-03,2011,90000000,483866772,96,11.7208,6.76,7088,en,"Animation, Adventure, Comedy, Family",4,True,False,Released
+46261,Don't Be Afraid of the Dark,2010-11-06,2010,25000000,36993168,99,6.459,5.803,1119,en,"Fantasy, Horror, Thriller",3,False,False,Released
+46529,I Am Number Four,2011-02-18,2011,50000000,149900000,109,6.4687,6.177,4908,en,"Action, Thriller, Science Fiction, Adventure",4,False,False,Released
+46705,Blue Valentine,2010-12-26,2010,1000000,15440333,112,5.4293,7.0,3465,en,"Drama, Romance",2,False,False,Released
+46738,Incendies,2010-09-17,2010,6800000,6788659,131,8.4273,8.106,3182,fr,"Drama, War, Mystery",3,False,False,Released
+46838,Tucker and Dale vs. Evil,2010-01-22,2010,5000000,5224938,89,5.6904,7.394,3069,en,"Comedy, Horror",2,False,False,Released
+47327,Drive Angry,2011-02-24,2011,50000000,40909909,104,7.2831,5.523,1995,en,"Fantasy, Thriller, Action, Crime",4,False,False,Released
+47933,Independence Day: Resurgence,2016-06-22,2016,165000000,389681935,120,6.1237,5.353,6374,en,"Action, Adventure, Science Fiction",3,True,False,Released
+47964,A Good Day to Die Hard,2013-02-06,2013,92000000,304654182,98,5.0916,5.333,6691,en,"Action, Thriller",2,True,False,Released
+47971,xXx: Return of Xander Cage,2017-01-13,2017,85000000,346118277,107,11.0153,6.132,9181,en,"Action, Adventure, Crime",3,True,False,Released
+48138,Unknown,2011-02-16,2011,30000000,130786397,113,5.2177,6.688,4111,en,"Action, Mystery, Thriller",3,False,False,Released
+48231,A Dangerous Method,2011-09-30,2011,15000000,27462041,99,8.0282,6.353,2196,en,Drama,1,False,False,Released
+48492,Detective Dee and the Mystery of the Phantom Flame,2010-09-18,2010,13000000,51723285,123,22.7045,6.5,425,zh,"Action, Adventure, Drama, Mystery",4,True,False,Released
+49012,Arthur,2011-04-08,2011,40000000,48147945,110,5.2676,5.542,782,en,"Comedy, Romance",2,False,False,Released
+49013,Cars 2,2011-06-11,2011,200000000,559852396,106,9.8972,6.2,8378,en,"Animation, Family, Adventure, Comedy",4,True,False,Released
+49017,Dracula Untold,2014-10-01,2014,70000000,217124280,92,5.1005,6.451,6426,en,"Horror, Action, Fantasy",3,False,False,Released
+49018,Insidious,2011-03-31,2011,1500000,100106454,102,8.8031,6.9,7214,en,"Horror, Thriller",2,True,False,Released
+49026,The Dark Knight Rises,2012-07-17,2012,250000000,1081041287,165,13.9564,7.8,24078,en,"Action, Crime, Drama, Thriller",4,True,False,Released
+49040,The Bourne Legacy,2012-08-08,2012,130000000,276600000,135,7.14,6.239,6041,en,"Action, Thriller",2,True,False,Released
+49047,Gravity,2013-10-03,2013,105000000,723192705,91,8.0532,7.168,16149,en,"Science Fiction, Thriller, Drama",3,False,False,Released
+49049,Dredd,2012-09-07,2012,50000000,41037742,96,8.6702,6.9,5433,en,"Action, Science Fiction",2,False,False,Released
+49051,The Hobbit: An Unexpected Journey,2012-12-12,2012,250000000,1021103568,169,16.0606,7.368,19392,en,"Adventure, Fantasy, Action",3,True,False,Released
+49444,Kung Fu Panda 2,2011-05-25,2011,150000000,665692281,91,7.7255,7.06,7763,en,"Animation, Family, Comedy",3,True,False,Released
+49494,The Eagle,2011-02-08,2011,25000000,27122040,114,5.2391,6.248,1401,en,"Adventure, Drama",2,False,False,Released
+49519,The Croods,2013-03-15,2013,135000000,587204668,99,9.2018,6.931,7451,en,"Animation, Adventure, Family, Comedy",4,True,False,Released
+49520,The Change-Up,2011-08-05,2011,52000000,75500000,112,6.9954,6.153,2926,en,Comedy,1,False,False,Released
+49521,Man of Steel,2013-06-12,2013,225000000,668045518,143,11.6841,6.64,15991,en,"Action, Adventure, Science Fiction",3,True,False,Released
+49524,R.I.P.D.,2013-07-18,2013,130000000,61600000,96,6.9934,5.851,4236,en,"Fantasy, Action, Comedy",3,True,False,Released
+49526,Premium Rush,2012-08-24,2012,35000000,31100000,91,6.3113,6.335,2250,en,"Crime, Action, Thriller",3,False,False,Released
+49529,John Carter,2012-03-07,2012,263700000,284100000,132,6.3658,6.358,6011,en,"Action, Adventure, Science Fiction",3,False,False,Released
+49530,In Time,2011-10-27,2011,40000000,173900000,109,9.132,6.97,12010,en,"Action, Thriller, Science Fiction",3,False,False,Released
+49797,I Saw the Devil,2010-08-12,2010,6000000,12966357,144,6.8202,7.791,2942,ko,"Thriller, Horror",2,False,False,Released
+49849,Cowboys & Aliens,2011-07-29,2011,163000000,174822325,119,7.2343,5.641,5332,en,"Action, Science Fiction, Thriller, Western",4,False,False,Released
+50014,The Help,2011-08-09,2011,25000000,216600000,146,9.9499,8.2,8901,en,Drama,1,False,False,Released
+50204,Burke & Hare,2010-10-29,2010,10000000,4791599,91,5.2702,6.1,503,en,"Comedy, Thriller, History, Horror",4,False,False,Released
+50359,Hop,2011-03-30,2011,63000000,183953723,95,5.0259,5.8,1368,en,"Animation, Comedy, Family",3,False,False,Released
+50456,Hanna,2011-04-07,2011,30000000,63782078,111,6.4149,6.585,3612,en,"Action, Thriller, Adventure",3,False,False,Released
+50544,Friends with Benefits,2011-07-21,2011,35000000,149500000,109,12.0821,6.6,8322,en,"Romance, Comedy",2,False,False,Released
+50546,Just Go with It,2011-02-10,2011,80000000,214945591,117,7.6805,6.702,6044,en,"Comedy, Romance",2,False,False,Released
+50601,5 Days of War,2011-06-06,2011,20000000,87793,113,5.13,5.6,208,en,"War, Drama",2,False,False,Released
+50619,The Twilight Saga: Breaking Dawn - Part 1,2011-11-16,2011,110000000,712171856,117,7.9002,6.189,9190,en,"Adventure, Fantasy, Romance",3,True,False,Released
+50620,The Twilight Saga: Breaking Dawn - Part 2,2012-11-13,2012,120000000,829747654,115,7.5988,6.456,9302,en,"Adventure, Fantasy, Drama, Romance",4,True,False,Released
+50646,"Crazy, Stupid, Love.",2011-07-29,2011,50000000,145079584,118,11.5592,7.269,9135,en,"Comedy, Drama, Romance",3,False,False,Released
+50839,Margin Call,2011-09-28,2011,3500000,19504039,107,6.7054,6.865,2039,en,"Thriller, Drama",2,False,False,Released
+51540,Horrible Bosses,2011-07-08,2011,35000000,209838559,98,6.2733,6.573,6709,en,"Comedy, Crime",2,True,False,Released
+51608,The Man from Nowhere,2010-08-04,2010,1255000,43059790,119,9.3018,7.692,1453,ko,"Action, Thriller, Crime",3,False,False,Released
+51739,The Secret World of Arrietty,2010-07-16,2010,23000000,149660003,94,10.4404,7.7,3103,ja,"Fantasy, Animation, Family",3,False,False,Released
+51876,Limitless,2011-03-17,2011,27000000,161900000,106,8.6306,7.195,11308,en,"Thriller, Mystery, Science Fiction",3,False,False,Released
+52449,Bad Teacher,2011-05-16,2011,20000000,216197492,92,7.2778,5.609,4903,en,Comedy,1,False,False,Released
+52520,Underworld: Awakening,2012-01-19,2012,70000000,160112671,88,5.6777,6.334,4298,en,"Fantasy, Action, Horror",3,True,False,Released
+53182,300: Rise of an Empire,2014-03-05,2014,110000000,337580051,102,7.3843,6.114,6870,en,"Action, Drama, War",3,True,False,Released
+54054,One for the Money,2012-01-26,2012,40000000,36893721,91,5.8298,5.6,1000,en,"Action, Comedy, Crime",3,False,False,Released
+54138,Star Trek Into Darkness,2013-05-05,2013,190000000,467381584,132,5.5561,7.32,9534,en,"Action, Adventure, Science Fiction",3,True,False,Released
+55292,Shaolin,2011-01-20,2011,29000000,33662874,131,7.153,6.875,403,zh,"Action, Drama",2,False,False,Released
+55301,Alvin and the Chipmunks: Chipwrecked,2011-12-14,2011,75000000,342695435,87,5.0567,5.697,2330,en,"Comedy, Fantasy, Family, Music, Animation",5,True,False,Released
+55347,Beginners,2011-06-03,2011,3200000,14311701,104,5.2038,6.8,1122,en,"Drama, Romance, Comedy",3,False,False,Released
+55721,Bridesmaids,2011-05-13,2011,32500000,288383523,125,6.2781,6.505,4619,en,"Comedy, Romance",2,False,False,Released
+55846,Blitz,2011-05-20,2011,15774948,15800000,97,8.2559,6.181,1767,en,"Crime, Action, Thriller",3,False,False,Released
+56292,Mission: Impossible - Ghost Protocol,2011-12-07,2011,145000000,694713380,133,7.3509,7.11,10636,en,"Action, Thriller, Adventure",3,True,False,Released
+57158,The Hobbit: The Desolation of Smaug,2013-12-11,2013,250000000,958400000,161,12.2234,7.575,13997,en,"Fantasy, Adventure, Action",3,True,False,Released
+57165,Wrath of the Titans,2012-03-28,2012,150000000,301970083,99,6.5121,5.757,4450,en,"Fantasy, Adventure, Action",3,True,False,Released
+57212,War Horse,2011-12-25,2011,66000000,177584879,146,6.6456,7.3,3623,en,"War, History, Adventure",3,False,False,Released
+57214,Project X,2012-03-01,2012,12000000,102731865,88,5.4181,6.883,6716,en,Comedy,1,False,False,Released
+57431,The Sitter,2011-12-09,2011,25000000,34942188,81,6.4068,5.581,1000,en,Comedy,1,False,False,Released
+57800,Ice Age: Continental Drift,2012-06-27,2012,95000000,877244782,88,7.8101,6.382,8018,en,"Animation, Comedy, Adventure, Family",4,True,False,Released
+58574,Sherlock Holmes: A Game of Shadows,2011-11-22,2011,125000000,334615000,129,6.3017,7.144,10833,en,"Adventure, Crime, Mystery",3,True,False,Released
+58595,Snow White and the Huntsman,2012-05-30,2012,170000000,396600000,127,5.3035,5.987,8165,en,"Adventure, Fantasy, Drama",3,True,False,Released
+59108,Tower Heist,2011-11-02,2011,75000000,152930623,104,7.1395,6.112,3134,en,"Action, Comedy",2,False,False,Released
+59436,Midnight in Paris,2011-05-11,2011,17000000,151119219,94,4.9924,7.515,7662,en,"Fantasy, Comedy, Romance",3,False,False,Released
+59440,Warrior,2011-09-09,2011,25000000,23300000,140,6.4893,7.845,4930,en,"Drama, Action",2,False,False,Released
+59859,Kick-Ass 2,2013-07-17,2013,28000000,60795985,103,5.0108,6.403,6500,en,"Action, Adventure, Crime",3,True,False,Released
+59965,Abduction,2011-09-22,2011,35000000,82087155,106,5.5722,5.841,2996,en,"Thriller, Action, Mystery",3,False,False,Released
+59967,Looper,2012-09-26,2012,30000000,47042000,118,5.1172,6.902,10744,en,"Action, Thriller, Science Fiction",3,False,False,Released
+60304,Hansel & Gretel: Witch Hunters,2013-01-17,2013,50000000,226349749,88,5.3481,6.096,7032,en,"Fantasy, Horror, Action",3,False,False,Released
+60307,Diary of a Wimpy Kid: Rodrick Rules,2011-03-25,2011,21000000,72526996,99,5.295,6.705,1226,en,"Family, Comedy",2,True,False,Released
+60308,Moneyball,2011-09-23,2011,50000000,110206216,134,6.778,7.287,5642,en,Drama,1,False,False,Released
+60747,Red Dawn,2012-03-15,2012,65000000,44806783,93,5.747,5.71,1713,en,"Action, Thriller",2,False,False,Released
+61012,Silent Hill: Revelation 3D,2012-10-10,2012,20000000,55975672,94,7.9552,5.5,1824,en,"Thriller, Horror, Mystery",3,True,False,Released
+61791,Rise of the Planet of the Apes,2011-08-03,2011,93000000,481800873,105,9.4351,7.34,12603,en,"Thriller, Action, Drama, Science Fiction",4,True,False,Released
+61891,Anonymous,2011-10-21,2011,30000000,15395087,130,5.129,6.396,776,en,"Drama, History, Thriller",3,False,False,Released
+62177,Brave,2012-06-21,2012,185000000,538983207,93,12.1454,7.021,14018,en,"Animation, Adventure, Family, Fantasy",4,False,False,Released
+62211,Monsters University,2013-06-19,2013,200000000,743559465,104,8.8031,7.045,11193,en,"Animation, Family",2,True,False,Released
+62213,Dark Shadows,2012-05-09,2012,150000000,245527149,113,8.4599,6.096,7550,en,"Comedy, Fantasy",2,False,False,Released
+62214,Frankenweenie,2012-10-04,2012,39000000,81493846,87,5.3718,7.001,3577,en,"Animation, Comedy, Family",3,False,False,Released
+62764,Mirror Mirror,2012-03-15,2012,85000000,183018522,106,6.7558,5.912,3261,en,"Adventure, Comedy, Family, Fantasy",4,False,False,Released
+62835,Colombiana,2011-07-27,2011,40000000,71508440,108,9.0838,6.636,2814,en,"Action, Thriller, Crime, Drama",4,False,False,Released
+64328,The Muppets,2011-11-23,2011,45000000,165184237,103,7.9722,6.7,1661,en,"Family, Comedy",2,True,False,Released
+64635,Total Recall,2012-08-02,2012,125000000,198800000,118,6.3935,6.027,5796,en,"Action, Science Fiction, Thriller",3,False,False,Released
+64639,Straw Dogs,2011-09-16,2011,25000000,10324441,110,5.2985,5.926,611,en,"Drama, Thriller",2,False,False,Released
+64682,The Great Gatsby,2013-05-09,2013,105000000,351040419,143,7.735,7.353,12835,en,"Drama, Romance",2,False,False,Released
+64688,21 Jump Street,2012-03-14,2012,42000000,201585328,109,7.2509,6.884,10878,en,"Action, Comedy, Crime",3,True,False,Released
+64689,Killing Them Softly,2012-07-30,2012,15000000,37930465,97,5.5437,6.0,2361,en,"Crime, Thriller",2,False,False,Released
+64690,Drive,2011-09-15,2011,15000000,78100000,100,10.4428,7.583,13418,en,"Drama, Thriller, Crime",3,False,False,Released
+65754,The Girl with the Dragon Tattoo,2011-12-14,2011,90000000,232617430,158,5.6329,7.381,7495,en,"Thriller, Crime, Mystery",3,True,False,Released
+67660,Think Like a Man,2012-04-20,2012,12000000,96070507,122,5.9755,6.803,884,en,"Comedy, Romance",2,True,False,Released
+68718,Django Unchained,2012-12-25,2012,100000000,425368238,165,15.7505,8.188,27680,en,"Drama, Western",2,False,False,Released
+68721,Iron Man 3,2013-04-18,2013,200000000,1215577205,130,13.1203,6.931,23213,en,"Action, Adventure, Science Fiction",3,True,False,Released
+68722,The Master,2012-09-14,2012,32000000,28258060,137,7.3953,7.105,3250,en,Drama,1,False,False,Released
+68724,Elysium,2013-08-07,2013,115000000,286140700,109,7.2392,6.513,9451,en,"Science Fiction, Action, Drama, Thriller",4,False,False,Released
+68726,Pacific Rim,2013-07-11,2013,180000000,411000000,131,12.2882,6.917,13168,en,"Action, Science Fiction, Adventure",3,True,False,Released
+68727,Trance,2013-03-27,2013,20000000,24300000,101,6.4023,6.617,2313,en,"Thriller, Crime, Mystery",3,False,False,Released
+68728,Oz the Great and Powerful,2013-03-07,2013,200000000,491868548,130,5.9295,5.93,6743,en,"Fantasy, Adventure, Family",3,False,False,Released
+68730,Silence,2016-12-23,2016,46000000,23834809,161,6.2254,7.119,3253,en,"Drama, History",2,False,False,Released
+68734,Argo,2012-10-11,2012,44500000,232300000,120,9.857,7.3,8824,en,"Drama, Thriller",2,False,False,Released
+68735,Warcraft,2016-05-25,2016,160000000,433677183,123,8.2497,6.397,7168,en,"Action, Adventure, Fantasy",3,False,False,Released
+68737,Seventh Son,2014-12-12,2014,95000000,114178613,102,6.6532,5.5,2623,en,"Adventure, Fantasy",2,False,False,Released
+68817,Footloose,2011-10-06,2011,24000000,63543328,113,5.6361,6.6,1707,en,"Drama, Music, Romance",3,False,False,Released
+70160,The Hunger Games,2012-03-12,2012,75000000,694000000,142,6.9767,7.222,23071,en,"Science Fiction, Adventure, Action, Thriller",4,True,False,Released
+70435,Haywire,2011-11-01,2011,23000000,33372606,93,7.6686,5.716,1463,en,"Action, Thriller",2,False,False,Released
+70436,The Raven,2012-03-09,2012,26000000,29657751,111,6.2322,6.301,1415,en,"Crime, Thriller, Mystery",3,False,False,Released
+70981,Prometheus,2012-05-30,2012,130000000,403354469,124,13.2735,6.6,13089,en,"Science Fiction, Mystery",2,True,False,Released
+71552,American Reunion,2012-04-04,2012,50000000,234989584,114,8.2105,6.3,4647,en,Comedy,1,True,False,Released
+71676,Ghost Rider: Spirit of Vengeance,2011-12-10,2011,57000000,132563930,95,9.0988,5.007,4006,en,"Action, Fantasy, Thriller",3,True,False,Released
+71859,We Need to Talk About Kevin,2011-09-28,2011,7000000,10800000,113,7.9639,7.543,3049,en,"Drama, Thriller",2,False,False,Released
+72105,Ted,2012-06-29,2012,50000000,549368315,107,17.4193,6.4,13017,en,"Comedy, Fantasy",2,True,False,Released
+72190,World War Z,2013-06-19,2013,200000000,531865000,116,11.6519,6.823,16311,en,"Action, Horror, Science Fiction, Thriller",4,False,False,Released
+72197,The Pirates! In an Adventure with Scientists!,2012-03-12,2012,60000000,123054041,88,8.5279,6.521,1189,en,"Animation, Adventure, Family, Comedy",4,False,False,Released
+72207,The Five-Year Engagement,2012-04-27,2012,30000000,54169363,124,5.4692,5.9,1394,en,"Comedy, Romance",2,False,False,Released
+72331,Abraham Lincoln: Vampire Hunter,2012-06-20,2012,69000000,116500000,105,19.3056,5.763,3514,en,"Action, Fantasy, Horror",3,False,False,Released
+72387,Safe,2012-04-16,2012,30000000,40300000,94,8.5248,6.498,2633,en,"Action, Crime, Thriller",3,False,False,Released
+72545,Journey 2: The Mysterious Island,2012-01-19,2012,79000000,355692760,94,7.9229,6.145,4463,en,"Adventure, Action, Science Fiction",3,True,False,Released
+72559,G.I. Joe: Retaliation,2013-03-27,2013,130000000,371900000,110,7.6169,5.651,5715,en,"Action, Science Fiction, Adventure, Thriller",4,True,False,Released
+72570,The Vow,2012-02-05,2012,30000000,196114570,104,6.2702,7.231,4207,en,"Drama, Romance",2,False,False,Released
+72710,The Host,2013-03-22,2013,44000000,63300000,126,5.4213,6.284,4045,en,"Action, Adventure, Science Fiction",3,False,False,Released
+72784,The Loft,2014-10-14,2014,14000000,10100000,103,6.4442,6.408,1549,en,Thriller,1,False,False,Released
+72976,Lincoln,2012-11-09,2012,65000000,275300000,150,5.7792,6.851,4005,en,"History, Drama",2,False,False,Released
+73723,The Lorax,2012-03-01,2012,70000000,349305397,86,11.1224,6.522,3817,en,"Animation, Family",2,False,False,Released
+74465,We Bought a Zoo,2011-11-26,2011,50000000,120081841,124,23.9916,6.8,2899,en,"Drama, Comedy, Family",3,False,False,Released
+74534,The Best Exotic Marigold Hotel,2012-02-23,2012,10000000,150501815,124,5.8482,6.951,1440,en,"Drama, Comedy",2,True,False,Released
+74643,The Artist,2011-10-12,2011,15000000,133432856,100,7.4495,7.4,3474,fr,"Drama, Comedy, Romance",3,False,False,Released
+74998,Seeking Justice,2011-09-02,2011,17000000,14089528,105,7.0479,5.913,1068,en,"Action, Drama, Thriller",3,False,False,Released
+75174,The Grey,2012-01-26,2012,25000000,79781695,117,5.477,6.6,4061,en,"Action, Adventure, Drama, Thriller",4,False,False,Released
+75612,Oblivion,2013-04-10,2013,120000000,286168572,124,8.9609,6.668,11337,en,"Action, Science Fiction, Adventure, Mystery",4,False,False,Released
+75656,Now You See Me,2013-05-29,2013,75000000,351723989,116,10.3775,7.3,16565,en,"Thriller, Crime",2,True,False,Released
+75674,Act of Valor,2012-02-24,2012,12000000,82499399,110,7.2124,6.517,1221,en,"Action, Thriller, War",3,False,False,Released
+75761,John Dies at the End,2013-01-25,2013,1000000,142000,99,16.1309,6.278,715,en,"Horror, Comedy",2,False,False,Released
+75780,Jack Reacher,2012-12-20,2012,60000000,218300000,130,14.0233,6.655,7524,en,"Crime, Drama, Thriller, Action",4,True,False,Released
+76025,Shame,2011-10-02,2011,6500000,3909002,102,7.5013,6.924,3364,en,Drama,1,False,False,Released
+76163,The Expendables 2,2012-08-08,2012,100000000,314975955,103,6.4423,6.3,7075,en,"Action, Adventure, Thriller",3,True,False,Released
+76203,12 Years a Slave,2013-10-18,2013,20000000,187000000,134,9.355,7.933,11865,en,"Drama, History",2,False,False,Released
+76338,Thor: The Dark World,2013-10-30,2013,170000000,644783140,112,8.0324,6.51,18151,en,"Action, Adventure, Fantasy",3,True,False,Released
+76341,Mad Max: Fury Road,2015-05-13,2015,150000000,378858340,121,13.7802,7.63,23829,en,"Action, Adventure, Science Fiction",3,True,False,Released
+76492,Hotel Transylvania,2012-09-20,2012,85000000,358375603,91,10.0322,6.963,9077,en,"Animation, Comedy, Family, Fantasy",4,True,False,Released
+76493,The Dictator,2012-05-15,2012,65000000,179379533,83,11.7278,6.222,6326,en,Comedy,1,False,False,Released
+76494,What to Expect When You're Expecting,2012-05-17,2012,40000000,79700000,110,5.5121,5.999,1841,en,"Romance, Comedy, Drama",3,False,False,Released
+76600,Avatar: The Way of Water,2022-12-14,2022,350000000,2353096253,192,25.5954,7.597,13822,en,"Action, Adventure, Science Fiction",3,True,False,Released
+76649,Pompeii,2014-02-18,2014,100000000,117831631,105,8.0282,5.549,3355,en,"Action, Adventure, History, Romance, Drama",5,False,False,Released
+76726,Chronicle,2012-02-01,2012,15000000,145000000,84,9.2722,6.841,5630,en,"Science Fiction, Drama, Thriller",3,False,False,Released
+76757,Jupiter Ascending,2015-02-04,2015,176000000,184000000,127,8.0419,5.456,7029,en,"Science Fiction, Fantasy, Action",3,False,False,Released
+76994,Box Office 3D: The Filmest of Films,2011-09-09,2011,5000000,2777000,102,10.5877,2.904,250,it,Comedy,1,False,False,Released
+77016,End of Watch,2012-09-20,2012,7000000,55078146,109,6.629,7.348,3549,en,"Crime, Drama, Thriller",3,False,False,Released
+77174,ParaNorman,2012-08-03,2012,60000000,107307220,93,5.9712,7.0,2731,en,"Family, Animation, Adventure, Comedy",4,False,False,Released
+77338,The Intouchables,2011-11-02,2011,13000000,426590315,113,12.0696,8.27,18221,fr,"Drama, Comedy",2,False,False,Released
+77459,A Monster in Paris,2011-10-12,2011,25000000,26611650,90,5.8419,6.9,1337,fr,"Adventure, Animation, Comedy, Family, Fantasy",5,False,False,Released
+77866,Contraband,2012-01-12,2012,25000000,96262212,109,6.2431,6.331,2172,en,"Thriller, Action, Drama, Crime",4,False,False,Released
+77877,The Lucky One,2012-04-19,2012,25000000,99400000,101,7.3701,7.167,3790,en,"Drama, Romance",2,False,False,Released
+77948,The Cold Light of Day,2012-04-04,2012,20000000,16863583,93,6.0119,5.384,973,en,"Action, Thriller, Mystery",3,False,False,Released
+77949,The Awakening,2011-08-17,2011,4798235,6879667,107,5.0625,6.384,1474,en,"Horror, Thriller, Mystery",3,False,False,Released
+77950,Turbo,2013-07-11,2013,135000000,282570682,96,5.5772,6.264,3629,en,"Animation, Family",2,False,False,Released
+77951,Walking with Dinosaurs,2013-12-18,2013,80000000,126500000,87,5.481,6.2,512,en,"Animation, Family, Adventure",3,False,False,Released
+77953,The Campaign,2012-08-09,2012,95000000,104907746,85,5.7728,5.835,1847,en,Comedy,1,False,False,Released
+79464,Rockstar,2011-11-11,2011,10920000,19660000,159,5.5014,7.3,215,hi,"Drama, Music, Romance",3,False,False,Released
+80035,The Watch,2012-07-26,2012,68000000,68267862,102,8.9139,5.591,2440,en,"Comedy, Action, Science Fiction",3,False,False,Released
+80271,LOL,2012-02-10,2012,11000000,10500000,97,4.9372,6.101,2739,en,"Drama, Comedy, Romance",3,False,False,Released
+80278,The Impossible,2012-09-09,2012,45000000,198100000,113,7.821,7.4,6593,en,"Drama, Thriller, History",3,False,False,Released
+80321,Madagascar 3: Europe's Most Wanted,2012-06-06,2012,145000000,746921274,93,7.7276,6.628,6492,en,"Animation, Family, Comedy, Adventure",4,True,False,Released
+81005,Jack the Giant Slayer,2013-02-27,2013,195000000,197700000,114,7.0796,5.868,5150,en,"Fantasy, Action, Adventure, Drama",4,False,False,Released
+81025,Salmon Fishing in the Yemen,2012-03-09,2012,14400000,34564651,107,5.3828,6.422,938,en,"Drama, Romance, Comedy",3,False,False,Released
+81188,Rise of the Guardians,2012-11-21,2012,145000000,306941670,97,7.0949,7.4,7072,en,"Animation, Family, Fantasy, Action, Adventure",5,False,False,Released
+81481,Silenced,2011-09-22,2011,2200000,31500000,125,6.5218,8.143,754,ko,Drama,1,False,False,Released
+81870,Flying Swords of Dragon Gate,2011-12-15,2011,35000000,127709,125,6.0343,6.251,237,zh,"Action, Adventure, Drama",3,True,False,Released
+82507,Sinister,2012-03-29,2012,3000000,82515113,110,7.0754,6.871,5940,en,"Horror, Thriller, Mystery",3,True,False,Released
+82525,Savages,2012-07-06,2012,45000000,82966152,131,5.7824,6.3,2256,en,"Crime, Drama, Thriller",3,False,False,Released
+82633,Lawless,2012-08-29,2012,26000000,55404207,115,5.0533,7.069,3278,en,"Crime, Drama, Western",3,False,False,Released
+82654,Warm Bodies,2013-01-31,2013,35000000,117000000,98,6.3261,6.5,6321,en,"Horror, Comedy, Romance",3,False,False,Released
+82675,Taken 2,2012-09-27,2012,45000000,376100000,91,6.5431,6.364,7028,en,"Action, Crime, Thriller",3,True,False,Released
+82682,Gangster Squad,2013-01-09,2013,60000000,105200000,113,5.2023,6.377,4193,en,"Crime, Drama, Action, Thriller",4,False,False,Released
+82690,Wreck-It Ralph,2012-11-01,2012,165000000,471222889,101,10.8291,7.354,12943,en,"Family, Animation, Comedy, Adventure",4,True,False,Released
+82693,Silver Linings Playbook,2012-11-16,2012,21000000,236412453,122,6.3056,7.148,12529,en,"Drama, Comedy, Romance",3,False,False,Released
+82695,Les Misérables,2012-12-18,2012,61000000,442636309,158,11.7137,7.306,5525,en,"History, Drama",2,False,False,Released
+82702,How to Train Your Dragon 2,2014-06-05,2014,145000000,621537519,102,9.9141,7.68,10289,en,"Fantasy, Action, Adventure, Animation, Family",5,True,False,Released
+82703,Mr. Peabody & Sherman,2014-02-07,2014,145000000,272912430,92,5.0448,6.72,2501,en,"Animation, Science Fiction, Comedy, Adventure, Family",5,False,False,Released
+83542,Cloud Atlas,2012-10-26,2012,102000000,130482868,172,8.526,6.893,7426,en,"Drama, Science Fiction",2,False,False,Released
+84892,The Perks of Being a Wallflower,2012-09-20,2012,13000000,33384127,103,7.1424,7.8,11068,en,Drama,1,False,False,Released
+85446,Step Up Revolution,2012-07-26,2012,33000000,140470746,99,5.8752,6.9,2107,en,"Music, Drama, Romance",3,True,False,Released
+86825,Stoker,2013-02-28,2013,12000000,12077441,99,5.5184,6.636,2375,en,"Drama, Horror, Thriller",3,False,False,Released
+86834,Noah,2014-03-07,2014,125000000,362600000,138,6.4755,5.674,6533,en,"Drama, Adventure",2,False,False,Released
+86838,Seven Psychopaths,2012-10-12,2012,15000000,33035736,110,6.9091,6.821,4205,en,"Comedy, Crime",2,False,False,Released
+87101,Terminator Genisys,2015-06-23,2015,155000000,440603537,126,15.1287,5.949,8870,en,"Science Fiction, Action, Thriller",3,True,False,Released
+87428,That's My Boy,2012-06-14,2012,70000000,57719093,116,12.3784,5.8,2122,en,Comedy,1,False,False,Released
+87499,The East,2013-05-31,2013,6500000,2401510,116,4.9998,6.551,842,en,"Drama, Thriller",2,False,False,Released
+87502,Flight,2012-02-22,2012,31000000,161772575,138,6.2987,6.856,6362,en,Drama,1,False,False,Released
+87516,Oldboy,2013-11-14,2013,30000000,5200000,104,5.7784,5.9,2090,en,"Drama, Thriller, Mystery, Action",4,False,False,Released
+87818,Movie 43,2013-01-24,2013,6000000,32443111,98,5.5903,4.638,2474,en,Comedy,1,False,False,Released
+87826,Here Comes the Boom,2012-10-10,2012,42000000,73100000,105,11.7649,6.218,1554,en,"Comedy, Action, Drama",3,False,False,Released
+87827,Life of Pi,2012-11-20,2012,120000000,609016565,127,7.6033,7.406,13641,en,"Adventure, Drama",2,False,False,Released
+88005,Seeking a Friend for the End of the World,2012-06-22,2012,10000000,9636289,101,5.0574,6.563,2222,en,"Comedy, Drama, Romance, Adventure",4,False,False,Released
+91314,Transformers: Age of Extinction,2014-06-25,2014,210000000,1104054072,165,12.3227,5.956,8647,en,"Science Fiction, Action, Adventure",3,True,False,Released
+93456,Despicable Me 2,2013-06-26,2013,76000000,970766005,98,8.0705,6.943,11877,en,"Animation, Comedy, Family",3,True,False,Released
+94329,The Raid,2012-03-22,2012,1100000,9148519,101,7.5796,7.399,3780,id,"Action, Thriller, Crime",3,True,False,Released
+94348,Alex Cross,2012-10-18,2012,45000000,30353232,101,9.2582,5.127,760,en,"Action, Thriller, Crime, Mystery",4,False,False,Released
+95610,Bridget Jones's Baby,2016-09-14,2016,35000000,211952420,123,5.4037,6.41,3060,en,"Drama, Comedy, Romance",3,True,False,Released
+96721,Rush,2013-09-02,2013,38000000,90200000,123,9.866,7.7,7691,en,"Drama, Action",2,False,False,Released
+97020,RoboCop,2014-01-30,2014,120000000,242688965,118,5.7632,5.887,5771,en,"Science Fiction, Action, Crime",3,False,False,Released
+97370,Under the Skin,2014-03-14,2014,13300000,7229933,108,6.6826,6.14,3736,en,"Thriller, Science Fiction, Drama",3,False,False,Released
+97430,The Man with the Iron Fists,2012-11-02,2012,15000000,20546518,96,5.2971,5.529,1192,en,Action,1,True,False,Released
+97630,Zero Dark Thirty,2012-12-19,2012,40000000,132800000,157,5.4899,7.0,4814,en,"Thriller, Drama",2,False,False,Released
+98357,Broken City,2013-01-18,2013,56000000,34737199,109,5.9468,5.948,1554,en,"Thriller, Crime, Drama",3,False,False,Released
+98566,Teenage Mutant Ninja Turtles,2014-08-07,2014,125000000,485004754,101,11.8103,5.9,7117,en,"Science Fiction, Action, Adventure, Comedy",4,True,False,Released
+98567,Armour of God 3: Chinese Zodiac,2012-12-20,2012,26000000,171339013,123,5.3597,6.178,870,cn,"Action, Adventure",2,True,False,Released
+99861,Avengers: Age of Ultron,2015-04-22,2015,235000000,1405403694,141,15.9683,7.27,24183,en,"Action, Adventure, Science Fiction",3,True,False,Released
+100042,Dumb and Dumber To,2014-11-12,2014,40000000,169837010,110,5.4614,5.572,3380,en,Comedy,1,True,False,Released
+100402,Captain America: The Winter Soldier,2014-03-20,2014,170000000,714766572,136,6.4959,7.654,19795,en,"Action, Adventure, Science Fiction",3,True,False,Released
+101299,The Hunger Games: Catching Fire,2013-11-15,2013,130000000,865011746,146,8.9152,7.428,18247,en,"Adventure, Action, Science Fiction",3,True,False,Released
+102382,The Amazing Spider-Man 2,2014-04-16,2014,200000000,716934779,141,10.0728,6.5,14043,en,"Action, Adventure, Science Fiction",3,True,False,Released
+102651,Maleficent,2014-05-28,2014,180000000,758539785,97,11.3933,7.086,13616,en,"Fantasy, Adventure, Action, Family, Romance",5,True,False,Released
+102899,Ant-Man,2015-07-14,2015,130000000,519311965,117,8.743,7.066,20678,en,"Science Fiction, Adventure, Action",3,True,False,Released
+103663,The Hunt,2012-10-25,2012,3800000,18300000,116,8.7267,8.095,4649,da,Drama,1,False,False,Released
+103731,Mud,2013-04-26,2013,10000000,32613173,130,10.844,7.06,3006,en,Drama,1,False,False,Released
+105864,The Good Dinosaur,2015-11-14,2015,175000000,332207671,93,7.5089,6.736,5916,en,"Adventure, Animation, Family",3,False,False,Released
+106646,The Wolf of Wall Street,2013-12-25,2013,100000000,407038432,180,16.2785,8.027,25598,en,"Crime, Drama, Comedy",3,False,False,Released
+107846,Escape Plan,2013-10-09,2013,50000000,137328301,115,6.8704,6.7,5507,en,"Action, Thriller",2,True,False,Released
+107985,The World's End,2013-07-18,2013,20000000,46100000,109,5.243,6.8,5788,en,"Comedy, Action, Science Fiction",3,False,False,Released
+109410,42,2013-04-12,2013,40000000,95020213,128,5.1691,7.189,1924,en,Drama,1,False,False,Released
+109414,This Is the End,2013-06-12,2013,32000000,126041322,106,5.7946,6.237,6740,en,"Action, Comedy",2,False,False,Released
+109418,Grown Ups 2,2013-07-11,2013,80000000,247022278,101,9.3368,6.142,4601,en,Comedy,1,True,False,Released
+109424,Captain Phillips,2013-10-10,2013,55000000,218791811,134,5.6054,7.539,7380,en,"Action, Drama, Thriller",3,False,False,Released
+109428,Evil Dead,2013-04-05,2013,17000000,99010045,91,8.2138,6.585,4936,en,Horror,1,False,False,Released
+109439,The Hangover Part III,2013-05-23,2013,103000000,362000072,100,5.6839,6.209,9126,en,Comedy,1,True,False,Released
+109445,Frozen,2013-11-20,2013,150000000,1274219009,102,17.6145,7.249,17412,en,"Animation, Family, Adventure, Fantasy",4,True,False,Released
+109513,Hit & Run,2012-08-22,2012,2000000,14400000,100,4.9607,5.717,571,en,"Action, Comedy, Romance",3,False,False,Released
+110415,Snowpiercer,2013-08-01,2013,39200000,86758912,127,9.0602,6.908,10284,ko,"Action, Science Fiction, Drama",3,False,False,Released
+111190,Adoration,2013-04-03,2013,16000000,1600000,100,4.9551,6.1,1019,en,Drama,1,False,False,Released
+112205,The Family,2013-09-13,2013,30000000,36894225,111,7.6207,6.4,3075,en,"Crime, Comedy, Action",3,False,False,Released
+114150,Pitch Perfect,2012-09-28,2012,17000000,115647426,112,6.9881,7.274,6809,en,"Comedy, Music, Romance",3,True,False,Released
+116149,Paddington,2014-11-24,2014,55000000,326113057,95,8.8064,7.115,4163,en,"Comedy, Adventure, Family",3,True,False,Released
+116711,Epic,2013-05-15,2013,100000000,268426634,102,7.698,6.546,2890,en,"Animation, Adventure, Family, Fantasy",4,False,False,Released
+116745,The Secret Life of Walter Mitty,2013-12-18,2013,90000000,188133322,114,8.243,7.2,8124,en,"Adventure, Comedy, Drama, Fantasy",4,False,False,Released
+117251,White House Down,2013-06-27,2013,150000000,205366737,131,5.749,6.464,5034,en,"Action, Drama, Thriller",3,False,False,Released
+117263,Olympus Has Fallen,2013-03-20,2013,70000000,170270201,120,6.2019,6.413,6987,en,"Action, Thriller",2,True,False,Released
+118340,Guardians of the Galaxy,2014-07-30,2014,170000000,772776600,121,8.0646,7.9,29420,en,"Action, Science Fiction, Adventure",3,True,False,Released
+118628,English Vinglish,2012-09-21,2012,2840000,11620000,134,5.4319,7.252,286,hi,"Comedy, Drama, Family",3,False,False,Released
+119283,Parker,2013-01-23,2013,35000000,46216641,118,6.2644,6.075,3219,en,"Action, Crime",2,False,False,Released
+119450,Dawn of the Planet of the Apes,2014-07-08,2014,170000000,710644566,130,9.0179,7.337,12092,en,"Science Fiction, Action, Drama, Thriller",4,True,False,Released
+120467,The Grand Budapest Hotel,2014-02-26,2014,30000000,174600318,100,9.4609,8.032,15851,en,"Comedy, Drama",2,False,False,Released
+122857,Universal Soldier: Day of Reckoning,2012-10-04,2012,11500000,113706000,113,10.3714,5.6,476,en,"Action, Science Fiction, Thriller",3,True,False,Released
+122906,About Time,2013-09-04,2013,12000000,87100449,123,10.9431,7.906,9129,en,"Drama, Romance, Fantasy",3,False,False,Released
+122917,The Hobbit: The Battle of the Five Armies,2014-12-10,2014,250000000,956019788,144,16.0162,7.332,15156,en,"Action, Adventure, Fantasy",3,True,False,Released
+123553,The Mortal Instruments: City of Bones,2013-08-21,2013,60000000,95396573,130,5.5064,6.43,4607,en,"Fantasy, Action, Mystery",3,False,False,Released
+124905,Godzilla,2014-05-14,2014,160000000,524978362,123,9.6237,6.351,9641,en,"Action, Drama, Science Fiction",3,True,False,Released
+126889,Alien: Covenant,2017-05-09,2017,97000000,240891763,122,9.4913,6.17,9283,en,"Horror, Science Fiction",2,True,False,Released
+127380,Finding Dory,2016-06-16,2016,200000000,1029266989,97,6.3643,7.0,12565,en,"Adventure, Animation, Family",3,True,False,Released
+127585,X-Men: Days of Future Past,2014-05-15,2014,250000000,746045700,132,12.8395,7.529,16084,en,"Action, Adventure, Science Fiction",3,True,False,Released
+131631,The Hunger Games: Mockingjay - Part 1,2014-11-19,2014,125000000,755356711,123,11.6284,6.817,16578,en,"Science Fiction, Adventure, Thriller",3,True,False,Released
+131634,The Hunger Games: Mockingjay - Part 2,2015-11-18,2015,160000000,653428261,137,6.5517,6.9,13194,en,"Action, Adventure, Science Fiction",3,True,False,Released
+132232,Mama,2013-01-17,2013,15000000,146428180,100,9.705,6.288,4366,en,Horror,1,False,False,Released
+132316,Jab Tak Hai Jaan,2012-11-13,2012,6087315,27942181,176,5.2356,7.044,284,hi,"Drama, Romance",2,False,False,Released
+132363,The Butler,2013-08-16,2013,25000000,177313795,132,6.0702,7.3,2995,en,Drama,1,False,False,Released
+133805,Carrie,2013-10-16,2013,30000000,84790678,101,5.7338,6.044,4677,en,"Drama, Horror",2,False,False,Released
+134411,Snitch,2013-02-21,2013,35000000,42930462,112,5.7334,6.119,2457,en,"Thriller, Drama, Action",3,False,False,Released
+135397,Jurassic World,2015-06-06,2015,150000000,1671537444,124,13.1838,6.7,21382,en,"Action, Adventure, Science Fiction, Thriller",4,True,False,Released
+136400,2 Guns,2013-08-02,2013,61000000,131940411,109,6.1291,6.54,4423,en,"Action, Comedy, Crime",3,False,False,Released
+136795,The Heat,2013-06-27,2013,43000000,229930771,117,6.8983,6.6,4127,en,"Action, Comedy, Crime",3,False,False,Released
+136797,Need for Speed,2014-03-12,2014,66000000,203277636,131,6.0073,6.429,4637,en,"Action, Crime, Drama, Thriller",4,False,False,Released
+136799,Trolls,2016-10-13,2016,125000000,347337803,92,7.7415,6.627,3775,en,"Family, Animation, Fantasy, Adventure, Comedy, Music",6,True,False,Released
+137094,Jack Ryan: Shadow Recruit,2014-01-15,2014,60000000,135500000,105,7.1051,6.124,3032,en,"Action, Drama, Thriller",3,False,False,Released
+137106,The Lego Movie,2014-02-06,2014,60000000,470759687,100,7.8901,7.422,8334,en,"Animation, Family, Adventure, Comedy, Fantasy",5,True,False,Released
+137113,Edge of Tomorrow,2014-05-27,2014,178000000,370541256,114,11.2807,7.634,14847,en,"Action, Science Fiction",2,False,False,Released
+138103,The Expendables 3,2014-08-07,2014,95000000,214657577,126,6.42,6.203,5265,en,"Action, Adventure, Thriller",3,True,False,Released
+138832,We're the Millers,2013-08-07,2013,37000000,270000000,110,9.6265,6.839,9352,en,"Comedy, Crime",2,False,False,Released
+138843,The Conjuring,2013-07-18,2013,13000000,321293998,112,13.0037,7.5,12546,en,"Horror, Thriller",2,True,False,Released
+139038,A Haunted House,2013-01-11,2013,2500000,60141683,86,7.658,5.9,2021,en,"Comedy, Horror",2,True,False,Released
+139567,Fire with Fire,2012-08-31,2012,20000000,2500277,97,5.8825,5.673,721,en,"Action, Crime, Drama, Thriller",4,False,False,Released
+140300,Kung Fu Panda 3,2016-01-23,2016,145000000,521170825,95,8.5095,6.9,6488,en,"Animation, Action, Adventure, Comedy, Family",5,True,False,Released
+140607,Star Wars: The Force Awakens,2015-12-15,2015,245000000,2068223624,136,11.4303,7.25,20338,en,"Adventure, Action, Science Fiction",3,True,False,Released
+141052,Justice League,2017-11-15,2017,300000000,661326987,120,9.7143,6.07,13546,en,"Action, Adventure, Science Fiction",3,False,False,Released
+146216,RED 2,2013-07-18,2013,84000000,148075565,116,5.6445,6.532,4272,en,"Action, Comedy, Crime, Thriller",4,True,False,Released
+146233,Prisoners,2013-09-19,2013,46000000,122126687,153,11.5332,8.102,12833,en,"Drama, Thriller, Crime",3,False,False,Released
+147441,Exodus: Gods and Kings,2014-12-03,2014,140000000,268031828,150,7.7892,5.881,4793,en,"Adventure, Drama, Action",3,False,False,Released
+149870,The Wind Rises,2013-07-20,2013,30000000,117932401,126,5.4561,7.793,3305,ja,"Drama, Animation, Romance, History",4,False,False,Released
+150202,The Haunting in Connecticut 2: Ghosts of Georgia,2013-02-01,2013,8000000,5127434,101,11.2804,5.823,551,en,"Horror, Drama, Thriller",3,True,False,Released
+150540,Inside Out,2015-06-17,2015,175000000,857611174,95,15.9054,7.9,23238,en,"Animation, Family, Adventure, Drama, Comedy",5,True,False,Released
+150689,Cinderella,2015-03-06,2015,95000000,543514353,105,12.2328,6.8,7337,en,"Romance, Fantasy, Family, Drama",4,False,False,Released
+151960,Planes,2013-08-09,2013,50000000,219788712,91,5.5383,5.9,1797,en,"Animation, Family, Adventure, Comedy",4,True,False,Released
+152601,Her,2013-12-18,2013,23000000,47351251,126,14.2344,7.841,15116,en,"Romance, Science Fiction, Drama",3,False,False,Released
+152747,All Is Lost,2013-08-23,2013,9000000,6108720,106,5.8996,6.648,1722,en,"Action, Adventure, Drama",3,False,False,Released
+153158,Underdogs,2013-07-18,2013,21000000,32768940,107,5.1315,6.991,540,es,"Animation, Adventure, Romance",3,False,False,Released
+153518,The Angry Birds Movie,2016-05-11,2016,73000000,349779543,97,6.8117,6.3,3927,en,"Animation, Adventure, Comedy, Family",4,True,False,Released
+154400,The Drop,2014-09-12,2014,12600000,19054534,106,6.3104,6.83,2380,en,"Drama, Crime",2,False,False,Released
+156022,The Equalizer,2014-09-24,2014,55000000,192330738,132,14.4882,7.281,9790,en,"Thriller, Action, Crime",3,True,False,Released
+157099,Better Living Through Chemistry,2014-03-14,2014,5000000,75143,91,5.8929,5.923,311,en,"Drama, Comedy",2,False,False,Released
+157336,Interstellar,2014-11-05,2014,165000000,746606706,169,53.1678,8.468,39099,en,"Adventure, Drama, Science Fiction",3,False,False,Released
+157350,Divergent,2014-03-14,2014,85000000,288885818,140,10.2524,6.9,13344,en,"Action, Adventure, Science Fiction",3,True,False,Released
+157351,The Truth About Emanuel,2013-04-26,2013,1300000,4404,96,9.4476,5.95,289,en,"Drama, Thriller",2,False,False,Released
+157353,Transcendence,2014-04-16,2014,100000000,103039258,119,6.1786,6.1,5732,en,"Thriller, Science Fiction, Drama, Mystery",4,False,False,Released
+157433,Pet Sematary,2019-04-04,2019,21000000,113118226,101,5.6371,5.744,3379,en,Horror,1,True,False,Released
+158011,The Call,2013-03-14,2013,13000000,68572378,96,5.8802,6.793,3021,en,"Crime, Thriller",2,False,False,Released
+158015,The Purge,2013-05-31,2013,3000000,91266581,85,8.52,6.251,8754,en,"Science Fiction, Horror, Thriller",3,True,False,Released
+158852,Tomorrowland,2015-05-19,2015,190000000,209200000,130,12.3679,6.3,7293,en,"Adventure, Family, Mystery, Science Fiction",4,False,False,Released
+159824,Hotel Transylvania 2,2015-09-21,2015,80000000,473200000,89,6.292,6.766,6059,en,"Animation, Comedy, Family, Fantasy",4,True,False,Released
+164457,Out of the Furnace,2013-11-12,2013,22000000,15400000,116,6.569,6.565,2092,en,"Thriller, Drama, Crime",3,False,False,Released
+166426,Pirates of the Caribbean: Dead Men Tell No Tales,2017-05-23,2017,230000000,795922298,129,11.4391,6.7,12670,en,"Adventure, Action, Fantasy",3,True,False,Released
+166428,How to Train Your Dragon: The Hidden World,2019-01-03,2019,129000000,539987993,104,8.5334,7.747,6998,en,"Animation, Family, Adventure",3,True,False,Released
+167032,Curse of Chucky,2013-10-08,2013,5000000,3876587,97,25.0183,5.938,1681,en,"Horror, Thriller",2,True,False,Released
+168259,Furious 7,2015-04-01,2015,190000000,1515400000,139,10.3737,7.2,11175,en,"Action, Crime, Thriller",3,True,False,Released
+168672,American Hustle,2013-12-03,2013,40000000,251171807,138,5.0897,6.855,7651,en,"Drama, Crime",2,False,False,Released
+169917,A Walk Among the Tombstones,2014-09-18,2014,28000000,58834384,114,5.5006,6.328,2974,en,"Crime, Drama, Mystery, Thriller",4,False,False,Released
+170522,Asterix: The Mansions of the Gods,2014-11-26,2014,30000000,51379470,85,5.744,6.8,1455,fr,"Animation, Comedy, Adventure, Family",4,True,False,Released
+171274,Inherent Vice,2014-12-12,2014,20000000,14810975,149,6.4165,6.5,2678,en,"Drama, Mystery, Comedy",3,False,False,Released
+172385,Rio 2,2014-03-19,2014,103000000,498781117,101,6.5821,6.518,3711,en,"Animation, Adventure, Comedy, Family",4,True,False,Released
+177572,Big Hero 6,2014-10-24,2014,165000000,657870525,102,14.3431,7.7,16404,en,"Adventure, Family, Animation, Action, Comedy",5,False,False,Released
+177677,Mission: Impossible - Rogue Nation,2015-07-28,2015,150000000,682716636,131,7.8152,7.221,9578,en,"Action, Adventure",2,True,False,Released
+177699,Alan Partridge: Alpha Papa,2013-07-24,2013,4000000,9800000,90,19.5168,6.638,486,en,Comedy,1,False,False,Released
+180863,T2 Trainspotting,2017-01-27,2017,18000000,41681746,117,5.534,6.942,3312,en,"Drama, Comedy, Crime",3,True,False,Released
+181533,Night at the Museum: Secret of the Tomb,2014-12-17,2014,127000000,363204635,98,7.7913,6.2,6171,en,"Adventure, Comedy, Fantasy, Family",4,True,False,Released
+181808,Star Wars: The Last Jedi,2017-12-13,2017,300000000,1332698830,152,9.2929,6.757,16145,en,"Adventure, Action, Science Fiction",3,True,False,Released
+181812,Star Wars: The Rise of Skywalker,2019-12-18,2019,489900000,1074144248,142,11.0659,6.272,10672,en,"Adventure, Action, Science Fiction",3,True,False,Released
+184314,Young & Beautiful,2013-08-21,2013,4650000,9757417,95,4.9385,6.499,1302,fr,Drama,1,False,False,Released
+184315,Hercules,2014-07-23,2014,100000000,244819862,98,7.3472,5.795,4292,en,"Action, Adventure",2,False,False,Released
+184345,A Haunted House 2,2014-04-17,2014,4000000,25343661,87,10.9055,6.2,1566,en,"Comedy, Horror",2,True,False,Released
+185008,Yeh Jawaani Hai Deewani,2013-05-31,2013,7700000,46000000,160,5.598,7.29,288,hi,"Romance, Comedy",2,False,False,Released
+187017,22 Jump Street,2014-06-05,2014,50000000,331333876,112,5.6772,6.8,8412,en,"Crime, Comedy, Action",3,True,False,Released
+188161,A Million Ways to Die in the West,2014-05-22,2014,40000000,86400000,116,6.8765,6.051,4344,en,"Comedy, Western",2,False,False,Released
+188222,Entourage,2015-06-03,2015,30000000,49263404,104,8.2125,6.24,1091,en,"Comedy, Drama",2,False,False,Released
+188927,Star Trek Beyond,2016-07-07,2016,185000000,343471816,122,5.7509,6.783,6997,en,"Action, Adventure, Science Fiction",3,True,False,Released
+190859,American Sniper,2014-12-25,2014,58800000,542300000,133,9.5006,7.412,13512,en,"War, Action",2,False,False,Released
+192136,Mandela: Long Walk to Freedom,2013-11-28,2013,35000000,27985788,141,7.1232,6.877,566,en,"Drama, History",2,False,False,Released
+192141,No Escape,2015-08-26,2015,5000000,54400000,103,5.1821,6.944,2688,en,"Thriller, Action",2,False,False,Released
+193610,The Other Woman,2014-04-16,2014,40000000,196800000,109,5.2305,6.4,3694,en,"Comedy, Romance",2,False,False,Released
+193756,Lone Survivor,2013-12-24,2013,40000000,149295601,121,7.0605,7.43,4660,en,"War, Action, Drama",3,False,False,Released
+194662,Birdman or (The Unexpected Virtue of Ignorance),2014-10-17,2014,18000000,103215094,120,7.1591,7.444,13447,en,"Drama, Comedy",2,False,False,Released
+196867,Annie,2014-12-18,2014,65000000,136853506,118,6.3518,6.236,1340,en,"Comedy, Drama, Family",3,False,False,Released
+197796,Beauty and the Beast,2014-02-12,2014,33000000,47430624,112,6.2497,6.2,2147,fr,"Fantasy, Romance",2,False,False,Released
+198184,Chappie,2015-03-04,2015,49000000,104399548,120,14.3932,6.787,8361,en,"Crime, Action, Science Fiction",3,False,False,Released
+198185,Million Dollar Arm,2014-05-09,2014,25000000,38307627,124,8.524,6.717,654,en,Drama,1,False,False,Released
+198277,Begin Again,2014-06-27,2014,8000000,63500000,104,6.7761,7.235,3960,en,"Comedy, Music, Romance, Drama",4,False,False,Released
+198663,The Maze Runner,2014-09-10,2014,34000000,348319861,113,15.2882,7.189,17925,en,"Action, Mystery, Science Fiction, Thriller",4,True,False,Released
+201085,Crimson Peak,2015-10-13,2015,55000000,74700000,119,5.5085,6.7,5185,en,"Horror, Mystery, Romance",3,False,False,Released
+201088,Blackhat,2015-01-13,2015,70000000,17752940,133,7.8463,5.515,2157,en,"Crime, Thriller, Action",3,False,False,Released
+203801,The Man from U.N.C.L.E.,2015-08-13,2015,75000000,110045109,116,12.8888,7.1,6765,en,"Comedy, Action, Adventure",3,False,False,Released
+203833,The Book Thief,2013-11-08,2013,19000000,76586316,131,5.6725,7.488,4484,en,Drama,1,False,False,Released
+203834,Jessabelle,2014-11-07,2014,1000000,23456897,90,5.348,5.42,846,en,"Thriller, Horror",2,False,False,Released
+204082,Homefront,2013-11-12,2013,22000000,51695362,100,6.8927,6.934,3758,en,"Action, Thriller",2,False,False,Released
+204436,Jack and the Cuckoo-Clock Heart,2014-01-29,2014,33746302,3484370,94,7.0563,7.213,750,fr,"Animation, Romance, Adventure, Drama, Fantasy",5,False,False,Released
+205584,Gods of Egypt,2016-02-25,2016,140000000,150680864,127,4.9317,5.69,4300,en,"Action, Adventure, Fantasy",3,False,False,Released
+205587,The Judge,2014-10-08,2014,40000000,84419388,141,5.348,7.329,4370,en,Drama,1,False,False,Released
+205596,The Imitation Game,2014-11-14,2014,14000000,233555708,113,10.7098,7.987,17882,en,"History, Drama, Thriller, War",4,False,False,Released
+205775,In the Heart of the Sea,2015-12-03,2015,100000000,93900000,122,5.3728,6.76,4305,en,"Thriller, Drama, Adventure, Action, History",5,False,False,Released
+206324,Bhaag Milkha Bhaag,2013-07-12,2013,4600000,25000000,186,5.9108,7.496,276,hi,"History, Drama",2,False,False,Released
+206487,Predestination,2014-08-28,2014,5500000,4942449,98,5.0182,7.417,6964,en,"Science Fiction, Thriller",2,False,False,Released
+206647,Spectre,2015-10-26,2015,245000000,880707597,148,8.9027,6.568,11109,en,"Action, Adventure, Thriller",3,True,False,Released
+207703,Kingsman: The Secret Service,2015-01-24,2015,81000000,414351546,129,10.4612,7.62,17639,en,"Crime, Comedy, Action, Adventure",4,True,False,Released
+207932,Inferno,2016-10-13,2016,75000000,220021259,122,5.4793,6.087,6560,en,"Mystery, Thriller, Action",3,True,False,Released
+209112,Batman v Superman: Dawn of Justice,2016-03-23,2016,250000000,874362803,152,13.1981,5.99,18802,en,"Action, Adventure, Fantasy",3,True,False,Released
+210577,Gone Girl,2014-10-01,2014,61000000,370890259,149,18.1229,7.9,19731,en,"Mystery, Thriller, Drama",3,False,False,Released
+210860,Mortdecai,2015-01-21,2015,60000000,47318560,107,6.836,5.5,2737,en,"Comedy, Adventure",2,False,False,Released
+212778,Chef,2014-05-08,2014,11000000,50440695,114,6.6174,7.116,3576,en,Comedy,1,False,False,Released
+214756,Ted 2,2015-06-25,2015,68000000,215863606,115,13.4375,6.315,7888,en,"Comedy, Fantasy",2,True,False,Released
+216015,Fifty Shades of Grey,2015-02-11,2015,40000000,569651467,125,19.359,5.872,12284,en,"Drama, Romance, Thriller",3,True,False,Released
+217993,Justice League: War,2014-01-21,2014,3500000,5155325,79,5.1106,7.4,1152,en,"Animation, Action",2,True,False,Released
+218836,Planes: Fire & Rescue,2014-07-17,2014,50000000,151165787,83,4.9949,6.2,908,en,"Animation, Comedy, Adventure, Family",4,True,False,Released
+219572,Police Story: Lockdown,2013-12-24,2013,35000000,94249025,110,5.1424,6.199,408,zh,"Action, Crime, Drama",3,True,False,Released
+220289,Coherence,2014-04-06,2014,50000,139745,89,5.3188,7.219,3311,en,"Thriller, Science Fiction",2,True,False,Released
+221902,"Two Days, One Night",2014-05-21,2014,7000000,9016922,95,6.6203,6.907,1006,fr,Drama,1,False,False,Released
+223485,Slow West,2015-05-15,2015,2000000,1617522,84,4.9337,6.7,1038,en,"Western, Drama, Adventure, Romance, Thriller",5,False,False,Released
+223702,Sausage Party,2016-07-11,2016,19000000,140705322,89,7.209,5.751,7649,en,"Adventure, Animation, Comedy, Fantasy",4,False,False,Released
+225574,Non-Stop,2014-02-26,2014,50000000,222809600,107,5.3155,6.811,5669,en,"Action, Thriller, Mystery",3,False,False,Released
+225886,Sex Tape,2014-07-17,2014,40000000,126069509,94,12.3455,5.408,4195,en,Comedy,1,False,False,Released
+226486,Tammy,2014-07-02,2014,20000000,100375432,97,5.0715,5.335,1266,en,Comedy,1,False,False,Released
+227159,Horrible Bosses 2,2014-11-12,2014,42000000,107645357,108,5.2551,6.176,4345,en,Comedy,1,True,False,Released
+227306,Unbroken,2014-12-25,2014,65000000,163400000,137,5.5958,7.4,4330,en,"Drama, War",2,True,False,Released
+228150,Fury,2014-10-15,2014,68000000,211817906,135,15.8856,7.541,12767,en,"War, Drama, Action",3,False,False,Released
+228161,Home,2015-03-18,2015,135000000,368871007,94,9.4434,6.788,4177,en,"Fantasy, Comedy, Animation, Science Fiction, Family",5,False,False,Released
+228165,The SpongeBob Movie: Sponge Out of Water,2015-01-28,2015,74000000,325186032,93,7.2473,6.097,2499,en,"Family, Comedy, Adventure, Animation, Fantasy",5,True,False,Released
+228326,The Book of Life,2014-10-01,2014,50000000,97437106,95,5.6539,7.5,2892,en,"Animation, Adventure, Comedy, Family, Fantasy",5,False,False,Released
+228967,The Interview,2014-12-25,2014,44000000,12342632,112,8.3663,6.2,6147,en,"Action, Comedy",2,False,False,Released
+232672,Blended,2014-05-21,2014,40000000,128000000,117,7.8636,6.893,3749,en,"Comedy, Romance",2,False,False,Released
+238615,Self/less,2015-07-10,2015,26000000,31807156,117,9.8327,6.416,3265,en,"Science Fiction, Action, Thriller",3,False,False,Released
+238636,The Purge: Anarchy,2014-07-17,2014,9000000,111928365,103,6.7934,6.628,6646,en,"Horror, Thriller",2,True,False,Released
+238713,Spy,2015-05-06,2015,65000000,235666219,120,7.9909,6.833,6334,en,"Action, Comedy, Crime",3,False,False,Released
+239563,St. Vincent,2014-10-09,2014,13000000,54837234,102,7.5039,7.113,2029,en,Comedy,1,False,False,Released
+240832,Lucy,2014-07-25,2014,40000000,469058574,89,10.5753,6.471,16886,en,"Action, Science Fiction",2,False,False,Released
+241239,A Most Violent Year,2014-12-31,2014,20000000,12007070,125,8.2941,6.606,1513,en,"Crime, Drama, Thriller",3,False,False,Released
+241254,The Prince,2014-08-22,2014,18000000,1289595,93,5.0123,4.923,506,en,"Thriller, Action",2,False,False,Released
+241259,Alice Through the Looking Glass,2016-05-25,2016,170000000,299457024,113,5.7941,6.56,6729,en,"Adventure, Family, Fantasy",3,True,False,Released
+242512,Ouija,2014-10-24,2014,5000000,103600000,89,6.02,5.134,2757,en,Horror,1,True,False,Released
+242582,Nightcrawler,2014-10-23,2014,8500000,47425835,118,12.3983,7.709,11555,en,"Crime, Drama, Thriller",3,False,False,Released
+243688,Poltergeist,2015-05-20,2015,35000000,95682614,93,5.1142,5.223,2372,en,Horror,1,True,False,Released
+243938,Hot Tub Time Machine 2,2015-02-20,2015,36000000,64800000,93,7.4503,5.186,1000,en,Comedy,1,True,False,Released
+244786,Whiplash,2014-10-10,2014,3300000,50307484,107,18.8245,8.374,16388,en,"Drama, Music",2,False,False,Released
+245891,John Wick,2014-10-22,2014,20000000,86085191,101,9.3538,7.454,20553,en,"Action, Thriller",2,True,False,Released
+246320,The Three Brothers: The Return,2014-02-12,2014,13640000,20193106,106,8.1378,5.044,470,fr,Comedy,1,True,False,Released
+246403,Tusk,2014-09-19,2014,3000000,1882074,102,4.9352,5.51,1577,en,"Comedy, Horror",2,False,False,Released
+246655,X-Men: Apocalypse,2016-05-18,2016,178000000,543934787,144,8.0286,6.52,13625,en,"Action, Adventure, Science Fiction, Fantasy",4,True,False,Released
+246741,What We Do in the Shadows,2014-06-19,2014,1600000,6300000,86,6.2421,7.549,3865,en,"Comedy, Horror",2,False,False,Released
+248705,The Visitors: Bastille Day,2016-03-23,2016,25868826,18552314,110,6.7388,4.153,716,fr,"Comedy, Fantasy",2,True,False,Released
+249070,Hitman: Agent 47,2015-08-20,2015,35000000,81967450,96,5.6628,5.901,3243,en,"Action, Crime, Thriller",3,True,False,Released
+249397,Nymphomaniac: Vol. II,2013-12-25,2013,2350000,4934725,124,8.01,6.708,3096,en,"Drama, Mystery",2,True,False,Released
+249660,God's Not Dead,2014-03-21,2014,17000000,29789000,113,5.6595,5.98,952,en,Drama,1,True,False,Released
+250546,Annabelle,2014-10-01,2014,6500000,257589952,99,6.1585,5.787,6492,en,Horror,1,True,False,Released
+252838,The Wedding Ringer,2015-01-16,2015,23000000,79799880,101,27.0784,6.464,1672,en,Comedy,1,False,False,Released
+253412,Everest,2015-09-10,2015,55000000,203427584,121,7.5706,6.826,5156,en,"Adventure, Drama, History",3,False,False,Released
+254128,San Andreas,2015-05-27,2015,110000000,473990832,114,5.879,6.243,8926,en,"Action, Drama, Thriller",3,False,False,Released
+254320,The Lobster,2015-10-15,2015,4000000,15700000,119,5.7403,7.024,6783,en,"Comedy, Drama, Romance",3,False,False,Released
+254470,Pitch Perfect 2,2015-05-07,2015,29000000,287144079,115,5.9618,6.8,5476,en,"Comedy, Music",2,True,False,Released
+256040,Bāhubali: The Beginning,2015-07-10,2015,25130430,90747520,159,7.2461,7.522,908,te,"Action, Drama",2,True,False,Released
+256591,Focus,2015-02-25,2015,50100000,153962963,105,6.4529,6.869,8203,en,"Romance, Comedy, Crime",3,False,False,Released
+256917,The Water Diviner,2014-12-25,2014,22500000,15520023,112,5.7441,6.793,1311,en,"War, Drama",2,False,False,Released
+256924,Danny Collins,2015-03-19,2015,10000000,10835752,107,5.02,6.747,574,en,"Music, Comedy, Drama",3,False,False,Released
+257091,Get Hard,2015-03-26,2015,40000000,111800000,100,6.0907,6.0,2865,en,Comedy,1,False,False,Released
+257211,The Intern,2015-09-23,2015,35000000,194564672,121,8.1666,7.227,7209,en,Comedy,1,False,False,Released
+257344,Pixels,2015-07-16,2015,88000000,244874809,106,10.5954,5.766,7953,en,"Action, Comedy, Science Fiction",3,False,False,Released
+257440,Term Life,2016-04-29,2016,16500000,21256,93,5.0839,5.955,321,en,"Thriller, Drama, Action, Mystery",4,False,False,Released
+257445,Goosebumps,2015-08-05,2015,58000000,158261424,103,5.852,6.31,3944,en,"Adventure, Horror, Comedy",3,True,False,Released
+258480,Carol,2015-11-20,2015,11800000,40272135,118,7.1337,7.5,3920,en,"Romance, Drama",2,False,False,Released
+258489,The Legend of Tarzan,2016-06-29,2016,180000000,356743061,109,6.4602,5.9,6447,en,"Fantasy, Action, Adventure",3,False,False,Released
+259316,Fantastic Beasts and Where to Find Them,2016-11-16,2016,180000000,809342332,133,7.7767,7.308,19558,en,"Fantasy, Adventure",2,True,False,Released
+259693,The Conjuring 2,2016-06-08,2016,40000000,322819915,134,7.9555,7.3,9065,en,Horror,1,True,False,Released
+259694,How to Be Single,2016-02-08,2016,38000000,112343513,110,5.8814,6.257,3324,en,"Comedy, Romance",2,False,False,Released
+260346,Taken 3,2014-12-16,2014,48000000,325800000,109,9.2541,6.259,6072,en,"Thriller, Action",2,True,False,Released
+260513,Incredibles 2,2018-06-14,2018,200000000,1243225667,118,13.7821,7.5,13548,en,"Action, Adventure, Animation, Family",4,True,False,Released
+260514,Cars 3,2017-06-15,2017,175000000,383925276,102,10.2047,6.9,6306,en,"Animation, Adventure, Comedy, Drama, Family",5,True,False,Released
+261023,Black Mass,2015-09-17,2015,53000000,99975678,123,4.9499,6.529,3545,en,"Drama, Crime, History",3,False,False,Released
+261392,American Ultra,2015-08-19,2015,28000000,27100000,96,6.0434,6.092,2918,en,"Action, Comedy",2,False,False,Released
+262500,Insurgent,2015-03-18,2015,110000000,297002527,119,8.3562,6.361,10356,en,"Action, Science Fiction, Thriller",3,True,False,Released
+262504,Allegiant,2016-03-09,2016,110000000,179246868,120,6.718,6.102,6908,en,"Adventure, Science Fiction, Action, Mystery",4,True,False,Released
+262841,Monster Trucks,2016-12-21,2016,125000000,64493915,104,5.2659,6.1,908,en,"Action, Comedy, Science Fiction",3,False,False,Released
+263109,Shaun the Sheep Movie,2015-02-05,2015,25000000,106209378,85,5.2836,7.0,1492,en,"Family, Animation, Comedy, Adventure",4,True,False,Released
+263115,Logan,2017-02-28,2017,97000000,619021436,137,9.4916,7.8,20199,en,"Action, Drama, Science Fiction",3,True,False,Released
+263341,"Crouching Tiger, Hidden Dragon: Sword of Destiny",2016-02-18,2016,20000000,38659039,103,5.9851,6.157,709,en,"Action, Adventure, Drama",3,True,False,Released
+263472,Knock Knock,2015-06-26,2015,10000000,6341684,99,6.5343,5.387,3437,en,"Horror, Thriller",2,False,False,Released
+264644,Room,2015-10-16,2015,13000000,35401758,118,5.7046,7.996,9598,en,"Drama, Thriller",2,False,False,Released
+264656,The Homesman,2014-05-18,2014,16000000,3442853,122,5.1007,6.5,853,en,"Western, Drama",2,False,False,Released
+264660,Ex Machina,2015-01-21,2015,15000000,36869414,108,7.7785,7.574,14082,en,"Drama, Science Fiction",2,False,False,Released
+265195,Wild Tales,2014-08-21,2014,4000000,31478893,122,5.6044,7.866,3691,es,"Drama, Thriller, Comedy",3,False,False,Released
+265208,Wild Card,2015-01-14,2015,30000000,6738764,92,7.9664,5.692,1900,en,"Thriller, Crime, Action",3,False,False,Released
+266639,Jem and the Holograms,2015-10-22,2015,5000000,2333684,119,5.6029,5.475,398,en,"Drama, Music",2,False,False,Released
+266856,The Theory of Everything,2014-11-07,2014,15000000,123726688,123,7.4258,7.833,11022,en,"Drama, Romance",2,False,False,Released
+267193,Grimsby,2016-02-24,2016,35000000,28000000,83,5.8578,5.959,2465,en,"Action, Comedy",2,False,False,Released
+267860,London Has Fallen,2016-03-02,2016,60000000,205754447,99,5.1839,6.22,5044,en,"Action, Thriller",2,True,False,Released
+267935,The BFG,2016-06-01,2016,140000000,195243411,117,6.3305,6.284,3587,en,"Adventure, Family, Fantasy",3,False,False,Released
+268531,Captain Underpants: The First Epic Movie,2017-06-01,2017,38000000,125427681,89,9.4954,6.28,1333,en,"Family, Comedy, Animation, Science Fiction, Action",5,True,False,Released
+268896,Pacific Rim: Uprising,2018-03-21,2018,150000000,290061297,111,6.9539,6.1,5258,en,"Action, Fantasy, Science Fiction, Adventure",4,True,False,Released
+268920,Hot Pursuit,2015-05-08,2015,35000000,51680201,87,5.3527,5.754,1708,en,"Action, Comedy",2,False,False,Released
+269149,Zootopia,2016-02-11,2016,150000000,1025521689,109,26.471,7.759,17791,en,"Animation, Adventure, Family, Comedy",4,True,False,Released
+270303,It Follows,2015-02-04,2015,2300000,23374076,101,8.7852,6.6,6826,en,"Horror, Mystery",2,True,False,Released
+270487,"Hail, Caesar!",2016-02-05,2016,22000000,63647656,106,5.1102,5.935,3964,en,"Comedy, Crime, Drama, Mystery, History",5,False,False,Released
+270774,Skiptrace,2016-07-21,2016,32000000,136579287,107,5.7987,5.7,747,en,"Action, Adventure, Crime, Comedy",4,False,False,Released
+270946,Penguins of Madagascar,2014-11-22,2014,132000000,373515621,92,11.1123,6.531,4419,en,"Family, Animation, Adventure, Comedy",4,False,False,Released
+271110,Captain America: Civil War,2016-04-27,2016,250000000,1155046416,147,12.202,7.447,23806,en,"Adventure, Action, Science Fiction",3,True,False,Released
+271674,Suite Française,2015-03-12,2015,15000000,9104716,103,5.7126,7.246,1137,en,"Drama, Romance, War",3,False,False,Released
+271718,Trainwreck,2015-07-17,2015,35000000,140795793,125,5.7186,5.8,2700,en,"Comedy, Romance",2,False,False,Released
+271969,Ben-Hur,2016-08-17,2016,100000000,94061311,125,6.9261,5.772,1764,en,"Action, History, Adventure, Drama",4,False,False,Released
+272693,The DUFF,2015-02-20,2015,8500000,43528634,100,6.1767,6.762,4453,en,"Romance, Comedy",2,False,False,Released
+273248,The Hateful Eight,2015-12-25,2015,44000000,155760117,188,9.7134,7.756,15096,en,"Drama, Mystery, Western",3,False,False,Released
+273477,Scouts Guide to the Zombie Apocalypse,2015-10-23,2015,15000000,14900000,93,12.1891,6.6,2093,en,"Comedy, Horror",2,False,False,Released
+273481,Sicario,2015-09-17,2015,30000000,84997446,122,10.46,7.416,9378,en,"Action, Crime, Thriller",3,True,False,Released
+274167,Daddy's Home,2015-12-25,2015,50000000,242786137,96,5.7651,6.295,3390,en,Comedy,1,True,False,Released
+274479,Joy,2015-12-24,2015,60000000,101134059,124,6.1912,6.55,4258,en,"Drama, Comedy",2,False,False,Released
+274854,The Last Witch Hunter,2015-10-21,2015,90000000,146936910,106,6.6318,6.011,3804,en,"Action, Adventure, Fantasy",3,True,False,Released
+274855,Geostorm,2017-10-12,2017,120000000,221600160,109,8.2909,6.111,5087,en,"Action, Science Fiction, Thriller",3,False,False,Released
+274857,King Arthur: Legend of the Sword,2017-05-10,2017,175000000,149175066,126,7.0813,6.55,5984,en,"Action, Drama, Fantasy",3,False,False,Released
+274870,Passengers,2016-12-21,2016,110000000,303144152,116,6.1651,7.0,14067,en,"Drama, Romance, Science Fiction",3,False,False,Released
+276907,Legend,2015-09-09,2015,25000000,42972994,132,7.5599,7.057,4209,en,"Crime, Thriller",2,False,False,Released
+277216,Straight Outta Compton,2015-08-11,2015,28000000,201634991,147,5.0463,7.777,4129,en,"Drama, Music, History",3,False,False,Released
+277685,Unfriended,2014-10-22,2014,1000000,64364198,83,6.2895,5.5,3497,en,"Horror, Mystery",2,True,False,Released
+278154,Ice Age: Collision Course,2016-06-23,2016,105000000,408579038,95,6.7929,6.1,4827,en,"Adventure, Animation, Family, Comedy, Science Fiction",5,True,False,Released
+278924,Mechanic: Resurrection,2016-08-25,2016,40000000,125729635,99,7.6152,6.04,3592,en,"Action, Crime, Thriller",3,True,False,Released
+278927,The Jungle Book,2016-04-07,2016,175000000,966550600,106,9.4569,6.868,8417,en,"Family, Adventure, Fantasy",3,False,False,Released
+280391,Animal Kingdom: Let's Go Ape,2015-04-08,2015,37580800,16294916,91,7.0372,5.249,363,fr,"Adventure, Comedy, Animation",3,False,False,Released
+280795,Haider,2014-10-02,2014,7000000,11500000,150,5.8113,7.2,246,hi,"Crime, Drama",2,False,False,Released
+280996,Mr. Holmes,2015-06-19,2015,11000000,29355203,104,5.1475,6.5,1941,en,"Drama, Crime, Family, Mystery",4,False,False,Released
+281338,War for the Planet of the Apes,2017-07-11,2017,150000000,490719763,140,8.4584,7.217,9609,en,"Drama, Science Fiction, War",3,True,False,Released
+281957,The Revenant,2015-12-25,2015,135000000,532950503,157,14.1668,7.539,19092,en,"Western, Drama, Adventure",3,False,False,Released
+282035,The Mummy,2017-06-06,2017,125000000,409231607,110,5.1018,5.518,7555,en,"Fantasy, Thriller, Action, Adventure, Horror",5,False,False,Released
+283366,Miss Peregrine's Home for Peculiar Children,2016-09-28,2016,110000000,296482446,127,7.6719,6.837,10400,en,"Fantasy, Adventure, Drama, Family",4,False,False,Released
+283566,Evangelion: 3.0+1.0 Thrice Upon a Time,2021-03-08,2021,29700000,93882453,155,9.6909,8.197,919,ja,"Animation, Action, Science Fiction, Drama",4,True,False,Released
+283995,Guardians of the Galaxy Vol. 2,2017-04-19,2017,200000000,863756051,137,15.0908,7.6,22713,en,"Science Fiction, Adventure, Action",3,True,False,Released
+284052,Doctor Strange,2016-10-25,2016,180000000,676343174,115,10.4264,7.4,23220,en,"Fantasy, Adventure, Action",3,True,False,Released
+284053,Thor: Ragnarok,2017-10-02,2017,180000000,855301806,131,11.2043,7.582,21791,en,"Action, Adventure, Science Fiction, Comedy",4,True,False,Released
+284054,Black Panther,2018-02-13,2018,200000000,1349926083,135,12.595,7.362,23253,en,"Action, Adventure, Science Fiction",3,True,False,Released
+284293,Still Alice,2014-12-05,2014,5000000,44779195,101,6.0408,7.467,3238,en,Drama,1,False,False,Released
+284296,Top Five,2014-12-12,2014,12000000,26117471,102,5.0818,6.081,492,en,"Drama, Comedy, Romance",3,False,False,Released
+286217,The Martian,2015-09-30,2015,108000000,631058917,141,12.5941,7.692,20917,en,"Drama, Adventure, Science Fiction",3,False,False,Released
+287424,Maggie,2015-05-08,2015,4000000,187112,95,5.4655,5.403,1661,en,"Horror, Drama, Science Fiction",3,False,False,Released
+287590,Saint Seiya: Legend of Sanctuary,2014-06-21,2014,8000000,17150803,93,6.4071,6.643,714,ja,"Action, Animation, Fantasy",3,True,False,Released
+287947,Shazam!,2019-03-29,2019,80000000,367799011,132,6.7737,7.0,10091,en,"Action, Comedy, Fantasy",3,True,False,Released
+290098,The Handmaiden,2016-06-01,2016,8575000,38600000,145,15.1937,8.2,4218,ko,"Thriller, Drama, Romance",3,False,False,Released
+290250,The Nice Guys,2016-05-15,2016,50000000,71261763,116,6.1515,7.127,8494,en,"Comedy, Crime, Action",3,False,False,Released
+290595,The Huntsman: Winter's War,2016-04-06,2016,115000000,164989338,114,4.9451,6.3,4994,en,"Action, Adventure, Drama",3,True,False,Released
+290859,Terminator: Dark Fate,2019-10-23,2019,185000000,261119292,128,7.139,6.4,5563,en,"Science Fiction, Action, Adventure, Thriller",4,True,False,Released
+290864,Kung Fu Jungle,2014-10-31,2014,25000000,129115,100,5.1776,6.784,508,zh,"Action, Thriller, Crime, Adventure",4,False,False,Released
+291328,Rules Don't Apply,2016-11-23,2016,25000000,3900000,127,8.5802,5.747,495,en,"Romance, Comedy, Drama",3,False,False,Released
+291805,Now You See Me 2,2016-06-02,2016,120000000,334897606,129,8.1758,6.828,11423,en,"Thriller, Crime",2,True,False,Released
+293167,Kong: Skull Island,2017-03-08,2017,185000000,566652812,118,9.022,6.551,11007,en,"Action, Adventure, Fantasy",3,False,False,Released
+293660,Deadpool,2016-02-09,2016,58000000,782837347,108,18.633,7.622,32444,en,"Action, Adventure, Comedy",3,True,False,Released
+293670,The Wailing,2016-05-12,2016,10951000,49851770,156,6.3076,7.373,1997,ko,"Horror, Mystery",2,False,False,Released
+293863,The Age of Adaline,2015-04-16,2015,25000000,65663276,112,6.6773,7.468,7034,en,"Romance, Fantasy, Drama",3,False,False,Released
+294254,Maze Runner: The Scorch Trials,2015-09-09,2015,61000000,312296056,131,6.8961,6.729,10910,en,"Science Fiction, Action, Thriller, Adventure",4,True,False,Released
+294272,Pete's Dragon,2016-08-10,2016,65000000,143695338,103,6.2885,6.38,2297,en,"Adventure, Family, Fantasy",3,False,False,Released
+295964,Burnt,2015-10-02,2015,20000000,36606743,100,5.5371,6.527,3543,en,Drama,1,False,False,Released
+296096,Me Before You,2016-06-01,2016,20000000,207945075,110,12.4737,7.919,13090,en,"Drama, Romance",2,False,False,Released
+296098,Bridge of Spies,2015-10-15,2015,40000000,165478348,141,6.9192,7.238,7197,en,"Thriller, Drama",2,False,False,Released
+296099,Vacation,2015-07-28,2015,31000000,104400000,99,7.8656,6.311,3925,en,"Comedy, Adventure",2,False,False,Released
+296524,Deepwater Horizon,2016-09-28,2016,110000000,121790376,107,6.7233,6.893,4830,en,"Drama, Action",2,False,False,Released
+297222,PK,2014-12-18,2014,13000000,118920000,153,10.0906,7.697,1128,hi,"Comedy, Drama, Science Fiction",3,False,False,Released
+297725,The Man Who Killed Don Quixote,2018-05-19,2018,19116000,2433457,133,5.2702,6.74,1067,en,"Adventure, Comedy",2,False,False,Released
+297761,Suicide Squad,2016-08-03,2016,175000000,749200054,122,6.1934,5.918,21929,en,"Action, Adventure, Fantasy",3,True,False,Released
+297762,Wonder Woman,2017-05-30,2017,149000000,823970682,141,15.8387,7.208,20748,en,"Action, Adventure, Fantasy",3,True,False,Released
+297802,Aquaman,2018-12-07,2018,160000000,1152028393,143,13.4106,6.866,14771,en,"Action, Adventure, Fantasy",3,True,False,Released
+298250,Jigsaw,2017-10-25,2017,10000000,104223315,91,5.44,6.216,3908,en,"Horror, Mystery",2,True,False,Released
+298312,The Visit,2015-09-10,2015,5000000,98450062,94,5.4328,6.323,5093,en,"Horror, Thriller",2,False,False,Released
+298618,The Flash,2023-06-13,2023,220000000,271333313,144,12.1173,6.6,4881,en,"Action, Science Fiction, Adventure",3,False,False,Released
+299054,Expend4bles,2023-09-15,2023,100000000,37917985,103,9.5766,6.073,1824,en,"Action, Adventure, Thriller",3,True,False,Released
+299534,Avengers: Endgame,2019-04-24,2019,356000000,2799439100,181,19.5947,8.235,27357,en,"Adventure, Science Fiction, Action",3,True,False,Released
+299536,Avengers: Infinity War,2018-04-25,2018,300000000,2052415039,149,28.7455,8.2,31587,en,"Adventure, Action, Science Fiction",3,True,False,Released
+299537,Captain Marvel,2019-03-06,2019,152000000,1131416446,124,10.1569,6.786,16571,en,"Action, Adventure, Science Fiction",3,True,False,Released
+299687,The 5th Wave,2016-01-14,2016,38000000,109906372,112,6.3585,5.938,5957,en,"Science Fiction, Adventure, Action",3,False,False,Released
+300668,Annihilation,2018-02-22,2018,40000000,43070915,115,8.0743,6.439,9238,en,"Science Fiction, Horror",2,False,False,Released
+300669,Don't Breathe,2016-06-08,2016,9900000,158906350,89,5.3237,7.015,7866,en,"Horror, Thriller, Crime",3,True,False,Released
+300671,13 Hours: The Secret Soldiers of Benghazi,2016-01-14,2016,50000000,69411370,144,7.7948,7.27,3878,en,"War, Action, History, Drama, Thriller",5,False,False,Released
+301528,Toy Story 4,2019-06-19,2019,175000000,1073841394,100,13.0143,7.5,10396,en,"Family, Comedy, Animation, Adventure",4,True,False,Released
+302349,Iron Sky: The Coming Race,2019-01-25,2019,17500000,392166,93,5.0674,5.174,445,en,"Action, Comedy, Fantasy, Science Fiction",4,True,False,Released
+302699,Central Intelligence,2016-06-15,2016,50000000,216972543,107,7.3785,6.4,6274,en,"Action, Comedy",2,False,False,Released
+302946,The Accountant,2016-10-13,2016,44000000,155160045,128,5.7247,7.132,7222,en,"Crime, Thriller, Drama",3,True,False,Released
+303857,Dragon Ball Z: Resurrection 'F',2015-04-18,2015,5000000,61768190,93,6.4173,6.857,1988,ja,"Action, Animation, Science Fiction",3,True,False,Released
+303991,Demolition,2016-04-06,2016,10000000,4366460,101,6.1722,6.837,2447,en,"Comedy, Drama",2,False,False,Released
+305470,Power Rangers,2017-03-23,2017,105000000,142300000,124,5.2307,6.25,4587,en,"Action, Adventure, Science Fiction",3,False,False,Released
+307081,Southpaw,2015-03-24,2015,30000000,91709827,123,9.1027,7.361,5742,en,"Action, Drama",2,False,False,Released
+308084,Tangerine,2015-07-10,2015,100000,925000,87,5.6798,6.9,786,en,"Comedy, Drama",2,False,False,Released
+308266,War Dogs,2016-08-18,2016,50000000,86234523,114,6.7444,6.938,5385,en,"Comedy, Crime, Drama",3,False,False,Released
+308531,Teenage Mutant Ninja Turtles: Out of the Shadows,2016-06-01,2016,135000000,245623848,112,5.7995,6.0,3745,en,"Action, Adventure, Comedy, Family, Science Fiction",5,True,False,Released
+310131,The Witch,2016-02-19,2016,4000000,40423945,92,7.9898,6.996,7542,en,"Horror, Fantasy, Drama",3,False,False,Released
+310307,The Founder,2016-11-24,2016,15000000,24121245,115,5.869,7.138,5316,en,"Drama, History",2,False,False,Released
+310593,Youth,2015-05-20,2015,13360000,2000000,125,7.1837,6.9,2178,it,"Comedy, Drama, Romance",3,False,False,Released
+311324,The Great Wall,2016-12-16,2016,150000000,331957105,103,6.5905,6.025,5473,en,"Action, Adventure, Fantasy",3,False,False,Released
+312221,Creed,2015-11-25,2015,37000000,173600000,133,10.651,7.404,7862,en,Drama,1,True,False,Released
+313369,La La Land,2016-12-01,2016,30000000,509183536,129,12.0258,7.898,17907,en,"Comedy, Drama, Romance",3,False,False,Released
+314365,Spotlight,2015-11-06,2015,20000000,98690254,129,6.3728,7.816,8686,en,"Drama, History",2,False,False,Released
+315011,Shin Godzilla,2016-07-29,2016,15000000,78053145,120,10.4983,7.204,1529,ja,"Action, Science Fiction, Horror",3,False,False,Released
+315162,Puss in Boots: The Last Wish,2022-12-07,2022,90000000,484700000,103,12.7514,8.203,8669,en,"Animation, Adventure, Fantasy, Comedy, Family",5,True,False,Released
+315635,Spider-Man: Homecoming,2017-07-05,2017,175000000,880978185,133,17.3538,7.329,22926,en,"Action, Adventure, Science Fiction",3,True,False,Released
+315837,Ghost in the Shell,2017-03-29,2017,110000000,169801921,107,10.1895,6.106,8465,en,"Science Fiction, Drama, Action",3,False,False,Released
+316029,The Greatest Showman,2017-12-20,2017,84000000,459066134,105,8.8348,7.9,9945,en,Drama,1,False,False,Released
+317442,The Last: Naruto the Movie,2014-12-06,2014,750000,19840000,114,8.2847,7.5,2367,ja,"Action, Romance, Animation",3,True,False,Released
+318846,The Big Short,2015-12-11,2015,28000000,133346506,131,8.4958,7.36,9699,en,"Comedy, Drama",2,False,False,Released
+318917,Look Who's Back,2015-10-08,2015,3196621,25513752,116,5.0769,6.8,1901,de,Comedy,1,False,False,Released
+320288,Dark Phoenix,2019-06-05,2019,200000000,252442974,114,7.3793,5.962,6979,en,"Science Fiction, Action, Adventure",3,True,False,Released
+321612,Beauty and the Beast,2017-03-16,2017,160000000,1266115964,129,9.9815,6.968,15935,en,"Family, Fantasy, Romance",3,False,False,Released
+324552,John Wick: Chapter 2,2017-02-08,2017,40000000,171539887,122,12.6716,7.337,14046,en,"Action, Thriller, Crime",3,True,False,Released
+324668,Jason Bourne,2016-07-27,2016,120000000,415484914,123,5.699,6.371,6112,en,"Action, Adventure, Thriller",3,True,False,Released
+324786,Hacksaw Ridge,2016-10-07,2016,40000000,175302354,139,13.3338,8.189,14653,en,"Drama, History, War",3,False,False,Released
+324849,The Lego Batman Movie,2017-02-08,2017,80000000,311950384,104,5.9693,7.236,5326,en,"Animation, Action, Comedy, Family",4,False,False,Released
+324852,Despicable Me 3,2017-06-15,2017,80000000,1034800131,90,5.8877,6.464,7560,en,"Action, Animation, Comedy, Family, Adventure",5,True,False,Released
+324857,Spider-Man: Into the Spider-Verse,2018-12-06,2018,90000000,394884133,117,18.0266,8.393,16953,en,"Animation, Action, Adventure, Science Fiction",4,True,False,Released
+325346,The Hollars,2016-08-25,2016,3800000,1016985,88,6.0889,6.3,329,en,"Drama, Comedy",2,False,False,Released
+329865,Arrival,2016-11-10,2016,47000000,203388186,116,14.4577,7.624,19065,en,"Drama, Science Fiction, Mystery",3,False,False,Released
+329996,Dumbo,2019-03-27,2019,170000000,353284621,112,6.1891,6.588,4495,en,"Family, Fantasy, Adventure",3,False,False,Released
+330457,Frozen II,2019-11-20,2019,150000000,1453683476,103,8.9824,7.2,10183,en,"Family, Animation, Adventure, Comedy, Fantasy",5,True,False,Released
+330459,Rogue One: A Star Wars Story,2016-12-14,2016,200000000,1056057273,133,6.7736,7.504,16206,en,"Action, Adventure, Science Fiction",3,False,False,Released
+330764,The Brand New Testament,2015-09-02,2015,8700000,15709652,114,6.2482,6.641,1742,fr,"Comedy, Fantasy",2,False,False,Released
+331313,Keeping Up with the Joneses,2016-10-20,2016,40000000,29900000,105,5.2848,6.1,2123,en,"Action, Comedy",2,False,False,Released
+331482,Little Women,2019-12-25,2019,40000000,332103783,135,8.6054,7.9,6740,en,"Drama, Romance, History",3,False,False,Released
+332210,Storks,2016-09-22,2016,70000000,182379278,87,4.9374,6.668,2480,en,"Adventure, Animation, Comedy, Family",4,False,False,Released
+332562,A Star Is Born,2018-10-03,2018,36000000,436388866,136,5.8053,7.493,12137,en,"Music, Drama, Romance",3,False,False,Released
+332835,Piku,2015-05-08,2015,5500000,22159216,123,5.3337,7.111,212,hi,"Comedy, Drama",2,False,False,Released
+333339,Ready Player One,2018-03-28,2018,175000000,607274134,140,11.0193,7.584,16662,en,"Adventure, Action, Science Fiction",3,False,False,Released
+333371,10 Cloverfield Lane,2016-03-10,2016,15000000,110216998,104,5.9438,6.999,8545,en,"Thriller, Science Fiction, Drama, Horror",4,False,False,Released
+333484,The Magnificent Seven,2016-09-14,2016,90000000,162400000,132,8.3732,6.482,6309,en,"Adventure, Action, Western",3,False,False,Released
+333667,Rock Dog,2016-07-08,2016,60000000,23270926,90,5.5544,6.2,312,en,"Animation, Adventure, Comedy, Family, Music",5,True,False,Released
+334533,Captain Fantastic,2016-07-08,2016,5000000,23123592,118,6.8456,7.888,6757,en,"Adventure, Drama",2,False,False,Released
+334541,Manchester by the Sea,2016-11-17,2016,9000000,79000000,138,6.4383,7.551,6321,en,Drama,1,False,False,Released
+335787,Uncharted,2022-02-10,2022,120000000,407141258,116,8.0334,6.873,6648,en,"Action, Adventure",2,True,False,Released
+335796,Ouija: Origin of Evil,2016-10-20,2016,9000000,81831866,99,6.1172,6.153,2596,en,Horror,1,True,False,Released
+335797,Sing,2016-11-23,2016,75000000,634151679,108,8.4942,7.1,8356,en,"Family, Comedy, Music, Animation",4,True,False,Released
+335977,Indiana Jones and the Dial of Destiny,2023-06-25,2023,294700000,383963057,155,10.1271,6.5,4033,en,"Adventure, Action",2,True,False,Released
+335983,Venom,2018-09-28,2018,116000000,856085151,112,11.3748,6.826,17063,en,"Science Fiction, Action",2,True,False,Released
+335984,Blade Runner 2049,2017-10-04,2017,150000000,259239658,164,19.7865,7.589,14870,en,"Science Fiction, Drama",2,True,False,Released
+335988,Transformers: The Last Knight,2017-06-16,2017,217000000,605425157,154,6.9883,6.05,6626,en,"Action, Adventure, Science Fiction",3,True,False,Released
+336843,Maze Runner: The Death Cure,2018-01-10,2018,62000000,288175335,143,7.9505,7.084,8300,en,"Science Fiction, Action, Adventure, Thriller",4,True,False,Released
+337167,Fifty Shades Freed,2018-01-17,2018,55000000,371985018,105,11.4079,6.674,8304,en,"Drama, Romance",2,True,False,Released
+337170,American Made,2017-08-18,2017,50000000,133511855,115,6.7853,6.9,4895,en,"Action, Comedy, Crime, Drama",4,False,False,Released
+337339,The Fate of the Furious,2017-04-12,2017,250000000,1236000000,136,8.2206,6.9,10724,en,"Action, Crime, Thriller",3,True,False,Released
+337401,Mulan,2020-09-04,2020,200000000,69965374,115,6.9118,6.835,6986,en,"Adventure, Fantasy, Action",3,False,False,Released
+337404,Cruella,2021-05-26,2021,200000000,233503234,134,13.1282,7.974,9942,en,"Comedy, Crime, Adventure",3,False,False,Released
+338762,Bloodshot,2020-03-05,2020,42000000,39861118,110,7.225,6.684,5194,en,"Action, Science Fiction, Adventure",3,False,False,Released
+338952,Fantastic Beasts: The Crimes of Grindelwald,2018-11-14,2018,200000000,654900000,134,5.5469,6.836,11378,en,"Fantasy, Adventure",2,True,False,Released
+338953,Fantastic Beasts: The Secrets of Dumbledore,2022-04-06,2022,200000000,407200000,142,8.3043,6.628,5018,en,"Fantasy, Adventure",2,True,False,Released
+338967,Zombieland: Double Tap,2019-10-09,2019,42000000,122810399,99,5.2808,6.904,6167,en,"Horror, Comedy",2,True,False,Released
+338970,Tomb Raider,2018-03-05,2018,94000000,274650803,118,7.2169,6.369,8263,en,"Action, Adventure, Fantasy",3,False,False,Released
+339259,The Man with the Iron Heart,2017-05-25,2017,32679734,4412639,120,5.604,6.548,815,en,"War, Action, History, Thriller",4,False,False,Released
+339403,Baby Driver,2017-06-28,2017,34000000,226945087,113,11.3422,7.442,16641,en,"Action, Crime",2,False,False,Released
+339846,Baywatch,2017-05-25,2017,69000000,177900000,116,8.5045,6.084,8436,en,"Comedy, Action, Crime",3,False,False,Released
+339877,Loving Vincent,2017-06-22,2017,5500000,42187665,95,6.4481,7.986,2581,en,"Animation, Drama, History",3,False,False,Released
+339964,Valerian and the City of a Thousand Planets,2017-07-19,2017,177200000,225973340,137,8.0372,6.629,7892,en,"Adventure, Science Fiction, Action",3,False,False,Released
+340102,The New Mutants,2020-04-02,2020,67000000,49169594,94,5.9057,6.083,3658,en,"Science Fiction, Horror, Action",3,True,False,Released
+340176,Tag,2015-05-11,2015,1250000,995024,85,6.0926,6.485,394,ja,"Horror, Action",2,False,False,Released
+340676,Personal Shopper,2016-12-14,2016,6000000,1305195,106,6.0646,5.926,1300,fr,"Drama, Mystery, Thriller",3,False,False,Released
+340837,A Cure for Wellness,2017-02-15,2017,40000000,26620002,146,6.878,6.4,4130,en,"Horror, Mystery, Science Fiction",3,False,False,Released
+340945,USS Indianapolis: Men of Courage,2016-09-22,2016,40000000,2158568,128,5.2262,5.868,650,en,"Action, War",2,False,False,Released
+341013,Atomic Blonde,2017-07-26,2017,30000000,100014025,115,6.8699,6.434,6554,en,"Action, Adventure, Thriller",3,False,False,Released
+341174,Fifty Shades Darker,2017-02-08,2017,55000000,381545846,118,6.765,6.473,7889,en,"Drama, Romance",2,True,False,Released
+342473,Ballerina,2016-12-14,2016,30000000,109573511,89,5.6931,7.199,1971,en,"Animation, Adventure, Comedy, Family",4,False,False,Released
+343611,Jack Reacher: Never Go Back,2016-10-19,2016,60000000,162100000,118,8.6682,6.004,5252,en,"Action, Thriller, Drama, Crime",4,True,False,Released
+343668,Kingsman: The Golden Circle,2017-09-20,2017,104000000,410902662,141,6.8787,6.948,11010,en,"Action, Adventure, Comedy, Crime",4,True,False,Released
+345887,The Equalizer 2,2018-07-19,2018,62000000,190400157,121,7.2088,6.781,5859,en,"Action, Thriller, Crime",3,True,False,Released
+345938,The Shack,2017-03-02,2017,20000000,96942115,132,6.9144,7.493,2226,en,"Drama, Family",2,False,False,Released
+345940,The Meg,2018-08-09,2018,150000000,530517320,113,8.5366,6.247,8105,en,"Action, Science Fiction, Horror",3,True,False,Released
+346364,It,2017-09-06,2017,35000000,719766009,135,13.3743,7.2,20136,en,"Horror, Thriller, Drama",3,True,False,Released
+346648,Paddington 2,2017-11-09,2017,40000000,290132513,104,5.894,7.47,2724,en,"Adventure, Comedy, Family",3,True,False,Released
+346672,Underworld: Blood Wars,2016-11-24,2016,35000000,81093313,91,4.9497,5.911,3890,en,"Fantasy, Action, Thriller, Science Fiction, Horror",5,True,False,Released
+346698,Barbie,2023-07-19,2023,145000000,1447138421,114,21.8292,6.9,10853,en,"Comedy, Adventure",2,False,False,Released
+346808,Momentum,2015-10-15,2015,20000000,133332,96,4.9525,5.655,569,en,"Action, Crime, Thriller",3,False,False,Released
+346910,The Predator,2018-09-05,2018,88000000,160542134,107,9.6255,5.625,5064,en,"Science Fiction, Action, Thriller",3,True,False,Released
+348350,Solo: A Star Wars Story,2018-05-15,2018,250000000,392952373,135,8.2833,6.557,9143,en,"Science Fiction, Adventure, Action",3,False,False,Released
+351286,Jurassic World: Fallen Kingdom,2018-06-06,2018,170000000,1310469037,129,9.3027,6.532,12611,en,"Action, Adventure, Science Fiction, Thriller",4,True,False,Released
+351809,To Steal from a Thief,2016-03-03,2016,6700000,9074836,96,5.3798,6.253,386,es,"Crime, Thriller",2,False,False,Released
+352173,Drishyam,2015-07-30,2015,4600000,18000000,163,6.0754,7.55,474,hi,"Mystery, Thriller, Drama",3,True,False,Released
+353081,Mission: Impossible - Fallout,2018-07-25,2018,178000000,791658205,147,9.5286,7.448,9000,en,"Action, Adventure",2,True,False,Released
+353486,Jumanji: Welcome to the Jungle,2017-12-09,2017,90000000,995339117,119,8.4309,6.817,14329,en,"Adventure, Comedy, Fantasy, Action",4,True,False,Released
+353491,The Dark Tower,2017-08-03,2017,60000000,113231078,95,6.3639,5.788,5462,en,"Fantasy, Action, Science Fiction",3,False,False,Released
+354859,The Promise,2016-12-02,2016,90000000,12448676,133,5.4368,6.9,497,en,"History, Romance, Drama",3,False,False,Released
+354912,Coco,2017-10-27,2017,175000000,814641172,105,19.3091,8.198,20732,en,"Family, Animation, Music, Adventure",4,True,False,Released
+356305,Why Him?,2016-12-22,2016,38000000,118102725,111,5.213,6.38,4361,en,Comedy,1,False,False,Released
+359724,Ford v Ferrari,2019-11-13,2019,97600000,225508210,153,9.4138,8.005,8813,en,"Drama, Action, History",3,False,False,Released
+359940,"Three Billboards Outside Ebbing, Missouri",2017-12-01,2017,15000000,162729321,115,6.3329,8.061,10748,en,"Crime, Drama",2,False,False,Released
+360814,Dangal,2016-12-21,2016,10400000,311000000,161,5.4105,7.9,1121,hi,"Drama, Family, Comedy",3,False,False,Released
+360920,The Grinch,2018-11-08,2018,75000000,508600000,85,8.6856,6.872,4395,en,"Family, Comedy, Animation",3,False,False,Released
+361743,Top Gun: Maverick,2022-05-21,2022,170000000,1488732821,131,21.6382,8.155,10657,en,"Action, Drama",2,True,False,Released
+362045,Bajirao Mastani,2015-12-18,2015,19500000,56000000,158,5.9592,7.3,299,hi,"History, Romance, Drama",3,False,False,Released
+363088,Ant-Man and the Wasp,2018-07-04,2018,140000000,622674139,119,6.3667,6.905,14032,en,"Action, Adventure, Science Fiction",3,True,False,Released
+363676,Sully,2016-09-07,2016,60000000,240800000,96,6.4423,7.2,7624,en,"Drama, History",2,False,False,Released
+364689,Ferdinand,2017-12-09,2017,111000000,295038508,108,7.8346,7.215,3048,en,"Animation, Family, Adventure, Comedy",4,False,False,Released
+365177,Borderlands,2024-08-07,2024,115000000,33017367,101,6.9615,5.592,1426,en,"Action, Science Fiction, Comedy",3,False,False,Released
+365620,Ferrari,2023-12-14,2023,95000000,39220516,131,5.5927,6.377,1216,en,"History, Drama",2,False,False,Released
+366672,Paws of Fury: The Legend of Hank,2022-07-14,2022,45000000,42500000,94,6.6751,6.636,323,en,"Animation, Adventure, Comedy, Family",4,False,False,Released
+369885,Allied,2016-11-23,2016,106000000,119520023,124,6.1696,6.803,4736,en,"Action, Drama, War, Romance, Thriller",5,False,False,Released
+369972,First Man,2018-10-10,2018,70000000,105713218,141,6.5363,7.043,5589,en,"History, Drama",2,False,False,Released
+370172,No Time to Die,2021-09-29,2021,250000000,774153024,163,8.6105,7.347,6957,en,"Action, Thriller, Adventure",3,True,False,Released
+370665,Dilwale,2015-12-18,2015,26000000,61000000,158,5.9354,6.6,337,hi,"Crime, Action, Comedy",3,False,False,Released
+372058,Your Name.,2016-08-26,2016,7500000,405320132,106,22.9895,8.478,12345,ja,"Animation, Romance, Drama",3,False,False,Released
+373571,Godzilla: King of the Monsters,2019-05-29,2019,170000000,387300138,132,8.2702,6.686,6609,en,"Science Fiction, Action",2,True,False,Released
+374465,Things to Come,2016-04-06,2016,2100000,282382,102,5.0369,6.5,334,fr,Drama,1,False,False,Released
+374720,Dunkirk,2017-07-19,2017,150000000,527000000,107,8.2997,7.449,17374,en,"War, Action, Drama",3,False,False,Released
+375262,The Favourite,2018-11-23,2018,15000000,95918706,120,6.1473,7.495,5842,en,"History, Comedy, Drama",3,False,False,Released
+375588,Robin Hood,2018-11-03,2018,100000000,86493046,116,7.3524,5.9,3110,en,"Adventure, Action, Thriller, Fantasy",4,False,False,Released
+376659,Bad Moms,2016-07-28,2016,20000000,183936074,100,6.8757,6.49,4219,en,Comedy,1,True,False,Released
+376812,Sultan,2016-07-06,2016,10400000,102000000,170,5.7759,6.903,252,hi,"Drama, Action, Romance",3,False,False,Released
+376866,Jackie,2016-12-02,2016,9000000,13960394,100,5.6319,6.5,2415,en,Drama,1,False,False,Released
+376867,Moonlight,2016-10-21,2016,4000000,65046687,111,5.5745,7.358,7442,en,Drama,1,False,False,Released
+376869,Neerja,2016-02-19,2016,2900000,17618280,122,5.2853,7.275,233,hi,"Drama, Thriller",2,False,False,Released
+377273,Aquarius,2016-09-01,2016,762241,285930,147,5.0012,7.5,503,pt,Drama,1,False,False,Released
+378236,The Emoji Movie,2017-07-23,2017,50000000,216909830,86,5.4701,5.397,3276,en,"Animation, Family, Comedy",3,False,False,Released
+379149,The Foreigner,2017-09-28,2017,35000000,145374099,113,6.7755,7.0,2876,en,"Action, Thriller, Crime",3,False,False,Released
+379686,Space Jam: A New Legacy,2021-07-08,2021,150000000,163692228,115,12.5962,6.648,4186,en,"Family, Comedy, Adventure, Animation, Science Fiction",5,True,False,Released
+381283,mother!,2017-09-13,2017,30000000,44516999,121,5.141,6.961,7019,en,"Horror, Drama",2,False,False,Released
+381284,Hidden Figures,2016-12-10,2016,25000000,235957472,127,9.9291,8.044,10294,en,"Drama, History",2,False,False,Released
+381288,Split,2017-01-19,2017,9000000,278454358,117,12.4826,7.342,18167,en,"Horror, Thriller",2,False,False,Released
+381719,Peter Rabbit,2018-02-07,2018,50000000,351266433,93,7.0986,6.691,1888,en,"Animation, Adventure, Family",3,True,False,Released
+381890,The Mermaid,2016-02-08,2016,60720000,553810228,94,7.6325,6.543,479,zh,"Comedy, Fantasy, Romance",3,False,False,Released
+383498,Deadpool 2,2018-05-15,2018,110000000,785896632,120,10.6698,7.489,19001,en,"Action, Comedy, Adventure",3,True,False,Released
+384018,Fast & Furious Presents: Hobbs & Shaw,2019-07-31,2019,200000000,760098996,137,11.7762,6.836,7660,en,"Action, Adventure, Comedy",3,False,False,Released
+384680,Hostiles,2017-12-22,2017,55000000,36976336,134,6.5368,6.948,2468,en,"Drama, Western, History, Adventure",4,False,False,Released
+385103,Scoob!,2020-07-08,2020,90000000,28600000,93,5.6408,7.0,1787,en,"Animation, Comedy, Family, Mystery",4,False,False,Released
+385128,F9,2021-05-19,2021,200000000,726229501,143,6.8148,7.016,7617,en,"Action, Adventure, Crime",3,True,False,Released
+385687,Fast X,2023-05-17,2023,340000000,704709660,142,20.1037,7.002,6228,en,"Action, Crime, Thriller",3,True,False,Released
+388399,Patriots Day,2016-12-12,2016,45000000,50548152,133,5.3961,7.066,2805,en,"Action, Crime, Drama, History, Thriller",5,False,False,Released
+390043,The Hitman's Bodyguard,2017-08-16,2017,30000000,176586701,118,24.1685,6.892,6572,en,"Action, Comedy, Crime, Thriller",4,True,False,Released
+390497,Tunnel,2016-08-10,2016,1000000,52444295,126,6.0967,7.293,643,ko,"Thriller, Drama",2,False,False,Released
+391713,Lady Bird,2017-09-01,2017,10000000,79000000,94,6.6827,7.252,8931,en,"Drama, Comedy",2,False,False,Released
+392044,Murder on the Orient Express,2017-11-03,2017,55000000,352800000,114,6.7056,6.7,10434,en,"Mystery, Drama, Crime",3,True,False,Released
+393457,Fences,2016-12-16,2016,24000000,64400000,139,6.6688,6.873,2773,en,Drama,1,False,False,Released
+394117,The Florida Project,2017-10-06,2017,2000000,11303040,112,5.019,7.429,3044,en,Drama,1,False,False,Released
+395834,Wind River,2017-08-03,2017,11000000,44998252,107,7.0027,7.434,5675,en,"Crime, Mystery, Drama, Thriller",4,True,False,Released
+395991,Only the Brave,2017-09-22,2017,38000000,25754775,133,5.8679,7.5,1810,en,"Drama, History",2,False,False,Released
+395992,Life,2017-03-22,2017,58000000,100541806,104,7.1523,6.449,7826,en,"Horror, Science Fiction, Mystery",3,False,False,Released
+396371,Molly's Game,2017-12-07,2017,30000000,59284015,141,4.9996,7.149,3957,en,"Drama, Crime",2,False,False,Released
+396422,Annabelle: Creation,2017-08-03,2017,15000000,306592201,110,6.1561,6.605,5938,en,Horror,1,True,False,Released
+396535,Train to Busan,2016-07-20,2016,8500000,87547518,118,15.7753,7.747,8225,ko,"Horror, Thriller, Action, Adventure",4,True,False,Released
+396806,Anon,2018-05-03,2018,20000000,1197741,100,6.1024,5.996,1708,en,"Science Fiction, Crime, Mystery, Thriller",4,False,False,Released
+397243,The Autopsy of Jane Doe,2016-12-21,2016,4000000,6170043,86,6.509,6.831,4635,en,"Horror, Mystery",2,False,False,Released
+397567,Along with the Gods: The Two Worlds,2017-12-20,2017,18300000,125983972,139,8.192,8.0,1167,ko,"Action, Adventure, Drama, Fantasy, Thriller",5,True,False,Released
+398818,Call Me by Your Name,2017-10-01,2017,3500000,43143046,132,9.9954,8.1,12629,en,"Romance, Drama",2,False,False,Released
+398978,The Irishman,2019-11-01,2019,159000000,968853,209,7.7223,7.577,7390,en,"Crime, Drama, History",3,False,False,Released
+399055,The Shape of Water,2017-12-01,2017,19500000,195300000,123,6.5269,7.238,12733,en,"Drama, Fantasy, Romance",3,False,False,Released
+399174,Isle of Dogs,2018-03-23,2018,35000000,72991435,101,6.2534,7.8,5318,en,"Adventure, Comedy, Animation",3,False,False,Released
+399360,Alpha,2018-08-17,2018,51000000,99630675,97,5.267,6.532,2704,en,"Adventure, Drama",2,False,False,Released
+399366,Marrowbone,2017-10-27,2017,8000000,12294931,111,5.5072,7.286,1794,es,"Thriller, Horror, Mystery",3,False,False,Released
+399402,Hunter Killer,2018-10-19,2018,40000000,31672678,121,6.3168,6.9,2346,en,"Action, Adventure, Thriller",3,False,False,Released
+399404,Darkest Hour,2017-11-22,2017,30000000,150847207,125,6.0398,7.356,5454,en,"Drama, History",2,False,False,Released
+399566,Godzilla vs. Kong,2021-03-24,2021,200000000,470116094,114,6.8712,7.5,10508,en,"Action, Science Fiction, Adventure",3,True,False,Released
+399579,Alita: Battle Angel,2019-01-31,2019,170000000,405000000,122,9.1122,7.243,9846,en,"Action, Science Fiction, Adventure",3,False,False,Released
+400155,Hotel Transylvania 3: Summer Vacation,2018-06-28,2018,80000000,528600000,97,5.67,6.852,4653,en,"Animation, Comedy, Family, Fantasy",4,True,False,Released
+400160,The SpongeBob Movie: Sponge on the Run,2020-08-14,2020,60000000,4810790,95,9.9938,7.413,2954,en,"Family, Comedy, Adventure, Animation",4,True,False,Released
+400535,Sicario: Day of the Soldado,2018-06-27,2018,35000000,75836683,122,8.4509,6.94,3950,en,"Action, Crime, Thriller",3,True,False,Released
+400617,Phantom Thread,2017-12-25,2017,35000000,47756590,130,6.1502,7.312,3737,en,"Drama, Romance",2,False,False,Released
+400928,Gifted,2017-04-07,2017,7000000,40300000,101,6.3004,7.998,5867,en,"Drama, Comedy",2,False,False,Released
+401469,Widows,2018-11-06,2018,42000000,73900000,129,5.2532,6.489,2441,en,"Crime, Thriller, Drama",3,False,False,Released
+401513,Attraction,2017-01-26,2017,5027266,19454845,117,5.1795,6.662,895,ru,"Drama, Romance, Science Fiction, Adventure",4,True,False,Released
+401981,Red Sparrow,2018-02-15,2018,69000000,151572634,140,6.6724,6.5,6304,en,"Thriller, Mystery",2,False,False,Released
+402431,Wicked,2024-10-16,2024,150000000,758737211,162,18.4373,6.918,2904,en,"Drama, Romance, Fantasy",3,True,False,Released
+402900,Ocean's Eight,2018-06-07,2018,70000000,297718711,111,9.1851,6.962,8702,en,"Crime, Comedy, Action",3,False,False,Released
+404368,Ralph Breaks the Internet,2018-11-20,2018,175000000,529323962,112,7.8938,7.16,8012,en,"Family, Animation, Comedy, Adventure",4,True,False,Released
+404378,A Street Cat Named Bob,2016-11-04,2016,8000000,17900000,103,9.6981,7.892,1532,en,"Family, Drama",2,True,False,Released
+405775,The Wall,2017-05-12,2017,3000000,4500000,90,5.7153,6.398,1029,en,"War, Thriller, Drama, Action",4,False,False,Released
+406759,Moonfall,2022-02-02,2022,146000000,67319703,131,7.3607,6.252,3493,en,"Science Fiction, Adventure, Action",3,False,False,Released
+406990,What Happened to Monday,2017-08-18,2017,20000000,27975429,123,7.7647,7.148,6375,en,"Science Fiction, Thriller, Mystery, Action",4,False,False,Released
+406997,Wonder,2017-11-13,2017,20000000,315025930,113,8.3608,8.108,8186,en,"Family, Drama",2,False,False,Released
+407887,Operation Chromite,2016-07-27,2016,12700000,49196532,111,5.2068,5.808,221,ko,"History, Drama, War, Action",4,True,False,Released
+408266,Birth of the Dragon,2017-08-25,2017,31000000,7220490,103,5.0117,5.802,324,en,"Action, Drama",2,False,False,Released
+411088,The Invisible Guest,2017-01-06,2017,4000000,30000000,107,5.9726,8.1,4893,es,"Drama, Mystery, Thriller",3,False,False,Released
+412117,The Secret Life of Pets 2,2019-05-24,2019,80000000,429434163,86,8.357,7.0,3281,en,"Family, Comedy, Adventure, Animation",4,True,False,Released
+412656,Chaos Walking,2021-02-24,2021,125000000,26508132,109,6.3438,6.547,2515,en,"Fantasy, Science Fiction, Adventure",3,False,False,Released
+413543,Dear Zindagi,2016-11-23,2016,4300000,3376375,151,4.9448,7.02,253,hi,"Drama, Romance",2,False,False,Released
+414001,The Mercy,2018-02-09,2018,18000000,4536348,102,5.5116,5.9,295,en,"Drama, Adventure",2,False,False,Released
+414419,Kill Bill: The Whole Bloody Affair,2011-03-27,2011,55000000,5806312,253,12.348,8.034,1173,en,"Action, Crime",2,False,False,Released
+414906,The Batman,2022-03-01,2022,185000000,772775278,177,21.2611,7.657,11684,en,"Crime, Mystery, Thriller",3,True,False,Released
+415214,Operation Mekong,2016-09-30,2016,30200000,173000000,124,5.9562,6.994,269,zh,"Action, Adventure, Crime, War",4,False,False,Released
+415358,Pink,2016-09-16,2016,75000000,15020702,136,5.2833,7.367,236,hi,"Drama, Thriller",2,False,False,Released
+415842,American Assassin,2017-07-14,2017,33000000,67200000,112,6.3648,6.4,3202,en,"Action, Adventure, Thriller",3,False,False,Released
+417859,Puss in Boots,2011-10-27,2011,130000000,554987477,90,8.0411,6.595,4474,en,"Animation, Family, Fantasy, Adventure, Comedy",5,True,False,Released
+417870,Girls Trip,2017-07-21,2017,19000000,140376621,122,7.2079,6.813,1559,en,"Comedy, Romance, Adventure",3,True,False,Released
+419430,Get Out,2017-02-24,2017,4500000,255407969,104,14.8495,7.621,18640,en,"Mystery, Thriller, Horror",3,False,False,Released
+420622,Professor Marston and the Wonder Women,2017-10-13,2017,7000000,1600000,108,5.6155,7.2,920,en,"Drama, Romance",2,False,False,Released
+420634,Terrifier,2018-01-25,2018,35000,421798,84,6.309,6.322,2899,en,"Horror, Thriller",2,True,False,Released
+420809,Maleficent: Mistress of Evil,2019-10-16,2019,185000000,491730089,119,7.9201,7.297,6413,en,"Family, Fantasy, Adventure",3,True,False,Released
+420817,Aladdin,2019-05-22,2019,183000000,1054304000,127,14.2971,7.087,10522,en,"Adventure, Fantasy, Romance, Family",4,False,False,Released
+420818,The Lion King,2019-07-12,2019,260000000,1662020819,118,8.2888,7.1,10663,en,"Adventure, Drama, Family, Animation",4,True,False,Released
+421658,Final Score,2018-09-07,2018,20000000,1472770,105,5.3735,6.1,557,en,"Action, Thriller, Adventure, Drama",4,False,False,Released
+423108,The Conjuring: The Devil Made Me Do It,2021-05-25,2021,39000000,206444123,111,31.3075,7.36,6439,en,"Horror, Mystery, Thriller",3,True,False,Released
+423204,Angel Has Fallen,2019-08-21,2019,40000000,146661977,122,5.958,6.595,3811,en,"Action, Thriller",2,True,False,Released
+424139,Halloween,2018-10-18,2018,10000000,259939869,106,5.6239,6.6,5009,en,"Horror, Thriller",2,True,False,Released
+424694,Bohemian Rhapsody,2018-10-24,2018,52000000,910813521,135,8.4366,7.961,17599,en,"Music, Drama",2,False,False,Released
+424783,Bumblebee,2018-11-22,2018,135000000,467989645,114,8.1787,6.7,6536,en,"Action, Adventure, Science Fiction",3,False,False,Released
+425001,The War with Grandpa,2020-08-27,2020,18000000,43387445,98,5.2491,6.438,1045,en,"Comedy, Family",2,False,False,Released
+425148,Show Dogs,2018-05-18,2018,5500000,38830219,90,6.4071,5.963,255,en,"Adventure, Crime, Family, Comedy",4,False,False,Released
+425909,Ghostbusters: Afterlife,2021-11-18,2021,75000000,204445747,124,7.3251,7.326,5062,en,"Fantasy, Comedy, Adventure",3,True,False,Released
+426063,Nosferatu,2024-12-25,2024,50000000,181764515,133,10.9681,6.708,3500,en,"Horror, Fantasy",2,False,False,Released
+426543,The Nutcracker and the Four Realms,2018-10-26,2018,120000000,173961069,99,8.6108,6.085,2227,en,"Fantasy, Adventure, Family",3,False,False,Released
+427641,Rampage,2018-04-11,2018,120000000,428028233,107,8.5334,6.447,7428,en,"Action, Adventure, Science Fiction",3,False,False,Released
+428045,Iron Mask,2019-08-16,2019,49000000,8685794,121,6.5371,6.079,536,ru,"Action, Adventure, Family, Fantasy",4,True,False,Released
+428078,Mortal Engines,2018-11-27,2018,100000000,83869818,128,6.2195,6.201,5026,en,"Adventure, Science Fiction",2,False,False,Released
+429197,Vice,2018-12-25,2018,60000000,76100000,132,6.0893,7.016,3554,en,"Drama, Comedy",2,False,False,Released
+429351,12 Strong,2018-01-18,2018,35000000,67450815,130,7.8691,6.35,3152,en,"War, Drama, Action, History",4,False,False,Released
+429450,Pandora,2016-12-07,2016,13938145,30169000,136,5.3761,7.541,502,ko,"Thriller, Drama, Action",3,False,False,Released
+429617,Spider-Man: Far From Home,2019-06-28,2019,160000000,1132723226,129,15.4727,7.396,16743,en,"Action, Adventure, Science Fiction",3,True,False,Released
+431693,Spies in Disguise,2019-12-04,2019,100000000,171616764,102,6.5284,7.6,2933,en,"Animation, Action, Adventure, Comedy, Family",5,False,False,Released
+432527,Padmaavat,2018-01-25,2018,31000000,81673897,163,6.9802,6.9,301,hi,"Drama, History, Romance",3,False,False,Released
+433694,Sgt. Stubby: An American Hero,2018-04-13,2018,25000000,4900000,85,4.9441,7.9,210,en,"Animation, Adventure, Family, History, War",5,False,False,Released
+433808,The Ritual,2017-10-11,2017,1000000,1786396,94,5.7796,6.268,3350,en,"Horror, Mystery",2,False,False,Released
+434355,Taxi 5,2018-01-19,2018,20390000,64497208,102,5.5825,5.38,1075,fr,"Action, Comedy, Crime",3,True,False,Released
+435615,Possessor,2020-10-02,2020,2500000,911000,103,7.2136,6.4,1017,en,"Horror, Thriller, Science Fiction",3,False,False,Released
+436270,Black Adam,2022-10-19,2022,200000000,393452111,125,8.6661,6.818,6904,en,"Action, Adventure, Science Fiction",3,False,False,Released
+436391,The Battleship Island,2017-07-26,2017,21000000,46183383,132,5.302,7.1,284,ko,"Action, History, Drama, War",4,False,False,Released
+436969,The Suicide Squad,2021-07-28,2021,185000000,168717425,132,11.6187,7.5,9430,en,"Action, Comedy, Adventure",3,True,False,Released
+437068,A Taxi Driver,2017-08-02,2017,12820005,81927980,138,7.1336,8.029,1126,ko,"Action, Drama, History",3,False,False,Released
+437342,The First Omen,2024-04-03,2024,30000000,53992802,119,5.9113,6.824,1255,en,Horror,1,True,False,Released
+438148,Minions: The Rise of Gru,2022-06-29,2022,85000000,940203765,87,10.0452,7.272,3954,en,"Family, Comedy, Adventure, Animation, Science Fiction, Fantasy",6,True,False,Released
+438631,Dune,2021-09-15,2021,165000000,410668500,155,22.216,7.8,14551,en,"Science Fiction, Adventure",2,True,False,Released
+438674,Dragged Across Concrete,2019-02-21,2019,15000000,660132,159,6.3291,6.592,1089,en,"Crime, Action, Thriller",3,False,False,Released
+438695,Sing 2,2021-12-01,2021,85000000,408402685,110,8.4774,7.833,4715,en,"Family, Comedy, Music, Animation",4,True,False,Released
+438799,Overlord,2018-11-01,2018,38000000,41657844,110,5.2818,6.725,3070,en,"Horror, War, Science Fiction",3,False,False,Released
+439015,Slender Man,2018-05-17,2018,10000000,51738549,93,5.3564,4.295,2139,en,"Horror, Mystery, Thriller",3,False,False,Released
+439079,The Nun,2018-09-05,2018,22000000,366082797,96,8.7499,5.902,7109,en,Horror,1,True,False,Released
+440021,Happy Death Day,2017-10-12,2017,4800000,125479266,97,5.6081,6.659,6499,en,"Comedy, Horror, Mystery",3,True,False,Released
+440472,The Upside,2019-01-10,2019,37500000,125856180,126,5.9659,7.132,1379,en,"Comedy, Drama",2,False,False,Released
+440762,Jay and Silent Bob Reboot,2019-10-15,2019,10000000,1011305,105,6.0505,5.664,594,en,"Comedy, Action, Adventure",3,True,False,Released
+441130,Wolfwalkers,2020-10-26,2020,12000000,1310720,102,5.3684,8.2,1350,en,"Animation, Family, Adventure, Fantasy",4,False,False,Released
+441906,Jab Harry Met Sejal,2017-08-04,2017,16600000,15360368,144,5.1563,6.39,205,hi,"Comedy, Drama, Romance",3,False,False,Released
+443009,"Don't Worry, He Won't Get Far on Foot",2018-04-04,2018,3500000,4200000,115,5.2751,6.697,749,en,"Comedy, Drama",2,False,False,Released
+443791,Underwater,2020-01-08,2020,50000000,40882928,95,6.5528,6.284,3388,en,"Horror, Science Fiction, Action, Adventure",4,False,False,Released
+445571,Game Night,2018-02-15,2018,37000000,117501013,100,5.3146,6.8,6204,en,"Mystery, Comedy, Crime",3,False,False,Released
+446354,The Post,2017-12-22,2017,50000000,179769467,116,6.4963,7.002,4849,en,"Drama, History",2,False,False,Released
+446791,All the Money in the World,2017-12-21,2017,50000000,56996304,132,5.0258,6.484,2383,en,"Crime, History, Thriller",3,False,False,Released
+446893,Trolls World Tour,2020-03-11,2020,90000000,49276818,91,8.6645,7.247,2245,en,"Family, Animation, Comedy, Fantasy, Adventure, Music",6,True,False,Released
+446894,Smallfoot,2018-09-20,2018,80000000,214115531,96,5.7254,6.821,1607,en,"Family, Comedy, Adventure, Animation",4,False,False,Released
+447200,Skyscraper,2018-07-11,2018,125000000,304870828,102,6.1135,6.306,5283,en,"Action, Thriller, Adventure",3,False,False,Released
+447277,The Little Mermaid,2023-05-18,2023,297000000,569626289,135,9.0773,6.277,3260,en,"Adventure, Family, Fantasy, Romance",4,False,False,Released
+447332,A Quiet Place,2018-04-03,2018,17000000,340955294,91,10.0637,7.393,15141,en,"Horror, Drama, Science Fiction",3,True,False,Released
+447365,Guardians of the Galaxy Vol. 3,2023-05-03,2023,250000000,845550000,150,14.0113,7.923,8082,en,"Science Fiction, Adventure, Action",3,True,False,Released
+447404,Pokémon Detective Pikachu,2019-05-03,2019,150000000,449762638,105,7.1432,6.906,7266,en,"Action, Adventure, Fantasy",3,False,False,Released
+447665,Kickboxer: Retaliation,2018-01-26,2018,13000000,4537,110,5.1472,5.434,320,en,"Action, Drama",2,True,False,Released
+448119,Dolittle,2020-01-02,2020,175000000,251410631,101,9.248,6.58,3836,en,"Family, Comedy, Fantasy, Adventure",4,False,False,Released
+449443,Den of Thieves,2018-01-18,2018,30000000,80509622,140,6.4547,6.858,3327,en,"Crime, Thriller, Action",3,True,False,Released
+449562,The Hustle,2019-05-09,2019,21000000,97400000,94,7.0096,6.191,2664,en,"Comedy, Crime",2,False,False,Released
+449985,Triple Threat,2019-03-19,2019,10000000,94160344,96,5.7932,6.422,625,en,"Thriller, Action",2,False,False,Released
+450322,The Man Who Invented Christmas,2017-10-12,2017,17000000,8100000,105,8.5994,6.844,863,en,"Drama, History, Comedy, Family",4,False,False,Released
+450465,Glass,2019-01-16,2019,20000000,246999039,129,8.4317,6.7,8976,en,"Thriller, Drama, Science Fiction",3,False,False,Released
+451048,Jungle Cruise,2021-07-28,2021,200000000,220889446,127,8.6005,7.3,6081,en,"Fantasy, Adventure, Action",3,False,False,Released
+451184,Wasp Network,2020-01-29,2020,10530000,1400000,128,5.3158,6.0,400,en,"Drama, History, Thriller",3,False,False,Released
+451915,Beautiful Boy,2018-10-12,2018,25000000,31749905,121,5.299,7.546,2819,en,Drama,1,False,False,Released
+451955,Double Lover,2017-05-26,2017,7110000,4248574,108,17.7137,6.078,567,fr,"Romance, Thriller, Drama",3,False,False,Released
+452507,1922,2017-10-20,2017,5000000,2943477,102,5.5189,5.942,2883,en,"Horror, Crime, Drama",3,False,False,Released
+453395,Doctor Strange in the Multiverse of Madness,2022-05-04,2022,290000000,955775804,126,10.613,7.228,10120,en,"Fantasy, Action, Adventure",3,True,False,Released
+453405,Gemini Man,2019-10-02,2019,140000000,173469516,117,5.3266,6.268,5390,en,"Science Fiction, Action, Adventure, Thriller",4,False,False,Released
+454293,Night School,2018-09-27,2018,29000000,33157615,111,5.8677,6.131,1750,en,Comedy,1,False,False,Released
+454527,Benedetta,2021-07-09,2021,24350000,2652725,131,5.3868,6.6,1131,fr,"History, Drama, Romance",3,False,False,Released
+454619,Overboard,2018-04-13,2018,12000000,91244913,112,5.2494,6.644,1463,en,"Romance, Comedy",2,False,False,Released
+454626,Sonic the Hedgehog,2020-02-12,2020,85000000,319715683,99,9.4223,7.289,10285,en,"Action, Science Fiction, Comedy, Family",4,True,False,Released
+454640,The Angry Birds Movie 2,2019-08-02,2019,65000000,137792047,97,8.5952,7.045,1851,en,"Animation, Adventure, Comedy, Family",4,True,False,Released
+454992,The Spy Who Dumped Me,2018-08-02,2018,40000000,33562069,117,5.0234,6.4,2336,en,"Comedy, Action, Adventure",3,False,False,Released
+455714,Bad Genius,2017-05-03,2017,1839169,42350000,130,6.9867,7.861,840,th,"Drama, Crime, Thriller, Comedy",4,False,False,Released
+455957,Domino,2019-05-31,2019,7800000,439085,89,7.7009,4.6,294,en,"Crime, Thriller",2,False,False,Released
+455980,Tag,2018-05-30,2018,28000000,75100000,101,5.8373,6.7,3376,en,"Comedy, Action",2,False,False,Released
+456740,Hellboy,2019-04-10,2019,50000000,55065289,121,7.224,5.577,3658,en,"Fantasy, Horror, Action, Adventure",4,False,False,Released
+458156,John Wick: Chapter 3 - Parabellum,2019-05-15,2019,55000000,328349908,131,9.4083,7.4,11541,en,"Action, Thriller, Crime",3,True,False,Released
+458305,Vivarium,2019-09-07,2019,4000000,488000,99,6.3898,6.0,2440,en,"Science Fiction, Thriller, Mystery, Horror",4,False,False,Released
+458594,Peppermint,2018-09-06,2018,25000000,53918723,102,7.4501,6.736,2203,en,"Action, Thriller",2,False,False,Released
+458723,Us,2019-03-14,2019,20000000,256071218,116,7.8299,6.952,7951,en,"Horror, Mystery",2,False,False,Released
+459003,Mavka: The Forest Song,2023-03-02,2023,5000000,17974964,99,5.3852,7.144,834,uk,"Animation, Adventure, Family, Fantasy",4,False,False,Released
+459151,The Boss Baby: Family Business,2021-07-01,2021,82000000,146745280,107,6.9118,7.337,2665,en,"Animation, Comedy, Adventure, Family",4,True,False,Released
+460458,Resident Evil: Welcome to Raccoon City,2021-11-24,2021,25000000,41914915,107,10.6007,5.937,2640,en,"Action, Horror, Science Fiction",3,False,False,Released
+460465,Mortal Kombat,2021-04-07,2021,20000000,84426031,110,7.7837,6.989,6221,en,"Action, Fantasy, Adventure",3,True,False,Released
+460555,Operation Red Sea,2018-02-16,2018,70000000,579330426,138,7.3813,7.417,429,zh,"Action, Thriller, War, Adventure",4,True,False,Released
+462883,Woody Woodpecker,2017-10-05,2017,10000000,15316635,91,5.2309,6.56,762,en,"Comedy, Family, Animation",3,True,False,Released
+463257,The Peanut Butter Falcon,2019-08-09,2019,6200000,23712097,97,16.8686,7.396,1572,en,"Adventure, Comedy, Drama",3,False,False,Released
+463272,Johnny English Strikes Again,2018-09-13,2018,25000000,158972570,88,5.0537,6.268,2707,en,"Action, Adventure, Comedy",3,True,False,Released
+463319,Shadow,2018-09-30,2018,44005000,91708374,116,5.382,6.7,440,zh,"Action, War",2,False,False,Released
+463821,The House with a Clock in Its Walls,2018-09-15,2018,42000000,131523093,105,16.8283,6.247,2277,en,"Comedy, Fantasy, Family, Horror, Mystery",5,False,False,Released
+464052,Wonder Woman 1984,2020-12-16,2020,200000000,169601036,151,8.1457,6.373,8948,en,"Action, Adventure, Fantasy",3,True,False,Released
+466272,Once Upon a Time... in Hollywood,2019-07-24,2019,95000000,392105159,162,13.3006,7.424,14631,en,"Comedy, Drama, Thriller",3,True,False,Released
+466420,Killers of the Flower Moon,2023-10-18,2023,200000000,158722599,206,11.4016,7.405,4023,en,"Crime, History, Drama",3,False,False,Released
+467244,The Zone of Interest,2023-12-15,2023,15000000,52631884,105,7.8283,7.0,2508,en,"Drama, History",2,False,False,Released
+467938,Revenge,2018-02-07,2018,2900000,938055,108,5.9792,6.5,2044,fr,"Action, Horror, Thriller",3,False,False,Released
+467952,The Catcher Was a Spy,2018-06-22,2018,14000000,953953,94,8.8662,6.213,312,en,"Drama, War, Thriller, History",4,False,False,Released
+468224,Tolkien,2019-05-03,2019,20000000,8654322,112,5.6027,6.92,1519,en,"War, Drama, Romance",3,False,False,Released
+470044,The Hate U Give,2018-10-19,2018,23000000,34934009,133,6.5906,8.081,2205,en,"Crime, Drama",2,False,False,Released
+471507,Destroyer,2018-12-25,2018,9000000,5580940,121,5.3291,5.896,781,en,"Thriller, Crime, Drama, Action",4,False,False,Released
+473033,Uncut Gems,2019-08-30,2019,19000000,50023780,136,5.3531,7.158,5274,en,"Drama, Thriller, Crime",3,False,False,Released
+473149,Traffik,2018-04-20,2018,4000000,5132274,96,5.0176,6.107,474,en,"Thriller, Action",2,False,False,Released
+474350,It Chapter Two,2019-09-04,2019,79000000,473123154,169,8.0086,6.841,9489,en,"Horror, Thriller, Drama",3,True,False,Released
+475557,Joker,2019-10-01,2019,55000000,1078958629,122,22.0607,8.127,27411,en,"Crime, Thriller, Drama",3,True,False,Released
+476669,The King's Man,2021-12-22,2021,100000000,125897478,131,7.0548,6.719,4975,en,"Action, Adventure, Thriller",3,True,False,Released
+477462,The Twin,2022-04-06,2022,2620000,492000,109,5.7536,5.813,241,en,"Horror, Mystery",2,False,False,Released
+479455,Men in Black: International,2019-06-12,2019,110000000,253890701,115,6.0631,5.894,5275,en,"Comedy, Science Fiction, Action, Adventure",4,False,False,Released
+479718,The Outlaws (The Roundup),2017-10-03,2017,5900000,52946454,121,5.7824,7.667,521,ko,"Action, Crime, Thriller",3,True,False,Released
+480001,The Art of Self-Defense,2019-07-12,2019,1800000,2400000,104,6.1345,6.553,809,en,"Comedy, Thriller, Drama, Mystery",4,False,False,Released
+480105,47 Meters Down: Uncaged,2019-08-15,2019,12000000,47582563,90,5.4103,5.715,1502,en,"Horror, Thriller",2,True,False,Released
+480414,The Curse of La Llorona,2019-04-17,2019,9000000,123233739,93,6.5712,5.651,2628,en,Horror,1,True,False,Released
+480530,Creed II,2018-11-21,2018,50000000,214200000,130,8.7028,7.028,5722,en,"Drama, Action",2,True,False,Released
+481848,The Call of the Wild,2020-02-19,2020,109000000,111200000,100,5.7482,7.522,3906,en,"Adventure, Family, Drama",3,False,False,Released
+484468,The Wolf's Call,2019-02-20,2019,22400000,12652790,116,6.8896,7.53,2138,fr,"Thriller, Action, Adventure",3,False,False,Released
+484641,Anna,2019-06-19,2019,34000000,31626978,119,10.6998,6.71,2938,en,"Action, Adventure, Thriller",3,False,False,Released
+486589,Red Shoes and the Seven Dwarfs,2019-07-25,2019,20000000,10054356,92,6.1844,7.698,1127,ko,"Animation, Fantasy, Family, Comedy, Romance, Adventure",6,False,False,Released
+487558,BlacKkKlansman,2018-08-09,2018,15000000,93411426,136,5.7447,7.49,7998,en,"Crime, Comedy, Drama, History",4,False,False,Released
+489999,Searching,2018-08-24,2018,1000000,75462037,102,4.9755,7.575,4157,en,"Drama, Mystery, Thriller",3,True,False,Released
+490132,Green Book,2018-11-16,2018,23000000,321752656,130,11.7545,8.223,12662,en,"Drama, Comedy, History",3,False,False,Released
+491418,Instant Family,2018-11-13,2018,48000000,121000000,118,5.4526,7.5,3184,en,"Comedy, Drama",2,False,False,Released
+491584,Burning,2018-05-17,2018,7280000,6591038,148,6.2207,7.375,1784,ko,"Mystery, Drama, Thriller",3,False,False,Released
+491625,Gully Boy,2019-02-14,2019,5782853,28299498,156,5.0018,7.3,206,hi,"Drama, Music",2,False,False,Released
+492188,Marriage Story,2019-09-28,2019,18000000,333686,137,7.2716,7.732,7332,en,Drama,1,False,False,Released
+493529,Dungeons & Dragons: Honor Among Thieves,2023-03-23,2023,151000000,208200000,134,7.7254,7.326,4432,en,"Adventure, Fantasy, Comedy",3,False,False,Released
+493922,Hereditary,2018-06-07,2018,10000000,87796204,128,9.3766,7.3,8401,en,"Horror, Mystery, Thriller",3,False,False,Released
+495764,Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn),2020-02-05,2020,75000000,205537933,109,8.1382,6.882,10712,en,"Action, Crime",2,False,False,Released
+496243,Parasite,2019-05-30,2019,11363000,257591776,133,29.0674,8.494,20259,ko,"Comedy, Thriller, Drama",3,False,False,Released
+496328,Sanju,2018-06-29,2018,21918618,67414985,161,7.3202,7.225,213,hi,Drama,1,False,False,Released
+497698,Black Widow,2021-07-07,2021,200000000,379751131,134,11.5425,7.2,11068,en,"Action, Adventure, Science Fiction",3,False,False,Released
+497814,Breaking In,2018-05-05,2018,6000000,49078000,88,7.4015,5.961,685,en,"Action, Crime, Thriller",3,False,False,Released
+497828,Triangle of Sadness,2022-09-18,2022,15600000,24733572,147,6.2645,7.014,2770,en,"Comedy, Drama",2,False,False,Released
+499701,Dora and the Lost City of Gold,2019-08-08,2019,49000000,120600000,102,8.0279,6.633,1804,en,"Family, Comedy, Adventure",3,True,False,Released
+500664,Upgrade,2018-05-31,2018,3000000,16976561,100,7.0735,7.5,4884,en,"Action, Thriller, Science Fiction",3,False,False,Released
+501170,Doctor Sleep,2019-10-30,2019,45000000,72385286,152,5.6039,7.147,4794,en,"Horror, Fantasy",2,True,False,Released
+502356,The Super Mario Bros. Movie,2023-04-05,2023,100000000,1362000000,93,25.8171,7.6,10332,en,"Family, Comedy, Adventure, Animation, Fantasy",5,True,False,Released
+502416,Ma,2019-05-29,2019,5000000,61220856,99,7.3159,5.822,2400,en,"Horror, Thriller",2,True,False,Released
+503616,Second Act,2018-11-22,2018,16000000,72282227,103,5.954,6.326,1238,en,"Romance, Comedy",2,False,False,Released
+503736,Army of the Dead,2021-05-14,2021,90000000,190700000,146,5.5346,6.215,4333,en,"Crime, Action, Horror",3,True,False,Released
+503919,The Lighthouse,2019-10-18,2019,11000000,18262464,109,6.1242,7.482,5441,en,"Drama, Fantasy, Thriller",3,False,False,Released
+504172,The Mule,2018-12-14,2018,50000000,174800000,116,5.8093,6.9,5291,en,"Crime, Drama",2,False,False,Released
+504608,Rocketman,2019-05-17,2019,40000000,167300000,121,5.2843,7.306,4929,en,"Music, Drama",2,False,False,Released
+505026,Death on the Nile,2022-02-09,2022,90000000,137307235,127,6.2194,6.417,4105,en,"Mystery, Crime, Thriller",3,True,False,Released
+505600,Booksmart,2019-05-24,2019,6000000,24849029,102,5.5045,7.0,2812,en,Comedy,1,False,False,Released
+505642,Black Panther: Wakanda Forever,2022-11-09,2022,250000000,859102154,162,11.0527,7.0,7322,en,"Action, Adventure, Science Fiction",3,True,False,Released
+506072,Prospect,2018-10-02,2018,4000000,22777,98,4.9503,6.2,944,en,Science Fiction,1,False,False,Released
+507086,Jurassic World Dominion,2022-06-01,2022,465000000,1004004592,147,14.043,6.6,6930,en,"Adventure, Action, Science Fiction",3,True,False,Released
+507089,Five Nights at Freddy's,2023-10-25,2023,20000000,297242145,110,13.2619,7.334,4914,en,"Horror, Thriller",2,True,False,Released
+507241,The Killer's Game,2024-09-12,2024,30000000,5928351,104,14.0963,6.419,519,en,"Action, Comedy, Thriller",3,False,False,Released
+508439,Onward,2020-02-29,2020,200000000,141888276,102,8.0902,7.6,6496,en,"Family, Comedy, Adventure, Animation, Fantasy",5,False,False,Released
+508442,Soul,2020-12-25,2020,150000000,121977511,101,11.6351,8.094,11245,en,"Animation, Family, Comedy, Fantasy, Drama, Music",6,False,False,Released
+508664,Danger Close: The Battle of Long Tan,2019-08-08,2019,23934823,2078370,119,5.7326,6.8,349,en,"War, Action, Drama, History",4,False,False,Released
+508883,The Boy and the Heron,2023-07-14,2023,50000000,294200000,124,12.0869,7.404,2553,ja,"Animation, Adventure, Fantasy, Drama, Family",5,False,False,Released
+508943,Luca,2021-06-17,2021,200000000,51074773,95,12.485,7.784,8856,en,"Animation, Comedy, Fantasy, Family, Drama",5,False,False,Released
+510298,Seberg,2019-12-13,2019,8000000,592565,103,5.2909,5.9,275,en,"Thriller, Drama",2,False,False,Released
+511809,West Side Story,2021-12-08,2021,100000000,76016171,156,7.3241,6.938,1747,en,"Drama, Romance, Crime",3,False,False,Released
+511987,Crawl,2019-07-10,2019,13500000,91542097,87,6.0529,6.3,3328,en,"Horror, Thriller",2,True,False,Released
+512195,Red Notice,2021-11-04,2021,160000000,178143,118,5.4064,6.741,6320,en,"Action, Comedy, Crime",3,False,False,Released
+512200,Jumanji: The Next Level,2019-12-04,2019,125000000,801693929,123,7.7265,6.876,9235,en,"Adventure, Comedy, Fantasy",3,True,False,Released
+512263,Honey Boy,2019-09-28,2019,3500000,3400977,94,5.0109,7.049,726,en,Drama,1,False,False,Released
+513310,Boss Level,2021-02-19,2021,45000000,2000000,101,6.273,6.868,1858,en,"Action, Science Fiction, Thriller",3,False,False,Released
+513434,One Cut of the Dead,2017-11-04,2017,52406,27590180,96,6.0657,7.625,957,ja,"Comedy, Horror, Drama",3,True,False,Released
+513691,The Debt Collector,2018-06-05,2018,3000000,28645,96,18.5063,5.789,239,en,"Action, Comedy",2,True,False,Released
+514439,Breakthrough,2019-04-10,2019,14000000,49200000,116,5.9545,7.6,1138,en,Drama,1,False,False,Released
+514847,The Hunt,2020-03-11,2020,14000000,12400979,90,9.0956,6.635,3550,en,"Action, Thriller, Horror",3,False,False,Released
+515001,Jojo Rabbit,2019-10-18,2019,14000000,82468705,108,6.4737,7.991,10252,en,"Comedy, War, Drama",3,False,False,Released
+515195,Yesterday,2019-06-26,2019,26000000,154608856,116,7.2852,6.684,4210,en,"Comedy, Fantasy, Music, Romance",4,False,False,Released
+516729,Paddington in Peru,2024-11-08,2024,90000000,171458837,106,8.6078,6.8,648,en,"Family, Comedy, Adventure",3,True,False,Released
+517331,The Realm,2018-09-28,2018,4552700,1932261,132,5.5985,7.075,463,es,"Thriller, Mystery, Drama",3,False,False,Released
+518068,Along with the Gods: The Last 49 Days,2018-08-01,2018,18300000,112790210,141,8.7904,8.048,734,ko,"Action, Adventure, Fantasy, Thriller",4,True,False,Released
+519182,Despicable Me 4,2024-06-20,2024,100000000,969597394,94,19.2101,6.989,3098,en,"Family, Comedy, Animation, Science Fiction, Action",5,True,False,Released
+520023,Bodies Bodies Bodies,2022-08-05,2022,3000000,13929670,94,6.0308,6.14,1412,en,"Horror, Comedy, Mystery",3,False,False,Released
+520763,A Quiet Place Part II,2021-05-21,2021,55000000,297372261,96,8.4105,7.439,7243,en,"Science Fiction, Thriller, Horror",3,True,False,Released
+520900,The Personal History of David Copperfield,2019-11-07,2019,15600000,11620337,119,4.9512,6.419,527,en,Comedy,1,False,False,Released
+521029,Annabelle Comes Home,2019-06-26,2019,27000000,231252591,106,5.9523,6.409,3796,en,Horror,1,True,False,Released
+522162,Midway,2019-11-06,2019,100000000,127400000,138,6.4979,7.103,2661,en,"Action, War, History",3,False,False,Released
+522478,Peter Rabbit 2: The Runaway,2021-03-25,2021,45000000,153000000,93,6.6421,7.045,875,en,"Family, Comedy, Adventure",3,True,False,Released
+522518,A Dog's Journey,2019-05-03,2019,16000000,78871079,109,6.028,8.055,1602,en,"Family, Adventure, Drama",3,True,False,Released
+522627,The Gentlemen,2020-01-01,2020,22000000,115171795,113,5.4453,7.668,6453,en,"Comedy, Crime",2,False,False,Released
+522681,Escape Room,2019-01-03,2019,9000000,155712077,99,6.7036,6.542,4991,en,"Horror, Thriller, Mystery",3,True,False,Released
+522938,Rambo: Last Blood,2019-09-18,2019,50000000,91500000,89,9.9089,6.5,4153,en,"Action, Thriller, Drama",3,True,False,Released
+523607,Maestro,2023-11-22,2023,80000000,300000,129,4.9573,6.3,816,en,"Drama, Romance, Music",3,False,False,Released
+524047,Greenland,2020-07-29,2020,34000000,52300000,120,13.3799,7.1,5127,en,"Action, Adventure, Thriller, Science Fiction",4,True,False,Released
+524247,The Intruder,2019-05-03,2019,8000000,40600000,102,6.6434,6.069,612,en,Thriller,1,False,False,Released
+524369,The Many Saints of Newark,2021-09-22,2021,50000000,13037403,120,5.9912,6.305,732,en,"Crime, Drama",2,False,False,Released
+524434,Eternals,2021-11-03,2021,200000000,402064899,156,8.9752,6.777,8993,en,"Science Fiction, Action, Adventure",3,False,False,Released
+524659,Crown Vic,2019-11-01,2019,3600000,3868,110,5.2353,6.199,217,en,"Crime, Drama, Action",3,False,False,Released
+525661,Bombshell,2019-12-13,2019,32000000,61404394,109,5.0616,6.778,3158,en,Drama,1,False,False,Released
+526050,Little,2019-04-04,2019,20000000,17399000,108,5.3893,6.858,743,en,"Comedy, Fantasy, Romance",3,False,False,Released
+526896,Morbius,2022-03-30,2022,75000000,167635712,105,7.9159,5.923,4730,en,"Action, Science Fiction, Fantasy",3,False,False,Released
+527641,Five Feet Apart,2019-03-14,2019,7000000,92600000,116,6.1719,8.22,5872,en,"Romance, Drama",2,False,False,Released
+527774,Raya and the Last Dragon,2021-03-03,2021,100000000,130423032,107,7.9353,7.8,7206,en,"Animation, Family, Fantasy, Action, Adventure",5,False,False,Released
+529106,Major Grom: Plague Doctor,2021-04-01,2021,10000000,4493306,136,5.2059,6.649,639,ru,"Action, Adventure",2,True,False,Released
+529203,The Croods: A New Age,2020-11-25,2020,65000000,215905815,95,7.5507,7.449,4087,en,"Animation, Family, Adventure, Fantasy, Comedy",5,True,False,Released
+530254,The Witch: Part 1. The Subversion,2018-06-27,2018,5500000,24340302,126,9.3153,7.899,710,ko,"Action, Mystery, Science Fiction",3,True,False,Released
+530385,Midsommar,2019-07-03,2019,9000000,48498408,147,10.061,7.151,7921,en,"Horror, Drama, Mystery",3,False,False,Released
+530915,1917,2019-12-25,2019,100000000,446064352,119,7.1096,7.986,13351,en,"War, History",2,False,False,Released
+531309,Brightburn,2019-05-09,2019,6000000,33224654,91,5.0474,6.142,3407,en,"Horror, Science Fiction",2,False,False,Released
+531428,Portrait of a Lady on Fire,2019-09-06,2019,5740000,9923127,121,5.7367,8.1,2876,fr,"Drama, Romance",2,False,False,Released
+531876,The Outpost,2020-06-24,2020,18000000,2133452,123,6.6784,6.902,1145,en,"War, Drama, History, Action",4,False,False,Released
+533444,Waves,2019-11-15,2019,6000000,2576990,136,7.2369,7.372,793,en,"Romance, Drama",2,False,False,Released
+533535,Deadpool & Wolverine,2024-07-24,2024,200000000,1338073645,128,24.8299,7.6,8350,en,"Action, Comedy, Science Fiction",3,True,False,Released
+534490,Avengement,2019-05-24,2019,2400000,89900000,88,5.646,6.785,575,en,"Crime, Action",2,False,False,Released
+534780,Andhadhun,2018-10-05,2018,4500000,40000000,139,6.0716,7.613,604,hi,"Crime, Mystery, Thriller, Comedy, Music",5,False,False,Released
+536437,Hypnotic,2023-05-11,2023,70000000,16014123,93,6.1604,6.203,1433,en,"Mystery, Science Fiction, Thriller",3,False,False,Released
+536554,M3GAN,2022-12-28,2022,12000000,181796517,102,8.3767,7.033,4701,en,"Science Fiction, Horror",2,True,False,Released
+537915,After,2019-04-11,2019,14000000,69497587,106,12.1697,7.11,8479,en,"Romance, Drama",2,True,False,Released
+539537,Fantasy Island,2020-02-12,2020,7000000,49447308,109,7.4009,5.8,2608,en,"Adventure, Fantasy, Horror, Mystery",4,False,False,Released
+539651,Don't Let Go,2019-08-30,2019,5000000,5300000,107,8.5549,6.891,441,en,"Horror, Mystery, Science Fiction, Thriller",4,False,False,Released
+539972,Kraven the Hunter,2024-12-11,2024,130000000,62076533,127,9.5772,6.4,2242,en,"Action, Adventure, Thriller",3,False,False,Released
+541660,Loro,2018-09-13,2018,21000000,1681525,157,5.0083,6.733,343,it,Drama,1,False,False,Released
+545611,Everything Everywhere All at Once,2022-03-24,2022,25000000,139200000,140,12.2246,7.723,7734,en,"Action, Adventure, Science Fiction",3,False,False,Released
+546121,Run,2020-11-20,2020,1700000,5184368,90,6.1577,7.2,2826,en,"Thriller, Horror, Drama",3,False,False,Released
+546554,Knives Out,2019-11-27,2019,40000000,312897920,131,12.8604,7.8,13752,en,"Comedy, Crime, Mystery",3,True,False,Released
+549509,The Brutalist,2024-12-20,2024,9600000,50145227,215,7.8694,6.961,1571,en,Drama,1,False,False,Released
+550231,The Secret: Dare to Dream,2020-04-16,2020,21000000,3215636,107,5.417,7.274,648,en,"Drama, Romance",2,False,False,Released
+550988,Free Guy,2021-08-11,2021,110000000,331526598,115,11.2957,7.454,9622,en,"Comedy, Adventure, Science Fiction",3,True,False,Released
+551804,Freaky,2020-11-12,2020,6000000,18073433,102,5.2341,6.56,1799,en,"Horror, Comedy",2,False,False,Released
+552178,Dark Waters,2019-11-22,2019,20000000,13601384,127,6.8462,7.534,2470,en,"Drama, Thriller",2,False,False,Released
+554230,The Lost Daughter,2021-12-15,2021,5000000,703281,122,5.6022,6.5,1085,en,Drama,1,False,False,Released
+556678,Emma.,2020-02-13,2020,10000000,25200000,125,5.79,7.0,1916,en,"Comedy, Romance",2,False,False,Released
+558449,Gladiator II,2024-11-13,2024,310000000,462180717,148,12.7735,6.629,4247,en,"Action, Adventure, Drama",3,True,False,Released
+559907,The Green Knight,2021-07-29,2021,15000000,18887953,130,5.2011,6.608,2146,en,"Adventure, Drama, Fantasy",3,False,False,Released
+560016,Monkey Man,2024-04-03,2024,10000000,35271631,122,5.2506,6.879,1339,en,"Action, Thriller",2,False,False,Released
+565770,Blue Beetle,2023-08-16,2023,104000000,130788072,128,6.4568,6.643,3034,en,"Action, Science Fiction, Adventure",3,False,False,Released
+566525,Shang-Chi and the Legend of the Ten Rings,2021-09-01,2021,150000000,432243292,132,9.5072,7.496,10226,en,"Action, Adventure, Fantasy",3,False,False,Released
+567609,Ready or Not,2019-08-21,2019,6000000,57615777,95,10.0717,7.043,5131,en,"Horror, Comedy",2,True,False,Released
+567646,Extreme Job,2019-01-23,2019,8120000,124652206,111,6.7499,7.173,342,ko,"Action, Comedy, Crime",3,False,False,Released
+567690,Dear Evan Hansen,2021-09-24,2021,27500000,19133454,137,5.3216,6.276,362,en,Drama,1,False,False,Released
+568124,Encanto,2021-10-13,2021,150000000,261292688,102,11.6759,7.6,10093,en,"Animation, Comedy, Family, Fantasy",4,True,False,Released
+568160,Weathering with You,2019-07-19,2019,11100000,192729404,112,11.2633,7.983,2576,ja,"Animation, Drama, Fantasy, Romance",4,False,False,Released
+568620,Snake Eyes: G.I. Joe Origins,2021-07-22,2021,88000000,36964325,121,6.6805,6.451,1686,en,"Action, Adventure",2,False,False,Released
+569094,Spider-Man: Across the Spider-Verse,2023-05-31,2023,100000000,690897910,140,20.9294,8.333,8339,en,"Animation, Action, Adventure, Science Fiction",4,True,False,Released
+570670,The Invisible Man,2020-02-26,2020,7000000,144492724,124,5.7158,7.099,6153,en,"Thriller, Science Fiction, Horror",3,False,False,Released
+572164,EXIT,2019-07-31,2019,10892000,69501772,103,6.3963,7.607,290,ko,"Action, Comedy",2,False,False,Released
+572802,Aquaman and the Lost Kingdom,2023-12-20,2023,205000000,440181226,124,9.3755,6.539,3394,en,"Action, Adventure, Fantasy",3,True,False,Released
+573435,Bad Boys: Ride or Die,2024-06-05,2024,100000000,404547819,115,13.0417,7.336,3236,en,"Action, Comedy, Crime",3,True,False,Released
+573699,White Snake,2019-01-11,2019,11936735,62098770,99,5.5361,7.684,542,zh,"Romance, Animation, Fantasy",3,True,False,Released
+575264,Mission: Impossible - Dead Reckoning Part One,2023-07-08,2023,220000000,571125435,164,11.5675,7.507,4967,en,"Action, Thriller, Adventure",3,True,False,Released
+576845,Last Night in Soho,2021-10-21,2021,43000000,22957625,117,6.5834,7.282,3783,en,"Horror, Mystery",2,False,False,Released
+577922,Tenet,2020-08-22,2020,205000000,365304105,150,10.9563,7.173,10910,en,"Action, Thriller, Science Fiction",3,False,False,Released
+578701,Those Who Wish Me Dead,2021-05-05,2021,20000000,23384502,100,5.326,6.607,1798,en,"Thriller, Action",2,False,False,Released
+579974,RRR,2022-03-24,2022,69000000,160000000,185,9.8101,7.7,1550,te,"Action, Adventure, Drama",3,False,False,Released
+580175,Another Round,2020-09-24,2020,5150000,21700000,117,5.2663,7.633,3695,da,"Comedy, Drama",2,False,False,Released
+580489,Venom: Let There Be Carnage,2021-09-30,2021,110000000,506863592,97,7.665,6.75,11047,en,"Science Fiction, Action, Adventure",3,True,False,Released
+581389,Space Sweepers,2021-02-05,2021,21000000,24571,136,5.8213,7.051,1129,ko,"Drama, Fantasy, Science Fiction",3,False,False,Released
+581392,Peninsula,2020-07-15,2020,17000000,42698327,115,8.7268,6.724,2542,ko,"Horror, Action, Thriller, Adventure",4,True,False,Released
+581528,"The Gangster, the Cop, the Devil",2019-05-15,2019,6500000,25775371,110,11.5158,7.8,1414,ko,"Crime, Action, Thriller",3,False,False,Released
+581734,Nomadland,2021-01-29,2021,5000000,39458207,108,5.1857,7.176,3298,en,Drama,1,False,False,Released
+582014,Promising Young Woman,2020-12-13,2020,10000000,20379604,114,5.6744,7.397,3620,en,"Thriller, Crime, Drama",3,False,False,Released
+585083,Hotel Transylvania: Transformania,2022-01-31,2022,75000000,18500000,92,7.9789,7.037,2981,en,"Animation, Comedy, Family, Adventure, Fantasy",5,True,False,Released
+585245,Clifford the Big Red Dog,2021-11-10,2021,64000000,116586376,96,5.9819,7.2,1800,en,"Family, Adventure, Comedy, Fantasy",4,False,False,Released
+585268,War,2019-10-02,2019,24140000,67540000,152,5.3409,6.753,370,hi,"Action, Thriller, Adventure",3,True,False,Released
+587272,Father There Is Only One,2019-08-02,2019,3400000,15894372,96,5.2078,7.657,762,es,"Comedy, Family",2,True,False,Released
+587792,Palm Springs,2020-07-10,2020,5000000,1818417,90,6.2512,7.334,3589,en,"Comedy, Romance, Science Fiction",3,False,False,Released
+587807,Tom & Jerry,2021-02-10,2021,50000000,136536687,101,8.6979,6.735,2554,en,"Comedy, Family, Animation",3,False,False,Released
+588228,The Tomorrow War,2021-09-03,2021,200000000,14400000,138,12.887,7.471,4000,en,"Action, Science Fiction, Adventure",3,False,False,Released
+588648,Dragonkeeper,2024-04-11,2024,25600000,6206231,99,6.2482,7.7,211,es,"Animation, Family, Action, Adventure, Fantasy",5,False,False,Released
+588921,Ainbo: Spirit of the Amazon,2021-02-09,2021,10000000,10237061,84,5.6436,7.022,462,en,"Adventure, Animation, Family, Fantasy",4,False,False,Released
+589761,Chernobyl: Abyss,2021-04-15,2021,9100000,6459306,136,7.5992,6.2,557,ru,"Drama, History, Adventure, Action, Fantasy, Mystery",6,False,False,Released
+590223,Love and Monsters,2020-10-16,2020,30000000,1122066,109,5.6694,7.273,4368,en,"Comedy, Adventure, Science Fiction",3,False,False,Released
+591120,The Pirates: The Last Royal Treasure,2022-01-26,2022,19597380,10247262,126,6.7529,6.5,223,ko,"Action, Adventure, Comedy, Fantasy",4,True,False,Released
+592831,Megalopolis,2024-09-25,2024,120000000,14387154,138,6.6466,5.184,965,en,"Science Fiction, Drama, Fantasy",3,False,False,Released
+593643,The Menu,2022-11-17,2022,35000000,79628200,107,8.5725,7.2,5965,en,"Comedy, Horror, Thriller",3,False,False,Released
+594767,Shazam! Fury of the Gods,2023-03-15,2023,110000000,134221819,130,7.2616,6.436,3563,en,"Comedy, Action, Fantasy",3,True,False,Released
+596161,Let Him Go,2020-11-05,2020,21000000,7997460,114,5.2083,6.811,747,en,"Thriller, Crime, Western",3,False,False,Released
+597208,Nightmare Alley,2021-12-02,2021,60000000,39629195,151,5.1536,6.958,3294,en,"Crime, Drama, Thriller",3,False,False,Released
+600354,The Father,2020-12-23,2020,6000000,21029340,97,7.8653,8.1,3554,en,Drama,1,False,False,Released
+601796,Alienoid,2022-07-20,2022,24500000,12109608,142,6.5544,6.8,504,ko,"Science Fiction, Action, Fantasy, Adventure",4,True,False,Released
+601844,Becky,2020-07-23,2020,5000000,1045873,93,5.3258,6.3,685,en,"Thriller, Horror, Action",3,True,False,Released
+602223,The Forever Purge,2021-06-30,2021,18000000,76994245,103,6.2966,6.881,2643,en,"Action, Horror, Thriller",3,True,False,Released
+602269,The Little Things,2021-01-28,2021,30000000,29942746,128,5.4001,6.343,2763,en,"Drama, Crime, Thriller",3,False,False,Released
+603692,John Wick: Chapter 4,2023-03-22,2023,100000000,447316405,170,12.8845,7.707,7742,en,"Action, Thriller, Crime",3,True,False,Released
+609681,The Marvels,2023-11-08,2023,274800000,206136825,105,10.1987,5.947,3267,en,"Science Fiction, Adventure, Action",3,True,False,Released
+613504,After We Collided,2020-09-02,2020,14000000,47990414,105,8.1025,7.2,5438,en,"Romance, Drama",2,True,False,Released
+614479,Insidious: The Red Door,2023-07-05,2023,16000000,189086877,107,5.8895,6.521,1923,en,"Horror, Thriller",2,True,False,Released
+614560,Mank,2020-11-13,2020,25000000,122252,132,5.1279,6.676,1758,en,"Drama, History",2,False,False,Released
+614696,#Alive,2020-06-24,2020,6300000,13416285,98,9.457,7.211,2012,ko,"Action, Horror, Science Fiction",3,False,False,Released
+614917,King Richard,2021-11-18,2021,50000000,39400000,144,7.6186,7.605,2794,en,"Drama, History",2,False,False,Released
+614930,Teenage Mutant Ninja Turtles: Mutant Mayhem,2023-07-31,2023,75000000,180513586,100,7.4736,7.2,1544,en,"Animation, Comedy, Action, Science Fiction",4,True,False,Released
+614934,Elvis,2022-06-22,2022,85000000,288670284,159,5.2832,7.466,3812,en,"Drama, Music, History",3,False,False,Released
+615453,Ne Zha,2019-07-26,2019,22000000,742718496,110,7.4883,7.89,820,zh,"Animation, Fantasy, Adventure",3,True,False,Released
+615457,Nobody,2021-03-18,2021,16000000,57512470,91,67.4411,7.9,8108,en,"Action, Thriller",2,True,False,Released
+615656,Meg 2: The Trench,2023-08-02,2023,129000000,398500317,116,9.3303,6.385,3890,en,"Action, Science Fiction, Horror",3,True,False,Released
+615777,Babylon,2022-12-22,2022,78000000,65267446,189,11.1979,7.367,3679,en,"Drama, Comedy",2,False,False,Released
+616037,Thor: Love and Thunder,2022-07-06,2022,250000000,760928081,119,9.8628,6.376,8419,en,"Fantasy, Action, Comedy",3,True,False,Released
+617653,The Last Duel,2021-10-13,2021,100000000,30552111,153,6.4837,7.414,3777,en,"History, Drama, Action",3,False,False,Released
+619264,The Platform,2019-11-08,2019,1203235,1090116,95,8.447,7.0,7711,es,"Drama, Science Fiction, Thriller",3,True,False,Released
+619778,Malignant,2021-09-01,2021,40000000,34891791,111,5.521,6.7,2561,en,"Horror, Mystery",2,False,False,Released
+619803,The Roundup 2,2022-05-18,2022,7600000,101166707,106,5.4833,7.3,411,ko,"Action, Crime, Thriller, Adventure",4,True,False,Released
+624860,The Matrix Resurrections,2021-12-16,2021,190000000,156497322,148,10.0078,6.343,6336,en,"Science Fiction, Action, Adventure",3,True,False,Released
+625568,Unhinged,2020-07-16,2020,33000000,39238300,90,5.6589,6.438,2472,en,"Action, Thriller, Horror",3,False,False,Released
+626735,Dog,2022-02-17,2022,20000000,84774243,101,5.6224,7.297,1733,en,"Drama, Comedy",2,False,False,Released
+626872,Emergency Declaration,2022-08-03,2022,18052672,19200000,140,6.6357,7.474,421,ko,"Action, Drama, Thriller",3,False,False,Released
+627290,Antebellum,2020-09-02,2020,15000000,7060384,105,5.1177,6.248,977,en,Horror,1,False,False,Released
+629176,Samaritan,2022-08-25,2022,100000000,75000000,102,5.1252,6.659,2154,en,"Science Fiction, Crime, Action",3,True,False,Released
+629542,The Bad Guys,2022-03-17,2022,80000000,250162278,100,8.4232,7.528,2484,en,"Family, Comedy, Crime, Adventure, Animation, Action",6,True,False,Released
+630240,Titane,2021-07-14,2021,6600000,4982335,108,5.3266,6.333,1639,fr,"Drama, Thriller, Horror",3,False,False,Released
+631843,Old,2021-07-21,2021,18000000,90146510,108,7.6787,6.322,4796,en,"Thriller, Mystery, Horror",3,False,False,Released
+634492,Madame Web,2024-02-14,2024,80000000,100498764,117,7.9275,5.302,2497,en,"Action, Fantasy",2,False,False,Released
+634528,The Marksman,2021-01-15,2021,23000000,23076711,108,6.8954,6.8,1713,en,"Action, Drama, Thriller",3,False,False,Released
+634649,Spider-Man: No Way Home,2021-12-15,2021,200000000,1921847111,148,22.6488,7.933,21656,en,"Action, Adventure, Science Fiction",3,True,False,Released
+635302,Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train,2020-10-16,2020,15700000,523542183,117,15.3617,8.197,4419,ja,"Animation, Action, Fantasy",3,True,False,Released
+637649,Wrath of Man,2021-04-22,2021,40000000,103966489,119,12.9933,7.585,5965,en,"Thriller, Crime, Drama",3,False,False,Released
+637693,Spirit Untamed,2021-05-20,2021,30000000,42717215,88,5.9184,7.277,547,en,"Animation, Adventure, Family, Western",4,True,False,Released
+639720,IF,2024-05-08,2024,110000000,190309707,104,9.6692,6.975,1557,en,"Comedy, Fantasy, Family",3,False,False,Released
+639933,The Northman,2022-04-07,2022,70000000,69633110,137,9.4406,7.0,4930,en,"Action, Adventure, Fantasy",3,False,False,Released
+640146,Ant-Man and the Wasp: Quantumania,2023-02-15,2023,200000000,476071180,125,8.4131,6.239,5690,en,"Action, Adventure, Science Fiction",3,True,False,Released
+646207,The Ice Road,2021-06-24,2021,40000000,7502846,108,6.408,6.769,1878,en,"Action, Thriller",2,True,False,Released
+646380,Don't Look Up,2021-12-08,2021,75000000,791863,138,7.9654,7.063,9169,en,"Comedy, Science Fiction, Drama",3,False,False,Released
+646385,Scream,2022-01-12,2022,24000000,138874789,114,19.4464,6.7,3760,en,"Horror, Mystery",2,True,False,Released
+646389,Plane,2023-01-11,2023,25000000,74515586,107,8.6838,6.9,2595,en,"Action, Adventure, Thriller",3,False,False,Released
+649609,Renfield,2023-04-07,2023,65000000,26874347,93,5.1088,6.449,2068,en,"Comedy, Fantasy, Horror",3,False,False,Released
+653346,Kingdom of the Planet of the Apes,2024-05-08,2024,160000000,397378150,145,12.708,7.058,4143,en,"Science Fiction, Adventure, Action",3,True,False,Released
+661374,Glass Onion: A Knives Out Mystery,2022-11-23,2022,40000000,15000000,140,9.259,7.036,6626,en,"Comedy, Crime, Mystery",3,True,False,Released
+661539,A Complete Unknown,2024-12-25,2024,65000000,138003641,140,6.9281,7.1,1387,en,"Drama, Music",2,False,False,Released
+663712,Terrifier 2,2022-10-06,2022,250000,15741780,138,5.6502,6.7,2442,en,"Horror, Thriller",2,True,False,Released
+666277,Past Lives,2023-06-02,2023,12000000,28126646,106,9.7031,7.713,2223,en,"Drama, Romance",2,False,False,Released
+667538,Transformers: Rise of the Beasts,2023-06-06,2023,195000000,441381193,127,10.8895,7.18,5195,en,"Science Fiction, Adventure, Action",3,False,False,Released
+668742,Father There Is Only One 2,2020-07-29,2020,4000000,14871307,96,9.3076,7.516,570,es,"Comedy, Family",2,True,False,Released
+670292,The Creator,2023-09-27,2023,80000000,104272136,134,8.8771,7.011,3705,en,"Science Fiction, Action, Adventure",3,False,False,Released
+673593,Mean Girls,2024-01-10,2024,36000000,104970953,113,6.4626,5.9,704,en,Comedy,1,False,False,Released
+674324,The Banshees of Inisherin,2022-10-20,2022,20000000,49300000,114,6.9189,7.466,3263,en,"Drama, Comedy",2,False,False,Released
+675353,Sonic the Hedgehog 2,2022-03-30,2022,110000000,405421518,123,6.7916,7.437,5788,en,"Action, Adventure, Family, Comedy",4,True,False,Released
+677179,Creed III,2023-03-01,2023,75000000,275300000,116,8.7371,7.081,2822,en,"Drama, Action",2,True,False,Released
+678512,Sound of Freedom,2023-07-03,2023,14500000,250600000,131,6.3933,7.957,2699,en,"Action, Drama",2,False,False,Released
+682507,Where the Crawdads Sing,2022-07-14,2022,24000000,144353965,126,8.1557,7.5,2226,en,"Drama, Mystery, Romance",3,False,False,Released
+693134,Dune: Part Two,2024-02-27,2024,190000000,714844358,167,20.7086,8.131,7614,en,"Science Fiction, Adventure",2,True,False,Released
+695721,The Hunger Games: The Ballad of Songbirds & Snakes,2023-11-15,2023,100000000,337371917,157,7.4812,6.986,3411,en,"Science Fiction, Action",2,False,False,Released
+698508,Redeeming Love,2022-01-21,2022,30000000,9464198,134,9.7749,7.8,717,en,"Romance, Drama, Western",3,False,False,Released
+698687,Transformers One,2024-09-11,2024,75000000,129408392,104,10.5996,8.0,1529,en,"Animation, Science Fiction, Adventure, Family",4,False,False,Released
+700391,65,2023-03-02,2023,45000000,60730568,92,6.578,6.0,2771,en,"Action, Adventure, Science Fiction",3,False,False,Released
+709631,Cobweb,2023-07-19,2023,13000000,10091821,88,8.4422,6.431,1028,en,Horror,1,False,False,Released
+712454,The Summit of the Gods,2021-09-22,2021,9850000,1756552,95,9.5695,7.8,401,fr,"Animation, Adventure, Mystery",3,False,False,Released
+713704,Evil Dead Rise,2023-04-12,2023,15000000,147156372,96,7.9532,6.917,3549,en,"Horror, Thriller",2,False,False,Released
+716612,Spencer,2021-11-04,2021,18000000,25246967,116,4.9372,6.735,1795,en,Drama,1,False,False,Released
+718789,Lightyear,2022-06-15,2022,200000000,226425420,105,6.3743,6.9,3733,en,"Animation, Science Fiction, Family, Adventure",4,False,False,Released
+718821,Twisters,2024-07-10,2024,155000000,372262265,123,8.4346,6.78,2857,en,"Action, Thriller",2,True,False,Released
+718930,Bullet Train,2022-08-03,2022,90000000,239300000,126,12.6689,7.414,7320,en,"Action, Comedy, Thriller",3,False,False,Released
+719221,Tarot,2024-05-01,2024,8000000,49256239,92,8.2851,6.374,1359,en,Horror,1,False,False,Released
+723072,Host,2020-12-04,2020,100000,443807,56,5.8486,6.469,1072,en,Horror,1,False,False,Released
+724495,The Woman King,2022-09-16,2022,50000000,97300000,135,6.5102,7.619,2324,en,"Action, Drama, History, War",4,False,False,Released
+724665,"Confess, Fletch",2022-09-16,2022,20000000,500000,99,5.3488,6.233,380,en,"Comedy, Mystery, Crime",3,False,False,Released
+725201,The Gray Man,2022-07-13,2022,200000000,454023,129,6.1929,6.911,4125,en,"Action, Thriller",2,False,False,Released
+727340,Hunt,2022-08-10,2022,17000000,25994,131,7.1765,6.8,207,ko,"Action, Mystery, Drama",3,False,False,Released
+730047,Cyrano,2021-12-17,2021,20000000,3000000,122,5.0987,6.342,322,en,"Drama, Romance",2,False,False,Released
+738652,Copshop,2021-09-09,2021,43500000,6807158,108,6.929,6.291,882,en,"Thriller, Crime, Action",3,False,False,Released
+739405,Operation Fortune: Ruse de Guerre,2023-01-04,2023,50000000,48983306,113,8.9318,6.463,1871,en,"Action, Comedy, Thriller",3,False,False,Released
+744275,After We Fell,2021-09-01,2021,14000000,21753705,99,10.8959,7.011,2704,en,"Romance, Drama",2,True,False,Released
+744276,After Ever Happy,2022-08-24,2022,14000000,19238073,95,5.4,6.772,1350,en,"Romance, Drama",2,True,False,Released
+746036,The Fall Guy,2024-04-24,2024,125000000,181073291,127,11.6097,6.954,3565,en,"Action, Comedy, Romance",3,False,False,Released
+747188,Asteroid City,2023-06-08,2023,25000000,53857743,105,6.5339,6.447,2423,en,"Comedy, Drama",2,False,False,Released
+748783,The Garfield Movie,2024-04-30,2024,60000000,254907482,101,10.0693,7.0,1403,en,"Family, Comedy, Adventure, Animation",4,True,False,Released
+751237,Umma,2022-03-18,2022,3000000,2100000,83,5.1607,5.31,327,en,"Horror, Mystery",2,False,False,Released
+752623,The Lost City,2022-03-23,2022,74000000,192907684,112,7.3048,6.465,3920,en,"Action, Adventure, Comedy",3,False,False,Released
+753342,Napoleon,2023-11-22,2023,165000000,222435664,158,8.3929,6.306,3017,en,"History, War, Romance",3,False,False,Released
+756999,The Black Phone,2022-06-16,2022,16000000,161441914,103,8.0333,7.533,5703,en,"Horror, Thriller",2,True,False,Released
+758323,The Pope's Exorcist,2023-04-05,2023,18000000,76987621,103,5.3276,6.914,3081,en,"Horror, Thriller",2,True,False,Released
+758336,Love Again,2023-05-04,2023,9000000,10000000,104,6.6591,6.741,464,en,"Romance, Drama, Comedy",3,False,False,Released
+758866,Drive My Car,2021-08-18,2021,1300000,15356046,179,7.316,7.4,1462,ja,Drama,1,False,False,Released
+760104,X,2022-03-17,2022,1000000,15113105,106,9.1025,6.7,3862,en,"Horror, Thriller",2,True,False,Released
+762430,Retribution,2023-08-23,2023,20000000,18685751,91,6.8913,6.542,1328,en,"Thriller, Action, Adventure",3,False,False,Released
+762441,A Quiet Place: Day One,2024-06-26,2024,67000000,261907653,100,9.1385,6.657,3222,en,"Horror, Science Fiction, Thriller",3,False,False,Released
+762504,Nope,2022-07-20,2022,68000000,171932082,130,8.288,6.822,4746,en,"Horror, Science Fiction",2,False,False,Released
+762509,Mufasa: The Lion King,2024-12-18,2024,200000000,722631756,118,14.1644,7.313,2550,en,"Adventure, Family, Animation",3,True,False,Released
+763215,Damsel,2024-03-07,2024,60000000,5000,107,8.4396,6.988,2712,en,"Fantasy, Action, Adventure",3,False,False,Released
+763285,Ambulance,2022-03-16,2022,40000000,52303589,136,5.6727,6.62,2386,en,"Thriller, Action, Crime, Drama",4,False,False,Released
+768362,Missing,2023-01-19,2023,7000000,45100756,111,5.2649,7.397,1237,en,"Drama, Mystery, Thriller",3,True,False,Released
+776503,CODA,2021-08-13,2021,10000000,1905058,112,10.4834,7.896,2515,en,"Drama, Music, Romance",3,False,False,Released
+777245,Women Talking,2022-12-23,2022,20000000,7589419,104,5.6874,6.84,703,en,Drama,1,False,False,Released
+779816,White Bird,2023-10-25,2023,20000000,8799528,121,5.5239,7.8,228,en,"Drama, War",2,False,False,Released
+780609,Men,2022-05-20,2022,6500000,11152071,100,5.1683,6.081,1309,en,"Horror, Thriller, Fantasy",3,False,False,Released
+785084,The Whale,2022-12-09,2022,3000000,55101305,117,7.0743,7.78,4530,en,Drama,1,False,False,Released
+785663,Old Henry,2021-10-01,2021,1500000,77463,99,7.3029,7.283,669,en,"Western, Action, Drama",3,False,False,Released
+786892,Furiosa: A Mad Max Saga,2024-05-22,2024,168000000,174287546,149,12.9873,7.454,4707,en,"Action, Science Fiction, Adventure",3,True,False,Released
+787699,Wonka,2023-12-06,2023,125000000,634502312,117,9.413,7.039,4290,en,"Comedy, Family, Fantasy",3,True,False,Released
+788977,Cairo Conspiracy,2022-10-26,2022,7047000,3646605,121,5.571,6.73,276,fr,Thriller,1,False,False,Released
+792307,Poor Things,2023-12-07,2023,35000000,117607117,141,12.8823,7.7,5347,en,"Science Fiction, Romance, Comedy",3,False,False,Released
+796185,The Three Musketeers: D'Artagnan,2023-04-05,2023,27500000,31843086,121,7.5839,6.922,1370,fr,"Adventure, Action, Drama, History",4,True,False,Released
+796499,Army of Thieves,2021-10-29,2021,30000000,46900000,128,5.3756,6.809,2232,en,"Action, Crime, Comedy",3,True,False,Released
+799155,Attack,2022-04-01,2022,9600000,2600000,123,5.6047,6.8,216,hi,"Action, Science Fiction, Thriller",3,False,False,Released
+799379,Project Wolf Hunting,2022-09-21,2022,9000000,20541,122,5.7509,6.4,426,ko,"Action, Thriller, Horror, Crime",4,False,False,Released
+799583,The Ministry of Ungentlemanly Warfare,2024-04-18,2024,60000000,29768915,120,12.0352,7.022,1781,en,"Action, Comedy, War",3,False,False,Released
+799766,Better Man,2024-12-06,2024,110000000,22549151,135,6.5074,7.628,800,en,"Music, Drama",2,False,False,Released
+800158,The Killer,2023-10-25,2023,175000000,362113,118,8.7915,6.587,2728,en,"Crime, Thriller",2,False,False,Released
+800497,Werewolves Within,2021-06-25,2021,6500000,937490,96,5.0238,6.032,613,en,"Horror, Comedy",2,False,False,Released
+800939,Ticket to Paradise,2022-09-08,2022,20000000,168800000,104,9.7684,6.424,1369,en,"Drama, Comedy, Romance",3,False,False,Released
+804095,The Fabelmans,2022-11-11,2022,40000000,45629909,151,5.8949,7.575,2698,en,Drama,1,False,False,Released
+804150,Cocaine Bear,2023-02-22,2023,32500000,88314672,95,5.5733,6.0,2385,en,"Thriller, Comedy, Crime",3,True,False,Released
+809140,Father Stu,2022-04-13,2022,4000000,21591034,124,6.1605,7.149,708,en,Drama,1,False,False,Released
+811941,Devara: Part 1,2024-09-26,2024,31764000,54216867,175,5.2893,6.915,211,te,"Action, Drama",2,True,False,Released
+814889,Never Let Go,2024-09-18,2024,20000000,21760713,101,9.6271,6.083,558,en,Horror,1,False,False,Released
+817758,TÁR,2022-09-23,2022,35000000,29048571,158,4.9336,7.103,1491,en,"Music, Drama",2,False,False,Released
+818397,Memory,2022-04-28,2022,30000000,13900000,114,7.135,6.738,1628,en,"Action, Thriller, Crime",3,False,False,Released
+820446,Downton Abbey: A New Era,2022-04-27,2022,40000000,92651384,124,12.2084,7.196,596,en,"Drama, Romance",2,True,False,Released
+820525,After Everything,2023-09-13,2023,14000000,10644463,93,9.2915,6.875,978,en,"Romance, Drama",2,True,False,Released
+823219,Flow,2024-08-29,2024,3700000,17660107,85,14.4691,8.095,2678,lv,"Animation, Adventure, Fantasy, Family",4,False,False,Released
+823464,Godzilla x Kong: The New Empire,2024-03-27,2024,150000000,571750016,115,14.2063,7.0,4542,en,"Action, Adventure, Science Fiction",3,True,False,Released
+823625,Blacklight,2022-02-10,2022,43000000,15902207,104,6.3982,6.155,1238,en,"Action, Thriller, Adventure",3,False,False,Released
+826510,Harold and the Purple Crayon,2024-07-31,2024,40000000,32227855,90,4.9461,6.639,350,en,"Family, Comedy, Adventure, Fantasy",4,False,False,Released
+829051,About My Father,2023-05-25,2023,29100000,18167819,90,10.7415,6.046,404,en,Comedy,1,False,False,Released
+837881,She Said,2022-11-17,2022,32000000,13900000,129,6.8591,7.195,699,en,"Drama, History",2,False,False,Released
+838240,Robot Dreams,2023-12-06,2023,5300000,4656348,102,5.6976,7.975,765,es,"Animation, Drama, Comedy, Science Fiction",4,False,False,Released
+839033,The Lord of the Rings: The War of the Rohirrim,2024-12-05,2024,30000000,20658572,134,8.8304,6.528,814,en,"Animation, Fantasy, Adventure, Action",4,False,False,Released
+839369,May December,2023-11-16,2023,20000000,4232370,117,5.0826,6.6,1003,en,Drama,1,False,False,Released
+840326,Sisu,2022-09-09,2022,6600000,14281199,91,11.2031,7.412,2724,fi,"Action, War, Thriller",3,True,False,Released
+840430,The Holdovers,2023-10-27,2023,13000000,42513270,133,6.3131,7.648,2408,en,"Comedy, Drama",2,False,False,Released
+840705,Blink Twice,2024-08-21,2024,20000000,46393906,102,8.038,6.7,1815,en,"Mystery, Thriller",2,False,False,Released
+842675,The Wandering Earth II,2023-01-22,2023,73800000,5,173,6.5759,7.3,696,zh,"Science Fiction, Action, Adventure",3,True,False,Released
+845111,The Three Musketeers: Milady,2023-12-13,2023,39000000,21730766,115,6.4252,6.417,804,fr,"Adventure, Action, Drama",3,True,False,Released
+845781,Red One,2024-10-31,2024,250000000,185700759,124,10.9581,7.0,2962,en,"Action, Comedy, Fantasy",3,False,False,Released
+848538,Argylle,2024-01-31,2024,200000000,96221061,139,5.2596,6.005,1683,en,"Action, Adventure, Comedy",3,False,False,Released
+856289,Creation of the Gods I: Kingdom of Storms,2023-07-15,2023,85000000,369081777,148,9.2479,7.084,469,zh,"Action, Fantasy, War",3,True,False,Released
+864692,Pathaan,2023-01-25,2023,30270000,127180000,146,5.1788,6.434,244,hi,"Action, Adventure, Thriller",3,True,False,Released
+866398,The Beekeeper,2024-01-08,2024,35000000,152720535,106,13.1804,7.249,4059,en,"Action, Crime, Thriller",3,True,False,Released
+872585,Oppenheimer,2023-07-19,2023,100000000,952000000,181,21.0253,8.034,11463,en,"Drama, History",2,False,False,Released
+872906,Jawan,2023-09-07,2023,36150000,136698671,169,8.3657,7.106,315,hi,"Action, Thriller",2,False,False,Released
+877269,Strange World,2022-11-23,2022,180000000,73621640,102,6.0363,6.231,1399,en,"Animation, Family, Adventure, Science Fiction, Fantasy",5,False,False,Released
+882569,Guy Ritchie's The Covenant,2023-04-19,2023,55000000,21948551,123,9.0685,7.722,3075,en,"War, Action, Thriller",3,False,False,Released
+882598,Smile,2022-09-23,2022,17000000,217408513,115,8.9016,6.664,3948,en,"Horror, Mystery",2,True,False,Released
+884605,No Hard Feelings,2023-06-15,2023,45000000,83000000,103,6.6795,6.7,3714,en,"Comedy, Romance",2,False,False,Released
+889737,Joker: Folie à Deux,2024-10-01,2024,190000000,207500287,138,9.4377,5.398,2819,en,"Drama, Crime, Thriller",3,True,False,Released
+893723,PAW Patrol: The Mighty Movie,2023-09-21,2023,30000000,202231360,88,8.1969,7.0,533,en,"Family, Comedy, Adventure, Animation",4,True,False,Released
+897087,Freelance,2023-10-05,2023,40000000,9112817,108,6.7372,6.382,1125,en,"Action, Comedy",2,False,False,Released
+901362,Trolls Band Together,2023-10-12,2023,95000000,210231405,91,6.7823,7.247,965,en,"Animation, Family, Music, Fantasy, Comedy, Adventure",6,True,False,Released
+912649,Venom: The Last Dance,2024-10-22,2024,120000000,478937618,109,16.8719,6.664,4048,en,"Action, Science Fiction, Adventure",3,True,False,Released
+913290,Barbarian,2022-09-08,2022,4500000,45400000,103,7.5255,6.8,3117,en,"Horror, Thriller",2,False,False,Released
+915935,Anatomy of a Fall,2023-08-23,2023,6700000,35634133,151,5.9775,7.531,3176,fr,"Thriller, Mystery, Crime",3,False,False,Released
+916224,Suzume,2022-11-11,2022,13000000,314992206,122,9.6065,7.892,1676,ja,"Animation, Drama, Adventure, Fantasy",4,False,False,Released
+917496,Beetlejuice Beetlejuice,2024-09-04,2024,99000000,452000435,105,9.9433,6.9,3009,en,"Comedy, Fantasy, Horror",3,True,False,Released
+923667,Twilight of the Warriors: Walled In,2024-05-01,2024,38400000,95399186,126,9.0212,7.013,423,cn,"Action, Crime, Thriller",3,True,False,Released
+926393,The Equalizer 3,2023-08-30,2023,70000000,191067560,109,26.2605,7.289,3597,en,"Action, Thriller, Crime",3,True,False,Released
+927107,The Bricklayer,2023-12-14,2023,23900000,899683,110,5.768,5.759,382,en,"Action, Thriller",2,False,False,Released
+927342,Amaran,2024-10-31,2024,14700000,39200000,169,4.9516,7.396,250,ta,"Action, Drama, Adventure, War",4,False,False,Released
+929590,Civil War,2024-04-10,2024,50000000,126542249,109,12.3067,6.8,4167,en,"War, Action, Drama",3,False,False,Released
+930564,Saltburn,2023-11-16,2023,20000000,21013738,131,8.8349,7.0,2840,en,"Drama, Comedy, Thriller",3,False,False,Released
+933260,The Substance,2024-09-07,2024,17500000,76506196,141,15.5578,7.136,5756,en,"Horror, Science Fiction, Thriller",3,False,False,Released
+934433,Scream VI,2023-03-08,2023,33000000,169063850,123,18.3161,7.0,3081,en,"Horror, Thriller, Crime",3,True,False,Released
+937278,A Man Called Otto,2022-12-28,2022,50000000,108961677,126,7.4037,7.752,3487,en,"Comedy, Drama",2,False,False,Released
+937287,Challengers,2024-04-18,2024,55000000,94182533,132,8.9589,6.9,2587,en,"Drama, Romance",2,False,False,Released
+939243,Sonic the Hedgehog 3,2024-12-19,2024,122000000,492162604,110,18.4885,7.6,3170,en,"Action, Science Fiction, Comedy, Family",4,True,False,Released
+940139,Here,2024-10-30,2024,40000000,15397270,104,6.5574,6.5,634,en,Drama,1,False,False,Released
+940551,Migration,2023-12-06,2023,72000000,298776052,83,12.973,7.3,2199,en,"Family, Comedy, Adventure, Animation",4,False,False,Released
+940721,Godzilla Minus One,2023-11-03,2023,15000000,113676322,124,10.9151,7.581,3029,ja,"Science Fiction, Horror, Action",3,True,False,Released
+945729,A Haunting in Venice,2023-09-13,2023,60000000,121400000,104,5.1668,6.573,2763,en,"Mystery, Thriller, Crime",3,True,False,Released
+945961,Alien: Romulus,2024-08-13,2024,80000000,350865342,119,14.817,7.2,4354,en,"Horror, Science Fiction",2,True,False,Released
+949423,Pearl,2022-09-16,2022,1000000,10139416,102,7.4004,7.235,2482,en,"Horror, Thriller",2,True,False,Released
+951491,Saw X,2023-09-27,2023,13000000,125319714,118,6.0651,7.2,2305,en,"Horror, Mystery",2,True,False,Released
+956842,Fly Me to the Moon,2024-07-10,2024,100000000,42260534,132,5.701,6.799,1105,en,"Romance, Comedy",2,False,False,Released
+957452,The Crow,2024-08-21,2024,50000000,24109036,111,6.8161,5.804,1222,en,"Action, Fantasy, Horror",3,False,False,Released
+959604,Beating Hearts,2024-10-16,2024,37315205,36010728,160,6.2919,7.198,998,fr,"Romance, Crime, Drama",3,False,False,Released
+964980,Air,2023-04-05,2023,80000000,90100000,112,5.8151,7.288,2266,en,"Drama, History",2,False,False,Released
+967847,Ghostbusters: Frozen Empire,2024-03-20,2024,100000000,201967521,115,6.3354,6.456,2090,en,"Fantasy, Adventure, Comedy",3,True,False,Released
+968051,The Nun II,2023-09-06,2023,38500000,269670590,110,5.9597,6.65,2418,en,Horror,1,True,False,Released
+969492,Land of Bad,2024-02-09,2024,18000000,7021101,113,10.2576,7.262,1427,en,"Action, War, Thriller",3,False,False,Released
+970347,The Killer,2024-08-22,2024,30000000,318618,126,5.7874,6.257,505,en,"Action, Thriller, Crime",3,False,False,Released
+974453,Absolution,2024-10-31,2024,30000000,3854594,112,9.282,5.891,498,en,"Action, Crime, Thriller, Mystery",4,False,False,Released
+974576,Conclave,2024-10-25,2024,20000000,115657988,120,10.0639,7.192,3242,en,"Drama, Thriller",2,False,False,Released
+974635,Hit Man,2024-05-16,2024,8800000,5101673,116,5.7238,6.798,1559,en,"Comedy, Romance, Crime",3,False,False,Released
+975511,The Return,2024-11-28,2024,20000000,3300444,116,5.4135,6.499,407,en,"History, Drama, Adventure",3,False,False,Released
+976573,Elemental,2023-06-14,2023,200000000,496444308,102,15.1573,7.6,5185,en,"Family, Fantasy, Comedy, Romance, Animation",5,False,False,Released
+976893,Perfect Days,2023-11-10,2023,14000000,24094016,124,9.2535,7.8,1809,ja,Drama,1,False,False,Released
+980026,The Promised Land,2023-10-05,2023,8500000,2246680,127,5.7592,7.688,552,da,"Action, Drama, History",3,False,False,Released
+980489,Gran Turismo,2023-08-09,2023,60000000,121700000,135,10.8624,7.715,3303,en,"Adventure, Action, Drama",3,False,False,Released
+982271,Book Club: The Next Chapter,2023-05-11,2023,20000000,27849137,108,6.1957,6.3,212,en,"Comedy, Romance",2,True,False,Released
+985939,Fall,2022-08-11,2022,3000000,17363261,107,12.8786,7.111,4424,en,Thriller,1,True,False,Released
+986054,Theater Camp,2023-07-13,2023,5000000,4400000,93,4.9709,6.512,203,en,Comedy,1,False,False,Released
+994108,All of Us Strangers,2023-12-22,2023,5000000,14864960,105,6.9719,7.391,980,en,"Romance, Drama, Fantasy",3,False,False,Released
+1008042,Talk to Me,2023-07-26,2023,4500000,91959188,95,7.1889,7.134,3622,en,Horror,1,True,False,Released
+1008409,The Bikeriders,2024-06-19,2024,40000000,36110860,116,5.2613,6.678,1087,en,"Crime, Drama",2,False,False,Released
+1010600,The Strangers: Chapter 1,2024-05-15,2024,8500000,48166448,91,6.499,5.6,698,en,"Horror, Thriller",2,True,False,Released
+1011985,Kung Fu Panda 4,2024-03-02,2024,80000000,548040835,94,13.4378,7.0,3406,en,"Animation, Family, Action, Comedy, Adventure, Fantasy",6,True,False,Released
+1012201,HAIKYU!! The Dumpster Battle,2024-02-16,2024,5000000,100255784,84,5.4409,7.728,230,ja,"Animation, Comedy",2,True,False,Released
+1016084,BlackBerry,2023-02-13,2023,5000000,2600000,120,8.1934,7.2,828,en,"Comedy, Drama, History",3,False,False,Released
+1016121,Beautiful Disaster,2023-04-04,2023,25000000,6850036,96,6.527,6.653,887,en,"Romance, Drama, Comedy",3,True,False,Released
+1020006,Priscilla,2023-10-27,2023,20000000,30140906,113,6.5156,6.7,1046,en,"Drama, Romance",2,False,False,Released
+1022789,Inside Out 2,2024-06-11,2024,200000000,1698863816,97,20.766,7.5,6514,en,"Animation, Adventure, Comedy, Family",4,True,False,Released
+1022796,Wish,2023-11-13,2023,175000000,254997360,95,18.4838,6.2,1747,en,"Animation, Family, Fantasy, Adventure",4,False,False,Released
+1023922,MaXXXine,2024-07-04,2024,10000000,22057161,103,5.7075,6.296,1406,en,"Horror, Thriller",2,True,False,Released
+1029235,Azrael,2024-09-27,2024,12000000,631272,86,5.1959,5.9,397,en,"Action, Horror, Thriller",3,False,False,Released
+1029281,Strange Darling,2024-08-14,2024,4000000,4853595,97,5.4319,6.928,848,en,"Horror, Thriller",2,False,False,Released
+1032823,Trap,2024-07-31,2024,30000000,83677281,105,9.4009,6.234,2713,en,"Crime, Horror, Thriller",3,False,False,Released
+1034541,Terrifier 3,2024-10-09,2024,2000000,90322103,125,8.9622,6.796,1887,en,"Horror, Thriller",2,True,False,Released
+1035048,Elevation,2024-11-07,2024,18000000,3300000,91,11.2738,6.417,907,en,"Action, Science Fiction, Thriller",3,False,False,Released
+1041613,Immaculate,2024-03-20,2024,9000000,35340015,89,7.2702,6.21,1577,en,"Horror, Mystery, Thriller",3,False,False,Released
+1056360,American Fiction,2023-11-10,2023,16000000,22483370,117,5.2746,7.3,1280,en,"Comedy, Drama",2,False,False,Released
+1058694,Radical,2023-10-19,2023,10000000,21761164,125,5.3839,8.3,491,es,Drama,1,False,False,Released
+1059128,Queer,2024-11-27,2024,53400000,5450715,138,5.876,6.6,489,en,"Drama, Romance",2,False,False,Released
+1062215,Afraid,2024-08-28,2024,12000000,12977758,84,5.0212,5.916,484,en,"Horror, Science Fiction, Thriller",3,False,False,Released
+1062807,SPY x FAMILY CODE: White,2023-12-22,2023,5000000,59629242,110,5.397,7.1,613,ja,"Animation, Comedy, Adventure, Action",4,False,False,Released
+1064028,Subservience,2024-08-15,2024,4400000,262793,105,9.4098,6.6,950,en,"Science Fiction, Horror, Thriller",3,False,False,Released
+1064213,Anora,2024-10-14,2024,6000000,56286295,139,13.6254,7.061,3003,en,"Drama, Comedy, Romance",3,False,False,Released
+1064486,Memoir of a Snail,2024-10-17,2024,4350000,7,94,5.4712,8.04,742,en,"Animation, Drama, Comedy",3,False,False,Released
+1071215,Thanksgiving,2023-11-16,2023,15000000,46553280,106,6.2718,6.481,1529,en,"Horror, Mystery",2,True,False,Released
+1072342,Night Swim,2024-01-03,2024,15000000,54785387,98,7.1351,5.504,825,en,"Horror, Mystery",2,False,False,Released
+1072790,Anyone But You,2023-12-21,2023,25000000,214891370,103,9.3234,6.802,2964,en,"Romance, Comedy",2,False,False,Released
+1079091,It Ends with Us,2024-08-07,2024,55000000,350993761,131,6.0925,6.9,1848,en,"Drama, Romance",2,False,False,Released
+1079485,Winnie-the-Pooh: Blood and Honey 2,2024-03-26,2024,500000,7582541,93,5.6189,5.8,461,en,"Horror, Thriller",2,True,False,Released
+1082195,The Order,2024-12-05,2024,20000000,1970445,116,5.2992,6.584,831,en,"Crime, Drama, Thriller",3,False,False,Released
+1084736,The Count of Monte Cristo,2024-06-28,2024,46000000,75360860,178,7.663,7.92,1967,fr,"Adventure, Action, Drama",3,False,False,Released
+1087822,Hellboy: The Crooked Man,2024-08-29,2024,20000000,2014050,100,5.271,5.2,524,en,"Fantasy, Horror, Action",3,False,False,Released
+1097549,Babygirl,2024-12-25,2024,20000000,60934894,115,10.155,5.691,1142,en,"Romance, Thriller",2,False,False,Released
+1100782,Smile 2,2024-10-16,2024,28000000,138128854,127,8.4698,6.59,2032,en,"Horror, Mystery",2,True,False,Released
+1103621,How to Make Millions Before Grandma Dies,2024-04-04,2024,1000000,73800000,126,9.1728,8.1,376,th,Drama,1,False,False,Released
+1106739,Juror #2,2024-10-30,2024,30000000,21418477,114,5.2829,6.878,2375,en,"Drama, Thriller",2,False,False,Released
+1111873,Abigail,2024-04-16,2024,28000000,43015969,109,8.9317,6.676,1957,en,"Horror, Thriller",2,False,False,Released
+1114513,Speak No Evil,2024-09-11,2024,15000000,77239314,110,6.1864,7.152,1956,en,"Horror, Thriller",2,False,False,Released
+1138194,Heretic,2024-10-31,2024,10000000,51913394,111,9.6572,7.0,2519,en,"Thriller, Horror",2,False,False,Released
+1160018,Kill,2024-07-03,2024,4800000,5600000,105,7.0683,7.12,466,hi,"Action, Crime, Thriller, Drama",4,False,False,Released
+1160956,Panda Plan,2024-10-01,2024,25000000,42238170,99,7.4667,6.768,263,zh,"Action, Comedy",2,True,False,Released
+1163258,12th Fail,2023-08-11,2023,2400000,8300000,146,5.8207,7.9,224,hi,Drama,1,False,False,Released
+1167271,Weekend in Taipei,2024-09-19,2024,30000000,2826064,101,8.1974,6.3,259,en,"Action, Adventure, Thriller",3,False,False,Released
+1182047,The Apprentice,2024-10-09,2024,16000000,17271613,122,5.6684,6.9,921,en,"History, Drama",2,False,False,Released
+1184918,The Wild Robot,2024-09-12,2024,78000000,331982078,102,19.4536,8.31,5798,en,"Animation, Science Fiction, Family, Adventure, Drama",5,True,False,Released
+1226578,Longlegs,2024-07-10,2024,10000000,127961936,101,10.3128,6.5,2523,en,"Crime, Horror, Mystery",3,False,False,Released
+1241982,Moana 2,2024-11-21,2024,150000000,1059242164,100,18.5783,7.0,2965,en,"Animation, Adventure, Family, Comedy, Fantasy",5,True,False,Released
+1278263,The Seed of the Sacred Fig,2024-09-18,2024,3000000,6501810,167,5.2683,7.562,435,fr,"Drama, Thriller, Crime",3,False,False,Released
